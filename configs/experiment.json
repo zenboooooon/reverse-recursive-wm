@@ -1,0 +1,436 @@
+{
+  "track": "lighthouse",
+  "teacher_laps": [
+    {
+      "seed": 20,
+      "split": "dev",
+      "difficulty": 1
+    },
+    {
+      "seed": 9713,
+      "split": "dev",
+      "difficulty": 1,
+      "start_offset_m": 0.4,
+      "start_yaw_deg": -5.0
+    },
+    {
+      "seed": 0,
+      "split": "train",
+      "difficulty": 1
+    },
+    {
+      "seed": 2,
+      "split": "train",
+      "difficulty": 2
+    },
+    {
+      "seed": 3,
+      "split": "train",
+      "difficulty": 2
+    },
+    {
+      "seed": 4,
+      "split": "train",
+      "difficulty": 0
+    },
+    {
+      "seed": 5,
+      "split": "train",
+      "difficulty": 0
+    },
+    {
+      "seed": 101,
+      "split": "train",
+      "difficulty": 1,
+      "start_offset_m": 0.8,
+      "start_yaw_deg": 6.0
+    },
+    {
+      "seed": 102,
+      "split": "train",
+      "difficulty": 1,
+      "start_offset_m": -0.8,
+      "start_yaw_deg": -6.0
+    },
+    {
+      "seed": 103,
+      "split": "train",
+      "difficulty": 2,
+      "start_offset_m": 1.5,
+      "start_yaw_deg": -12.0
+    },
+    {
+      "seed": 104,
+      "split": "train",
+      "difficulty": 0,
+      "start_offset_m": -1.5,
+      "start_yaw_deg": 12.0
+    },
+    {
+      "seed": 105,
+      "split": "train",
+      "difficulty": 1,
+      "start_offset_m": 2.0,
+      "start_yaw_deg": 18.0
+    },
+    {
+      "seed": 106,
+      "split": "train",
+      "difficulty": 1,
+      "start_offset_m": -2.0,
+      "start_yaw_deg": -18.0
+    },
+    {
+      "seed": 201,
+      "split": "train",
+      "difficulty": 1,
+      "recovery_every": 30
+    },
+    {
+      "seed": 202,
+      "split": "train",
+      "difficulty": 1,
+      "recovery_every": 30
+    },
+    {
+      "seed": 203,
+      "split": "train",
+      "difficulty": 0,
+      "recovery_every": 30
+    },
+    {
+      "seed": 204,
+      "split": "train",
+      "difficulty": 2,
+      "recovery_every": 30
+    },
+    {
+      "seed": 205,
+      "split": "train",
+      "difficulty": 1,
+      "recovery_every": 30
+    },
+    {
+      "seed": 206,
+      "split": "train",
+      "difficulty": 1,
+      "recovery_every": 30
+    },
+    {
+      "seed": 4001,
+      "split": "train",
+      "difficulty": 0,
+      "start_offset_m": -2.341,
+      "start_yaw_deg": 3.133
+    },
+    {
+      "seed": 4002,
+      "split": "train",
+      "difficulty": 1,
+      "start_offset_m": 0.494,
+      "start_yaw_deg": 14.439,
+      "recovery_every": 32
+    },
+    {
+      "seed": 4003,
+      "split": "train",
+      "difficulty": 2,
+      "start_offset_m": -2.146,
+      "start_yaw_deg": -15.514
+    },
+    {
+      "seed": 4004,
+      "split": "train",
+      "difficulty": 0,
+      "start_offset_m": 1.638,
+      "start_yaw_deg": 10.822
+    },
+    {
+      "seed": 4005,
+      "split": "train",
+      "difficulty": 1,
+      "start_offset_m": 2.309,
+      "start_yaw_deg": -10.262,
+      "recovery_every": 37
+    },
+    {
+      "seed": 4006,
+      "split": "train",
+      "difficulty": 2,
+      "start_offset_m": -0.247,
+      "start_yaw_deg": 9.33
+    },
+    {
+      "seed": 4007,
+      "split": "train",
+      "difficulty": 0,
+      "start_offset_m": -0.334,
+      "start_yaw_deg": 16.623,
+      "recovery_every": 45
+    },
+    {
+      "seed": 4008,
+      "split": "train",
+      "difficulty": 1,
+      "start_offset_m": -0.937,
+      "start_yaw_deg": 6.479
+    },
+    {
+      "seed": 4009,
+      "split": "train",
+      "difficulty": 2,
+      "start_offset_m": -0.818,
+      "start_yaw_deg": -5.592
+    },
+    {
+      "seed": 4010,
+      "split": "train",
+      "difficulty": 0,
+      "start_offset_m": -1.678,
+      "start_yaw_deg": -12.687
+    },
+    {
+      "seed": 4011,
+      "split": "train",
+      "difficulty": 1,
+      "start_offset_m": -2.601,
+      "start_yaw_deg": 18.468,
+      "recovery_every": 32
+    },
+    {
+      "seed": 4012,
+      "split": "train",
+      "difficulty": 2,
+      "start_offset_m": 1.825,
+      "start_yaw_deg": -7.005
+    },
+    {
+      "seed": 4013,
+      "split": "train",
+      "difficulty": 0,
+      "start_offset_m": -0.438,
+      "start_yaw_deg": -11.843
+    },
+    {
+      "seed": 4014,
+      "split": "train",
+      "difficulty": 1,
+      "start_offset_m": -0.815,
+      "start_yaw_deg": 16.412,
+      "recovery_every": 37
+    },
+    {
+      "seed": 4015,
+      "split": "train",
+      "difficulty": 2,
+      "start_offset_m": 2.222,
+      "start_yaw_deg": -5.87
+    },
+    {
+      "seed": 4016,
+      "split": "train",
+      "difficulty": 0,
+      "start_offset_m": -0.965,
+      "start_yaw_deg": 0.687,
+      "recovery_every": 45
+    },
+    {
+      "seed": 4017,
+      "split": "train",
+      "difficulty": 1,
+      "start_offset_m": -1.231,
+      "start_yaw_deg": -11.705
+    },
+    {
+      "seed": 4018,
+      "split": "train",
+      "difficulty": 2,
+      "start_offset_m": -0.387,
+      "start_yaw_deg": 13.362
+    },
+    {
+      "seed": 4019,
+      "split": "train",
+      "difficulty": 0,
+      "start_offset_m": 2.098,
+      "start_yaw_deg": 17.482
+    },
+    {
+      "seed": 4020,
+      "split": "train",
+      "difficulty": 1,
+      "start_offset_m": -0.371,
+      "start_yaw_deg": 7.145,
+      "recovery_every": 32
+    },
+    {
+      "seed": 4021,
+      "split": "train",
+      "difficulty": 2,
+      "start_offset_m": 0.738,
+      "start_yaw_deg": -3.027
+    },
+    {
+      "seed": 4022,
+      "split": "train",
+      "difficulty": 0,
+      "start_offset_m": 2.314,
+      "start_yaw_deg": -8.984
+    },
+    {
+      "seed": 4023,
+      "split": "train",
+      "difficulty": 1,
+      "start_offset_m": -1.822,
+      "start_yaw_deg": 25.402,
+      "recovery_every": 37
+    },
+    {
+      "seed": 4024,
+      "split": "train",
+      "difficulty": 2,
+      "start_offset_m": 0.079,
+      "start_yaw_deg": -8.184
+    },
+    {
+      "seed": 4025,
+      "split": "train",
+      "difficulty": 0,
+      "start_offset_m": 1.403,
+      "start_yaw_deg": 9.449,
+      "recovery_every": 45
+    },
+    {
+      "seed": 4026,
+      "split": "train",
+      "difficulty": 1,
+      "start_offset_m": -1.512,
+      "start_yaw_deg": -11.872
+    },
+    {
+      "seed": 4027,
+      "split": "train",
+      "difficulty": 2,
+      "start_offset_m": -0.415,
+      "start_yaw_deg": -6.88
+    },
+    {
+      "seed": 4028,
+      "split": "train",
+      "difficulty": 0,
+      "start_offset_m": -1.222,
+      "start_yaw_deg": 17.343
+    },
+    {
+      "seed": 4029,
+      "split": "train",
+      "difficulty": 1,
+      "start_offset_m": 1.438,
+      "start_yaw_deg": -0.625,
+      "recovery_every": 32
+    },
+    {
+      "seed": 4030,
+      "split": "train",
+      "difficulty": 2,
+      "start_offset_m": -1.957,
+      "start_yaw_deg": -2.253
+    },
+    {
+      "seed": 4031,
+      "split": "train",
+      "difficulty": 0,
+      "start_offset_m": 0.921,
+      "start_yaw_deg": 10.345
+    },
+    {
+      "seed": 4032,
+      "split": "train",
+      "difficulty": 1,
+      "start_offset_m": -2.017,
+      "start_yaw_deg": 21.432,
+      "recovery_every": 37
+    },
+    {
+      "seed": 4033,
+      "split": "train",
+      "difficulty": 2,
+      "start_offset_m": 0.655,
+      "start_yaw_deg": -7.268
+    }
+  ],
+  "label_seeds": [
+    0,
+    5,
+    102,
+    201,
+    4004,
+    4020,
+    4021,
+    4022,
+    4023,
+    4026
+  ],
+  "training_seeds": [
+    17,
+    18,
+    19,
+    27,
+    28,
+    29
+  ],
+  "source": {
+    "schema": "stk-reverse-wm-inverse-v1",
+    "architecture": {
+      "width": 512,
+      "spatial_layers": 2,
+      "temporal_layers": 2,
+      "wm_hidden": 128,
+      "image_size": 196
+    },
+    "action_names": [
+      "steer",
+      "acceleration",
+      "brake",
+      "drift",
+      "nitro",
+      "fire",
+      "rescue"
+    ],
+    "history": 4,
+    "intermediate_target_percentages": [
+      86,
+      72,
+      58,
+      43,
+      29,
+      15
+    ],
+    "wm_type": "recursive",
+    "terminal_target": "t+2",
+    "inverse_reference_fraction": 0.5,
+    "inverse_reference_lookahead": 100,
+    "goal_gap_decisions": [
+      8,
+      100
+    ],
+    "inverse_input": "current latent and final predicted latent",
+    "arguments": {
+      "data": "data",
+      "output": ".",
+      "seed": 17,
+      "threads": 4,
+      "device": "cuda",
+      "world_batch": 20,
+      "world_updates": 8000,
+      "inverse_batch": 128,
+      "inverse_updates": 8000,
+      "recurrent_steps": 7,
+      "wm_type": "recursive",
+      "goal_steps": 100,
+      "reference_fraction": 0.5,
+      "max_goal_steps": null
+    },
+    "short_segment_rule": "use the remaining frames only in segments shorter than the nominal gap"
+  }
+}

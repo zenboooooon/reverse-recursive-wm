@@ -1,0 +1,10 @@
+.venv/
+.game-env/
+.assets/
+.cache/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+/runs/
+/work/
+*.log

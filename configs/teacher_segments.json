@@ -1,0 +1,2472 @@
+{
+  "train": [
+    {
+      "split": "train",
+      "track": "lighthouse",
+      "seed": 0,
+      "file": "train_lighthouse_s0_d1/data.npz",
+      "trajectory_sha256": "f477d12fcf3eefc14be4df5b2c2feaecffbe0ec20654a049b9eadade4992c651",
+      "transitions": 404,
+      "archive_sha256": "42b4da5f4cc3cd9a2614983b1ae44ddebb3a1e47752c98de9a94ae6967a7af67"
+    },
+    {
+      "split": "train",
+      "track": "lighthouse",
+      "seed": 101,
+      "file": "train_lighthouse_s101_d1/data.npz",
+      "trajectory_sha256": "68b591006ded9a9c0008431c4cd1a7b546705368dc4cfa246467e7c39c2706af",
+      "transitions": 404,
+      "archive_sha256": "fd9780e0bd974ddab7b7249c35b63c9f0e151f3828f46f96dc9ffca2f2326e3b"
+    },
+    {
+      "split": "train",
+      "track": "lighthouse",
+      "seed": 102,
+      "file": "train_lighthouse_s102_d1/data.npz",
+      "trajectory_sha256": "86335315b06c65e1c1bd2b962254ae6fbc8b16809f1e01d249a81a9fa0d506f2",
+      "transitions": 396,
+      "archive_sha256": "da1f45c12fd6cd2282dec7dc57723942f44d818552218177d0ed7affedf22236"
+    },
+    {
+      "split": "train",
+      "track": "lighthouse",
+      "seed": 103,
+      "file": "train_lighthouse_s103_d2/data.npz",
+      "trajectory_sha256": "0f18cbdd09aa399f0b3d4b10e38e7fd1cd522e5c6d9ceac865400ea4b5049503",
+      "transitions": 343,
+      "archive_sha256": "3f0b21a83c7cf8171ea6cdde0c3406fe52560b464bc72d3326f2a57c6c910f16"
+    },
+    {
+      "split": "train",
+      "track": "lighthouse",
+      "seed": 104,
+      "file": "train_lighthouse_s104_d0/data.npz",
+      "trajectory_sha256": "157e07edbca519c73db3c6edf61651b6f43596c9fb5537348553479348fd654f",
+      "transitions": 574,
+      "archive_sha256": "deaa40910de89b1e7834cfee805c265395893b4d01922a1f99d8c4a4e2384f68"
+    },
+    {
+      "split": "train",
+      "track": "lighthouse",
+      "seed": 105,
+      "file": "train_lighthouse_s105_d1/data.npz",
+      "trajectory_sha256": "cb1cbdfa23d7008a417ed8d9af9d74cf8257c20070cd1e5418dfab4f8d4b673a",
+      "transitions": 411,
+      "archive_sha256": "d506dcd8a4e260a6069560287694de96729d75a6d1a55e2d78cc982d965b06dd"
+    },
+    {
+      "split": "train",
+      "track": "lighthouse",
+      "seed": 106,
+      "file": "train_lighthouse_s106_d1/data.npz",
+      "trajectory_sha256": "0ff922aa093b8e5364d307864b171a2849df72bb53a45f41238eb507eabe7f1e",
+      "transitions": 410,
+      "archive_sha256": "baa242af380a6b288dc7babe4d395e806ffe8db1ebf92c30cf48bcbfaa46c54f"
+    },
+    {
+      "split": "train",
+      "track": "lighthouse",
+      "seed": 201,
+      "file": "train_lighthouse_s201_d1_seg00/data.npz",
+      "trajectory_sha256": "2a8a1e07f93b35d8dc46d6dc7883f5d40a3296b8924cf3ff754de178826bb524",
+      "transitions": 14,
+      "archive_sha256": "6fab338b240c7df4990d4b0b5bbd11c53744b16571de34b67f1bf0bc2b52a335"
+    },
+    {
+      "split": "train",
+      "track": "lighthouse",
+      "seed": 201,
+      "file": "train_lighthouse_s201_d1_seg01/data.npz",
+      "trajectory_sha256": "82a74f6cdd59ca9a871e2563b68eef5881978312a4f4483b3e8bd98ef82db8ac",
+      "transitions": 30,
+      "archive_sha256": "13190c5640f3f87e5c13c0d89ea1830317aac253e56fe0df12db5e274b372ef2"
+    },
+    {
+      "split": "train",
+      "track": "lighthouse",
+      "seed": 201,
+      "file": "train_lighthouse_s201_d1_seg02/data.npz",
+      "trajectory_sha256": "37d11f27959295d9c9f374fe7d73fd44911db9afbc046565a2b5784fabdeccf0",
+      "transitions": 30,
+      "archive_sha256": "d76adcf851aae526d3ac666cb9e24cfdfff6bf8273af714b121045f05b8eb8a5"
+    },
+    {
+      "split": "train",
+      "track": "lighthouse",
+      "seed": 201,
+      "file": "train_lighthouse_s201_d1_seg03/data.npz",
+      "trajectory_sha256": "201daab152dc9b1e25b416282b87bdf61c33dc02b640c672168bf63e1e0139f6",
+      "transitions": 30,
+      "archive_sha256": "b2d9496bb70d7f37e52bcf6c12155e7f3fcce820fa2f288a43c32d38ea03ebf3"
+    },
+    {
+      "split": "train",
+      "track": "lighthouse",
+      "seed": 201,
+      "file": "train_lighthouse_s201_d1_seg04/data.npz",
+      "trajectory_sha256": "de160d82048d872baf1aa479c4c4eab86ad32f326c3d47dcb12324d1f1a3ee71",
+      "transitions": 30,
+      "archive_sha256": "0742ac6a351f6e2dfc6fc6dc0fa339a353b3d5dec97dfabc55ebccc6acf9212f"
+    },
+    {
+      "split": "train",
+      "track": "lighthouse",
+      "seed": 201,
+      "file": "train_lighthouse_s201_d1_seg05/data.npz",
+      "trajectory_sha256": "23be9fad69d03c1b80e6739833353ee6932bce12eba7d3a8a973666d7fdcdbf5",
+      "transitions": 30,
+      "archive_sha256": "68bb10bfcda00d07ddfd7992752d5867d74e09845bc306ce6051cf6f4a5156d2"
+    },
+    {
+      "split": "train",
+      "track": "lighthouse",
+      "seed": 201,
+      "file": "train_lighthouse_s201_d1_seg06/data.npz",
+      "trajectory_sha256": "1e55b081ac51017f5545f50dac0ecf68307afe490baa94f019262301f3f36b3a",
+      "transitions": 30,
+      "archive_sha256": "656f990ef71eb59fd5eaf746cabb8ed2ef050075c9026ccf9f29eedf298eb0b7"
+    },
+    {
+      "split": "train",
+      "track": "lighthouse",
+      "seed": 201,
+      "file": "train_lighthouse_s201_d1_seg07/data.npz",
+      "trajectory_sha256": "c2cf6b4986041276d3ef4ba91378663c8573b03ecb60533941041be41841ea44",
+      "transitions": 30,
+      "archive_sha256": "8e41abc2f25709c43bc3185bf78575b355c8fd37b7d321712995a4ba723344ef"
+    },
+    {
+      "split": "train",
+      "track": "lighthouse",
+      "seed": 201,
+      "file": "train_lighthouse_s201_d1_seg08/data.npz",
+      "trajectory_sha256": "32178b029f80996f2e6e3719dc520e05d59d9b02ca134256caf8a29fd00c3a0d",
+      "transitions": 30,
+      "archive_sha256": "2f7ba823ae741fecf1985fdcca61c1f5d363e9de54b8c78cb11941884e2aa122"
+    },
+    {
+      "split": "train",
+      "track": "lighthouse",
+      "seed": 201,
+      "file": "train_lighthouse_s201_d1_seg09/data.npz",
+      "trajectory_sha256": "cb81917e960d4f0807fb0faed67b18af902b44b4820556d5fb0acc1dde7ee0a7",
+      "transitions": 30,
+      "archive_sha256": "d2ec4cdc58d2f2bea232c747fc6e3343a432e165ce97b99199c40c26bc388c67"
+    },
+    {
+      "split": "train",
+      "track": "lighthouse",
+      "seed": 201,
+      "file": "train_lighthouse_s201_d1_seg10/data.npz",
+      "trajectory_sha256": "56b649e75fb720df8a05840133066e421f8a2858439d360d170d8a88837a4437",
+      "transitions": 30,
+      "archive_sha256": "9709e71238c1c76590a943cb355b315a16ddfbdbf0862dd6cd6caa86cda8a989"
+    },
+    {
+      "split": "train",
+      "track": "lighthouse",
+      "seed": 201,
+      "file": "train_lighthouse_s201_d1_seg11/data.npz",
+      "trajectory_sha256": "fcd24a7eb5c88bbfe2917b4e9bfbab3c3a555988946041451b227b803e0b3392",
+      "transitions": 30,
+      "archive_sha256": "fd78c1469e3e93a9144808b832b1f5c479ff8b405b8deff88170e16db57f4c99"
+    },
+    {
+      "split": "train",
+      "track": "lighthouse",
+      "seed": 201,
+      "file": "train_lighthouse_s201_d1_seg12/data.npz",
+      "trajectory_sha256": "661632a83275133812d336a9c208d6cd804123193cc183c6fa6e5c398d8e9abf",
+      "transitions": 30,
+      "archive_sha256": "fbd47d577a470461a89756a465996573f9e1bd4c63d2444b4e12639bf959e363"
+    },
+    {
+      "split": "train",
+      "track": "lighthouse",
+      "seed": 201,
+      "file": "train_lighthouse_s201_d1_seg13/data.npz",
+      "trajectory_sha256": "cd209fde65fc87a947a2bda35db9adc0ae4f1147eb334f2b1907ed21c7fe537c",
+      "transitions": 30,
+      "archive_sha256": "a9109f9d4048ff3f69dee994b7388be934d3e122dc27ae7236b2ad7f2c78f775"
+    },
+    {
+      "split": "train",
+      "track": "lighthouse",
+      "seed": 202,
+      "file": "train_lighthouse_s202_d1_seg00/data.npz",
+      "trajectory_sha256": "bb63cc0f04d91857441514e0aa082465cfe04005adc681f3b698e584e82aae55",
+      "transitions": 12,
+      "archive_sha256": "341a5849bae44ce31d6428a14c873fee09627e5d549b0fe649d630f4b0ad6975"
+    },
+    {
+      "split": "train",
+      "track": "lighthouse",
+      "seed": 202,
+      "file": "train_lighthouse_s202_d1_seg01/data.npz",
+      "trajectory_sha256": "9ed17645a72ebf1190eb232d11c1278b32a03bd48a3730e474e2b527ea21fa25",
+      "transitions": 30,
+      "archive_sha256": "ef86464f5b7ea6a6a7a1c3782d979ed244dbf9dc1c53a8cdb7b3cff45aabbc61"
+    },
+    {
+      "split": "train",
+      "track": "lighthouse",
+      "seed": 202,
+      "file": "train_lighthouse_s202_d1_seg02/data.npz",
+      "trajectory_sha256": "f14e63884ecf1415cabfb0bea01f754e74dc838e59cf1420097758a8c749f928",
+      "transitions": 30,
+      "archive_sha256": "3a0a3aae42c50aed5d0c6624cf6ac9f9fd3eb6cc08d725725e9444522d69784d"
+    },
+    {
+      "split": "train",
+      "track": "lighthouse",
+      "seed": 202,
+      "file": "train_lighthouse_s202_d1_seg03/data.npz",
+      "trajectory_sha256": "c3637f1234b28f0e4bb8111af8b270290981c155247793ea7b1d0a2d8c2a0f54",
+      "transitions": 30,
+      "archive_sha256": "62dd5ba7dba85d88f2b4818f8b2de766a87cf0730db13e9f12c879aa84062eea"
+    },
+    {
+      "split": "train",
+      "track": "lighthouse",
+      "seed": 202,
+      "file": "train_lighthouse_s202_d1_seg04/data.npz",
+      "trajectory_sha256": "0d1700f43b793390854e5dafba1ca3056fe5f4a30c84dfe192925b21eaeb4f2a",
+      "transitions": 30,
+      "archive_sha256": "4ff7631deb0046472a5a0eb27ab162cad9e26825e365097562365038964906a7"
+    },
+    {
+      "split": "train",
+      "track": "lighthouse",
+      "seed": 202,
+      "file": "train_lighthouse_s202_d1_seg05/data.npz",
+      "trajectory_sha256": "bba35e31d44352c468b4c354faf37e1787f33ee70078f6b6ced779ab8f42b388",
+      "transitions": 30,
+      "archive_sha256": "38bbe232eae7a10056469a676dd5d0ce1e330da2fd830b56aa85d645091fae73"
+    },
+    {
+      "split": "train",
+      "track": "lighthouse",
+      "seed": 202,
+      "file": "train_lighthouse_s202_d1_seg06/data.npz",
+      "trajectory_sha256": "4ffb26c3b89ea50969f6ab9aedfc582be0db532811b851fb47c82413befa5b0a",
+      "transitions": 30,
+      "archive_sha256": "bcdf10cc1b807e7be64790bc9f84bfb635626da12e51fbf06c0945f22f7ece88"
+    },
+    {
+      "split": "train",
+      "track": "lighthouse",
+      "seed": 202,
+      "file": "train_lighthouse_s202_d1_seg07/data.npz",
+      "trajectory_sha256": "72b3a4fffd45dba4a7a0717cb2b86fe8ddf87e0312eaca426408b080d145755f",
+      "transitions": 30,
+      "archive_sha256": "3ee61be90dc1ad73280e3a2149f6deebe0539fa1a30c90b6a70b94f4b011ad64"
+    },
+    {
+      "split": "train",
+      "track": "lighthouse",
+      "seed": 202,
+      "file": "train_lighthouse_s202_d1_seg08/data.npz",
+      "trajectory_sha256": "d9a8fa668c404994aad48e50a22b11ff8c1320461a1e00070956fdb73ec1a248",
+      "transitions": 30,
+      "archive_sha256": "c262825d9b318616948e5d46af8f25184c2678eb2d73cb9f74cb05f6129a8873"
+    },
+    {
+      "split": "train",
+      "track": "lighthouse",
+      "seed": 202,
+      "file": "train_lighthouse_s202_d1_seg09/data.npz",
+      "trajectory_sha256": "6c7da5674f9ae90d10c8b95c0bed9f68cb8df5dc2ccbadaec2bf01b2c23ee074",
+      "transitions": 30,
+      "archive_sha256": "6a823aa9583d728a306a1dc6de10891ca0f4674f1da75408b079abb3cc145274"
+    },
+    {
+      "split": "train",
+      "track": "lighthouse",
+      "seed": 202,
+      "file": "train_lighthouse_s202_d1_seg10/data.npz",
+      "trajectory_sha256": "c639fb356d9d8a3eaeaf83eba2f2873bbf62d0878ea362ad0218de5b0a10bd87",
+      "transitions": 30,
+      "archive_sha256": "41a6c5cabae3cfb1f956293605fad4252cc877c61749d93723176ea1ed84aa4e"
+    },
+    {
+      "split": "train",
+      "track": "lighthouse",
+      "seed": 202,
+      "file": "train_lighthouse_s202_d1_seg11/data.npz",
+      "trajectory_sha256": "cf348d1681ec54ce74a440cc2806916ec9ed6d6eac5c36441320391ee3f25fce",
+      "transitions": 30,
+      "archive_sha256": "ba25fb06db49e56779534b1dad08e0b9acfc3d7687571387a10cdc8fc726b9b6"
+    },
+    {
+      "split": "train",
+      "track": "lighthouse",
+      "seed": 202,
+      "file": "train_lighthouse_s202_d1_seg12/data.npz",
+      "trajectory_sha256": "2b6b5c585a99c7aa33d7af988dc2da2a678712fc9c7b0f0729cbfeab31177a82",
+      "transitions": 30,
+      "archive_sha256": "ebb8eee9ec1d1b289ea3d48a551e76df14fb767b17e34db7b993dfe2693feb62"
+    },
+    {
+      "split": "train",
+      "track": "lighthouse",
+      "seed": 202,
+      "file": "train_lighthouse_s202_d1_seg13/data.npz",
+      "trajectory_sha256": "bc43daabc51657cfc342bfe8a84668c00fd2e2c659686e054a6d5c24e2aebd60",
+      "transitions": 30,
+      "archive_sha256": "2419783e2210bcb17739ca9dfd30dff7a8c73a20a8e85e237054b5b0087ae3a8"
+    },
+    {
+      "split": "train",
+      "track": "lighthouse",
+      "seed": 202,
+      "file": "train_lighthouse_s202_d1_seg14/data.npz",
+      "trajectory_sha256": "07f9e38114c58c05f3f7c7e1a2278b5c9dd8e1a86c91df08ad16aff0cc5d9a5a",
+      "transitions": 22,
+      "archive_sha256": "0eaff7094ac4db3b11ab4b43eb201591a31207e55650ee24b19fd48d2c12ca69"
+    },
+    {
+      "split": "train",
+      "track": "lighthouse",
+      "seed": 203,
+      "file": "train_lighthouse_s203_d0_seg00/data.npz",
+      "trajectory_sha256": "136feb021253d78edf19809543b602925f6de77477c37704814aed0d31330dad",
+      "transitions": 15,
+      "archive_sha256": "b6b2ea6033ed665cf9e1ee3559b8c32265241170fd21a411c53c04fd87129c66"
+    },
+    {
+      "split": "train",
+      "track": "lighthouse",
+      "seed": 203,
+      "file": "train_lighthouse_s203_d0_seg01/data.npz",
+      "trajectory_sha256": "fa2d05630228c04ede856d48ae83671c9bbc71938a162d4e080f5b4ebcabf3cd",
+      "transitions": 30,
+      "archive_sha256": "e852ba76a546e1110678cfb5d664e75f67795368b2632fea70909aa27dd8ffc6"
+    },
+    {
+      "split": "train",
+      "track": "lighthouse",
+      "seed": 203,
+      "file": "train_lighthouse_s203_d0_seg02/data.npz",
+      "trajectory_sha256": "ea2e5589480cb9eff6c3a121705bd80d8246289f3b456453522d7634aec69c34",
+      "transitions": 30,
+      "archive_sha256": "2b803fcf25b7282fb09fdc7b6cc99a2f929b849a3d5c8fe8d8ab3027fe69fef7"
+    },
+    {
+      "split": "train",
+      "track": "lighthouse",
+      "seed": 203,
+      "file": "train_lighthouse_s203_d0_seg03/data.npz",
+      "trajectory_sha256": "c156b910e9bbf758e0e41f7a0b9b1956d388e543558ed570083cb93afcdc989b",
+      "transitions": 30,
+      "archive_sha256": "db03f058533e0be610f10903b4149be8954950d39125d4234def0c5b7f3f7eba"
+    },
+    {
+      "split": "train",
+      "track": "lighthouse",
+      "seed": 203,
+      "file": "train_lighthouse_s203_d0_seg04/data.npz",
+      "trajectory_sha256": "24ed4eeefe7d289620153baecef4f07313b847da466398a86ae997863c32727b",
+      "transitions": 30,
+      "archive_sha256": "0c40fddcdbe0885f2de14f6d7ab106e8f5be5ac06c2b6dae915fcef185b5c6d8"
+    },
+    {
+      "split": "train",
+      "track": "lighthouse",
+      "seed": 203,
+      "file": "train_lighthouse_s203_d0_seg05/data.npz",
+      "trajectory_sha256": "95e2b39068bd23ee9b0bc285afa84fbe41c818c4cc9b0624ba2e690ab7b416c8",
+      "transitions": 30,
+      "archive_sha256": "9dae87ab411274a8525db45bf35b3538ee879d377d675fbabb4a2d5566707c29"
+    },
+    {
+      "split": "train",
+      "track": "lighthouse",
+      "seed": 203,
+      "file": "train_lighthouse_s203_d0_seg06/data.npz",
+      "trajectory_sha256": "c796aa7572515580b9ab59a9cc3a63e3dbee24e18b395fffaad3dd8d5a64d3be",
+      "transitions": 30,
+      "archive_sha256": "6370c7d5b3c8bce1a36ae529e18f66aeb8ff52e21a152571c4e162ecd81d0b06"
+    },
+    {
+      "split": "train",
+      "track": "lighthouse",
+      "seed": 203,
+      "file": "train_lighthouse_s203_d0_seg07/data.npz",
+      "trajectory_sha256": "7a2693491b1660f4c7250c6de87d2cdc8c3d22eef273ed78663fcc65bef3b5ae",
+      "transitions": 30,
+      "archive_sha256": "2dd2639e9471acf8b38438d450df630ed278a06e37951d188116eee827549064"
+    },
+    {
+      "split": "train",
+      "track": "lighthouse",
+      "seed": 203,
+      "file": "train_lighthouse_s203_d0_seg08/data.npz",
+      "trajectory_sha256": "a31083762cf388954adf269f35bd77abce6c7cc7791c57d909051457c9726897",
+      "transitions": 30,
+      "archive_sha256": "3de9fb9f98a5b575f3c54841ff0c5e31d1080e0876ce3d9ef0be2d79158e89c9"
+    },
+    {
+      "split": "train",
+      "track": "lighthouse",
+      "seed": 203,
+      "file": "train_lighthouse_s203_d0_seg09/data.npz",
+      "trajectory_sha256": "31c84bb3f90d38e5f9d50d52dbe0144bbb83df0aee7b6c4ebf0fa3fb53436968",
+      "transitions": 30,
+      "archive_sha256": "0f89e4290f36e002c513f5faf95f1449aa600dce5d066470c2fd095342c25bd6"
+    },
+    {
+      "split": "train",
+      "track": "lighthouse",
+      "seed": 203,
+      "file": "train_lighthouse_s203_d0_seg10/data.npz",
+      "trajectory_sha256": "3a51b27998aafa76a9321dfc31a1f1beac9045f05abc8c30dd6c102c4e968650",
+      "transitions": 30,
+      "archive_sha256": "cf0290f6e628628d1fef4eac2103bcc13530fc19e489f305680a04940feb172b"
+    },
+    {
+      "split": "train",
+      "track": "lighthouse",
+      "seed": 203,
+      "file": "train_lighthouse_s203_d0_seg11/data.npz",
+      "trajectory_sha256": "03f04b3c176649b432feaed737400676c3f8978d9b3f543cf6091e2a8512cf0d",
+      "transitions": 30,
+      "archive_sha256": "5e57ae2e97d7066d1b4922895810a665c04002733c1f12072e8e9d52b45e0bc5"
+    },
+    {
+      "split": "train",
+      "track": "lighthouse",
+      "seed": 203,
+      "file": "train_lighthouse_s203_d0_seg12/data.npz",
+      "trajectory_sha256": "636b58af694cbea8dd26bd778733e8a4a6522a64f279cb9a67a9fa9e5507188b",
+      "transitions": 30,
+      "archive_sha256": "e32f466271be842f55ba313b21f4f5c359dbeefe53c4c66ff67a3415c6ee75d6"
+    },
+    {
+      "split": "train",
+      "track": "lighthouse",
+      "seed": 203,
+      "file": "train_lighthouse_s203_d0_seg13/data.npz",
+      "trajectory_sha256": "c4c4bbeba0275b029573aaac7c91e581627266faa61a4a8d3c256c1439404780",
+      "transitions": 30,
+      "archive_sha256": "1ac1cb1950dc11c030b49b02912ead019bd5a71f94b9867702c313f4cd428036"
+    },
+    {
+      "split": "train",
+      "track": "lighthouse",
+      "seed": 203,
+      "file": "train_lighthouse_s203_d0_seg14/data.npz",
+      "trajectory_sha256": "5cef2319b8beb5e093d18e4a95931e861628c57f914dc92331983418a07073fe",
+      "transitions": 30,
+      "archive_sha256": "a7089b22e38a5a3c0ffa1b349b4c23ba06e938841d4031f1f1f834277892abce"
+    },
+    {
+      "split": "train",
+      "track": "lighthouse",
+      "seed": 203,
+      "file": "train_lighthouse_s203_d0_seg15/data.npz",
+      "trajectory_sha256": "5f54864fd2927e9f630fffa3c67cbd93ea6e35ecf92b7e9d269d2bd166c564f6",
+      "transitions": 30,
+      "archive_sha256": "bc49100c3bf2d4b945786049dec739de58c2b8bdb3d55166c955d44e42325bd8"
+    },
+    {
+      "split": "train",
+      "track": "lighthouse",
+      "seed": 203,
+      "file": "train_lighthouse_s203_d0_seg16/data.npz",
+      "trajectory_sha256": "092794a415bbee0902ac6e0d2099dbbea3da47fff9e705b72843443cb080c36b",
+      "transitions": 30,
+      "archive_sha256": "eb4e1df8ad8c922f661de1c804ef011776c573cf7bfbfccf4d837101f3cc8199"
+    },
+    {
+      "split": "train",
+      "track": "lighthouse",
+      "seed": 203,
+      "file": "train_lighthouse_s203_d0_seg17/data.npz",
+      "trajectory_sha256": "905612ece972af747d0ee73f0463b55f5baceb4c4df3b11cda648d98b5ebdb57",
+      "transitions": 30,
+      "archive_sha256": "c1015a46f5f9d2b3062682e5fc429e22676a399d7e6f5215152c7aaa09062de3"
+    },
+    {
+      "split": "train",
+      "track": "lighthouse",
+      "seed": 203,
+      "file": "train_lighthouse_s203_d0_seg18/data.npz",
+      "trajectory_sha256": "1d268ce7c1a40516a080f51859bdc209da257453f596f07ca99b591b856d0632",
+      "transitions": 30,
+      "archive_sha256": "975422b7121b895a4e3791a1ea6db882f475283447db1e0da132e45482ff4cb6"
+    },
+    {
+      "split": "train",
+      "track": "lighthouse",
+      "seed": 203,
+      "file": "train_lighthouse_s203_d0_seg19/data.npz",
+      "trajectory_sha256": "a2eafdc8c40014b3d0fb39e02bdc55b2af30e97035dfc899440921bc987ca54c",
+      "transitions": 30,
+      "archive_sha256": "ca96eaf09af64717bf0eea5ee919a5ca6870ac9cae72b5bcb1af3cc97c98bb8c"
+    },
+    {
+      "split": "train",
+      "track": "lighthouse",
+      "seed": 203,
+      "file": "train_lighthouse_s203_d0_seg20/data.npz",
+      "trajectory_sha256": "3b2a67bb1111632307634938c68ffee17feb1f69dab66c34d80bf22cd8748963",
+      "transitions": 30,
+      "archive_sha256": "5706a1eb0a15e269cfce5d03cfdcff0d07e7d3c8be22b13531d736300d159f14"
+    },
+    {
+      "split": "train",
+      "track": "lighthouse",
+      "seed": 203,
+      "file": "train_lighthouse_s203_d0_seg21/data.npz",
+      "trajectory_sha256": "1ffc2d86d1e01f3a46f7c8e19ee900e0b0d7579139abcead3e88ffd6f8e06b96",
+      "transitions": 13,
+      "archive_sha256": "7cd8fb2102640de0272a5a6e1d5bf949b56236b7edefbff13d1d9453b7d07795"
+    },
+    {
+      "split": "train",
+      "track": "lighthouse",
+      "seed": 204,
+      "file": "train_lighthouse_s204_d2_seg00/data.npz",
+      "trajectory_sha256": "f83122e0bfe6d37c51453c8e7e4dd93402c78f6e701e49982e808fe7d6dccb24",
+      "transitions": 25,
+      "archive_sha256": "ab60e16d53b1f373fbc61cb905014dd72d4667c08ff3100d814526efc93fdd99"
+    },
+    {
+      "split": "train",
+      "track": "lighthouse",
+      "seed": 204,
+      "file": "train_lighthouse_s204_d2_seg01/data.npz",
+      "trajectory_sha256": "ed33da82efebed78001bc7430b17b42b1856654db3aed105c09d965c51f3b1e2",
+      "transitions": 30,
+      "archive_sha256": "6de4ac9637e9f3ea60d56f54cb573b66e08d781a21f549af65a7a7c97250b506"
+    },
+    {
+      "split": "train",
+      "track": "lighthouse",
+      "seed": 204,
+      "file": "train_lighthouse_s204_d2_seg02/data.npz",
+      "trajectory_sha256": "45fe906e2d51fa145c93cffcef337d4196373a4a377cc250157a381a219f35e6",
+      "transitions": 30,
+      "archive_sha256": "d896d548520ce3415b9d9989bc1fa7662e722a63764278ba98bffa1a860e0f26"
+    },
+    {
+      "split": "train",
+      "track": "lighthouse",
+      "seed": 204,
+      "file": "train_lighthouse_s204_d2_seg03/data.npz",
+      "trajectory_sha256": "1cc94614d494a46c79bd0c42c86e8cfd3d37b9a97df6f15190d56ca34682bb65",
+      "transitions": 30,
+      "archive_sha256": "0a1a86ac021cae62543d95e92c5a5187adf39f0233b5d40c81b512d28b08c441"
+    },
+    {
+      "split": "train",
+      "track": "lighthouse",
+      "seed": 204,
+      "file": "train_lighthouse_s204_d2_seg04/data.npz",
+      "trajectory_sha256": "eb42ff2fc3f5ee1f715e93d73e0fe4e526ff4d6f26906ab0b519d6c1cf4d2bd4",
+      "transitions": 30,
+      "archive_sha256": "e11fdd031c59aabcb18615599741b1662a1cbd8335f7a345c0ba51448be60479"
+    },
+    {
+      "split": "train",
+      "track": "lighthouse",
+      "seed": 204,
+      "file": "train_lighthouse_s204_d2_seg05/data.npz",
+      "trajectory_sha256": "2ed4c08698ec78cd38d65999348b915d9ab64178876ff531ada025bd2614307f",
+      "transitions": 30,
+      "archive_sha256": "6c40419d8c316de10263aa64de57f8fae2de34e0ea426c45fbc2840e52c3926d"
+    },
+    {
+      "split": "train",
+      "track": "lighthouse",
+      "seed": 204,
+      "file": "train_lighthouse_s204_d2_seg06/data.npz",
+      "trajectory_sha256": "748cef50df8895c83bac3d5d1a1bf86db4db431235378bcb054e985c64204efd",
+      "transitions": 30,
+      "archive_sha256": "ba675ee28f78c7a0ca03766396f2836ef293fee631dd4a173f4b343bb0e84571"
+    },
+    {
+      "split": "train",
+      "track": "lighthouse",
+      "seed": 204,
+      "file": "train_lighthouse_s204_d2_seg07/data.npz",
+      "trajectory_sha256": "8a60e21ffeea57eea776642ba6f3b5187fb222849c7884605d292cb22e330742",
+      "transitions": 30,
+      "archive_sha256": "7a67e3164d234df5e9a5e5d10e05ac8612bedcbaed682edd18c7af3fa55e2f61"
+    },
+    {
+      "split": "train",
+      "track": "lighthouse",
+      "seed": 204,
+      "file": "train_lighthouse_s204_d2_seg08/data.npz",
+      "trajectory_sha256": "c8da8a6b5225956097cf4e8597dc2b532aa445302093717d928e078084efbd48",
+      "transitions": 30,
+      "archive_sha256": "6e76cd771c2ae257c81aaa751b05a3d7a4b7feb32ec2b6212b2168b3c83d36f1"
+    },
+    {
+      "split": "train",
+      "track": "lighthouse",
+      "seed": 204,
+      "file": "train_lighthouse_s204_d2_seg09/data.npz",
+      "trajectory_sha256": "f24d10bbfbc6ff9ea5f6039a99de41f4dcb0e07bab390bc6b2c036507f618938",
+      "transitions": 30,
+      "archive_sha256": "82303298ddec55675e40079359dbb8480d2890a85d3f6eef338a41753bf9fd30"
+    },
+    {
+      "split": "train",
+      "track": "lighthouse",
+      "seed": 204,
+      "file": "train_lighthouse_s204_d2_seg10/data.npz",
+      "trajectory_sha256": "eeafc5c41eb4683f1628f4a19268dd3b5bb0c141be83f2068329c3aef4f732ff",
+      "transitions": 30,
+      "archive_sha256": "7ed2533c3b609371391c34ba259271286516e533544ea498d8950ff82b02116a"
+    },
+    {
+      "split": "train",
+      "track": "lighthouse",
+      "seed": 204,
+      "file": "train_lighthouse_s204_d2_seg11/data.npz",
+      "trajectory_sha256": "cd1f86f0057089706cb1aaa2e53d7e0e7f616276a1bcdbca47a272fbd67e7d28",
+      "transitions": 10,
+      "archive_sha256": "1c5addf4eaf35f9c6d13d03ef7a4eff9b2ee79e15798cb24d33905cc4fd42abd"
+    },
+    {
+      "split": "train",
+      "track": "lighthouse",
+      "seed": 205,
+      "file": "train_lighthouse_s205_d1_seg00/data.npz",
+      "trajectory_sha256": "b564a751271d96a983e98df92460b3156f68e06e88be1329cd0e1df14fe9512c",
+      "transitions": 20,
+      "archive_sha256": "3cc296d25eeb10cff6f36a126c53253b212b2f67505a8d9dff9b5c8d88161808"
+    },
+    {
+      "split": "train",
+      "track": "lighthouse",
+      "seed": 205,
+      "file": "train_lighthouse_s205_d1_seg01/data.npz",
+      "trajectory_sha256": "ce991af84d096a269d11d8cc41268ee462d04c8d7fd32efdc3b87fddc5077909",
+      "transitions": 30,
+      "archive_sha256": "d61716b2e3ac300e1f413b3e6c8b870d00e72e7ebf9dc2c0493a6469d8d03dcc"
+    },
+    {
+      "split": "train",
+      "track": "lighthouse",
+      "seed": 205,
+      "file": "train_lighthouse_s205_d1_seg02/data.npz",
+      "trajectory_sha256": "64ed14ce6413cc137325e6228861f7754d817953110ee09f73a0c711ff3ce36b",
+      "transitions": 30,
+      "archive_sha256": "b0ef8162d56ba0af1ce8ed2a27b0e7175e0721e78c78c4c79c68230879533d13"
+    },
+    {
+      "split": "train",
+      "track": "lighthouse",
+      "seed": 205,
+      "file": "train_lighthouse_s205_d1_seg03/data.npz",
+      "trajectory_sha256": "dcf885df4cf2b13e9e5ca67ceba60978297ff739680cbbaa19170a36bb927881",
+      "transitions": 30,
+      "archive_sha256": "387a0e43ac69933d27fd27f675a2c87a2ce0d566f7c03634d738f8b8db9e92c9"
+    },
+    {
+      "split": "train",
+      "track": "lighthouse",
+      "seed": 205,
+      "file": "train_lighthouse_s205_d1_seg04/data.npz",
+      "trajectory_sha256": "b7bcdff9cdb19588be5162b446f2ceaba2f82f5ae0298f6fe417c70ada301e4f",
+      "transitions": 30,
+      "archive_sha256": "3739635844dd7f420a1c97b96b281c9e7b41c9cfbc7ccb0d065847595dbdf60f"
+    },
+    {
+      "split": "train",
+      "track": "lighthouse",
+      "seed": 205,
+      "file": "train_lighthouse_s205_d1_seg05/data.npz",
+      "trajectory_sha256": "453a0cf5ec6a85b6700b44a216bf730a388abde160d8f671f01ad245371bc60c",
+      "transitions": 30,
+      "archive_sha256": "729260b66defd70a1621d91abfedbb311a453c9371d5609e8f03ea261dc2945e"
+    },
+    {
+      "split": "train",
+      "track": "lighthouse",
+      "seed": 205,
+      "file": "train_lighthouse_s205_d1_seg06/data.npz",
+      "trajectory_sha256": "7969ab19865403e5ea6f8cd0d0e0fdeea4a09c9472592a686677905c7450e920",
+      "transitions": 30,
+      "archive_sha256": "aaf0b6bf2c2e87e56fc9f23d1b3f8f68a022e37ba3a010d42d61f763afa3c201"
+    },
+    {
+      "split": "train",
+      "track": "lighthouse",
+      "seed": 205,
+      "file": "train_lighthouse_s205_d1_seg07/data.npz",
+      "trajectory_sha256": "658e499514c39ddb59f185edb0a46267244ef61c4ddc2b2b1544ce90f26ed09e",
+      "transitions": 30,
+      "archive_sha256": "889c3ae42a34cc8dd610ea3e71063a9185473aebf9753396eed66a98a4850906"
+    },
+    {
+      "split": "train",
+      "track": "lighthouse",
+      "seed": 205,
+      "file": "train_lighthouse_s205_d1_seg08/data.npz",
+      "trajectory_sha256": "21070046613a39d4e44d49cf975bdf9e9c4278abe70bb8f751af8b332a355b9b",
+      "transitions": 30,
+      "archive_sha256": "ba23579fb266c3c488fa104fa3db265e88097323c15fe157c3b66180aaf6fb6e"
+    },
+    {
+      "split": "train",
+      "track": "lighthouse",
+      "seed": 205,
+      "file": "train_lighthouse_s205_d1_seg09/data.npz",
+      "trajectory_sha256": "3486a86cd34df6089292bc827f47fbea0cc3b8d326459b80b2694a3c5d31f3e0",
+      "transitions": 30,
+      "archive_sha256": "fb80437795a86cb1f6087920fe70d159e0495d823f10fa32f2aeddf661a32c44"
+    },
+    {
+      "split": "train",
+      "track": "lighthouse",
+      "seed": 205,
+      "file": "train_lighthouse_s205_d1_seg10/data.npz",
+      "trajectory_sha256": "5e09141b1b0b469bba2d51ab1f51de262ed69c2361595109e54c4974cb32058b",
+      "transitions": 30,
+      "archive_sha256": "2bd02450651a5e5797596085a26b98dff286bf5cc81eca3a619f272f8250f5b3"
+    },
+    {
+      "split": "train",
+      "track": "lighthouse",
+      "seed": 205,
+      "file": "train_lighthouse_s205_d1_seg11/data.npz",
+      "trajectory_sha256": "19709af8112fc629aa7b9c3328d856d96409b32a40423fbb55e4afef958352b4",
+      "transitions": 30,
+      "archive_sha256": "5d8ef2fb029e53f0b2fb6e17d85527bec730a4e9800e0dfdb4395732738b4406"
+    },
+    {
+      "split": "train",
+      "track": "lighthouse",
+      "seed": 205,
+      "file": "train_lighthouse_s205_d1_seg12/data.npz",
+      "trajectory_sha256": "f6ac70bca5f9f24a5da2300dba50e4d33b44de3e4ac619e12f7e99bf968b9205",
+      "transitions": 30,
+      "archive_sha256": "5a0dbede28427f4996fb84785daf86f327b08524cbf804dbc7c9bdc953260e60"
+    },
+    {
+      "split": "train",
+      "track": "lighthouse",
+      "seed": 205,
+      "file": "train_lighthouse_s205_d1_seg13/data.npz",
+      "trajectory_sha256": "59a3e43495d5b16941f2ea1ec99c800632fb851658bd8ced914373a9da1ad2dc",
+      "transitions": 30,
+      "archive_sha256": "aa53cfd466a0e4d934f301d374cad447200693262731b5aaef719ee66cec5529"
+    },
+    {
+      "split": "train",
+      "track": "lighthouse",
+      "seed": 205,
+      "file": "train_lighthouse_s205_d1_seg14/data.npz",
+      "trajectory_sha256": "38e6fcf080bb0766cedf6434fab6c3c89478a59066078f61c63aaf3173f6d279",
+      "transitions": 22,
+      "archive_sha256": "c9241ff11f28ca73398aacf85dc4542c8745901950652602fbb4dd1fb2ea4f4b"
+    },
+    {
+      "split": "train",
+      "track": "lighthouse",
+      "seed": 206,
+      "file": "train_lighthouse_s206_d1_seg01/data.npz",
+      "trajectory_sha256": "2cc1aa7866378ad86749942cfe4c9729512341d586419810b4a94d29ed09797f",
+      "transitions": 30,
+      "archive_sha256": "0b919eff1065618e2dae15834e0ae9e7d7cbed3cf590e9aeac915ab6f13e677a"
+    },
+    {
+      "split": "train",
+      "track": "lighthouse",
+      "seed": 206,
+      "file": "train_lighthouse_s206_d1_seg02/data.npz",
+      "trajectory_sha256": "72b0d455e360bffc815030b6fcf5c240b08b103f7ac164ab4ec993b1b93b1a6d",
+      "transitions": 30,
+      "archive_sha256": "dbdaf8a0aa857d83ab00db24787334dcb75deb80e2893e13454d93b2e9095182"
+    },
+    {
+      "split": "train",
+      "track": "lighthouse",
+      "seed": 206,
+      "file": "train_lighthouse_s206_d1_seg03/data.npz",
+      "trajectory_sha256": "361fd89dff7da8047154d3b1721eee73d4db3cb67bd4bed397ca3b232f12bf98",
+      "transitions": 30,
+      "archive_sha256": "61041d09a313dcd219dae06062decb493ed982ab56ee2be0c6f72e2bf0ba643f"
+    },
+    {
+      "split": "train",
+      "track": "lighthouse",
+      "seed": 206,
+      "file": "train_lighthouse_s206_d1_seg04/data.npz",
+      "trajectory_sha256": "8cedead8c733f9d014322d9f5a92acc258fe78cc09e690534cfbf31d9b9b0b61",
+      "transitions": 30,
+      "archive_sha256": "5171599120fad688a7f1f4ffe15b1982f36f0e273cbdbe3c1d4e4e45d35c5c91"
+    },
+    {
+      "split": "train",
+      "track": "lighthouse",
+      "seed": 206,
+      "file": "train_lighthouse_s206_d1_seg05/data.npz",
+      "trajectory_sha256": "a260939c739e045b1b76a9a8494ab22180eef0728bb70e77507b5358dc8352cf",
+      "transitions": 30,
+      "archive_sha256": "34b5a7a25518ec83af7e302bcd97fcd41cefbf783879f180c2478f7db3c8d55a"
+    },
+    {
+      "split": "train",
+      "track": "lighthouse",
+      "seed": 206,
+      "file": "train_lighthouse_s206_d1_seg06/data.npz",
+      "trajectory_sha256": "c39446058b5726e89dade536eed144bc1180fd58bf006fdacf80323788147d1f",
+      "transitions": 30,
+      "archive_sha256": "786e212f948cad97bcf3ee42273aa10be16889a9e01b21f85e5a31727fe8fac2"
+    },
+    {
+      "split": "train",
+      "track": "lighthouse",
+      "seed": 206,
+      "file": "train_lighthouse_s206_d1_seg07/data.npz",
+      "trajectory_sha256": "192c6e1493a9da0833a07b28b7e76fd5a72bb169ea723906c45ca179daad1e84",
+      "transitions": 30,
+      "archive_sha256": "15aef5bceb0a9ac15d4e1a4194f3d395d0ab7ac79e7e6b363f0cada30510892f"
+    },
+    {
+      "split": "train",
+      "track": "lighthouse",
+      "seed": 206,
+      "file": "train_lighthouse_s206_d1_seg08/data.npz",
+      "trajectory_sha256": "d8d02d0dc3f37d06fe8a4b082c54da1f9dc001a3f0536c1e59f65c073f10e771",
+      "transitions": 30,
+      "archive_sha256": "f578ad3fe54971c040654d93ac35e960e91ed4908a141c6fe38ac9c2121f6318"
+    },
+    {
+      "split": "train",
+      "track": "lighthouse",
+      "seed": 206,
+      "file": "train_lighthouse_s206_d1_seg09/data.npz",
+      "trajectory_sha256": "3da75f5538c6e8e757ca3bca3f150127a11a199a252e2a596779c6a569837462",
+      "transitions": 30,
+      "archive_sha256": "e1fcbad1b1c2e86b0825b1df0fa9212d6abaea50a669143470f1be215fbe3c5d"
+    },
+    {
+      "split": "train",
+      "track": "lighthouse",
+      "seed": 206,
+      "file": "train_lighthouse_s206_d1_seg10/data.npz",
+      "trajectory_sha256": "18fff919133ee4725b63cf13d4199659a0c0ace4cf68d0225e5ea24379e2f58c",
+      "transitions": 30,
+      "archive_sha256": "507f057a75e8c954b8abe7ccb623ba1fbde88f907942f34704caae7c95d4ef47"
+    },
+    {
+      "split": "train",
+      "track": "lighthouse",
+      "seed": 206,
+      "file": "train_lighthouse_s206_d1_seg11/data.npz",
+      "trajectory_sha256": "517f10236073bca86aac1140e87b3cc679f55fcaf08324fd96ef73de1538ad27",
+      "transitions": 30,
+      "archive_sha256": "306efd5afad1cf5937f9deaf00657382e2895c1a24e514b605e6dc66803ac46a"
+    },
+    {
+      "split": "train",
+      "track": "lighthouse",
+      "seed": 206,
+      "file": "train_lighthouse_s206_d1_seg12/data.npz",
+      "trajectory_sha256": "82c4b4ad238e4da912dd4d0573efb928df48096ab4a69d2cc3e65c1bf1b717a0",
+      "transitions": 30,
+      "archive_sha256": "6c30ec5ca0eff7b5b37a223b16a6d7aa08db86ab086159f3e48d14856acfcbbd"
+    },
+    {
+      "split": "train",
+      "track": "lighthouse",
+      "seed": 206,
+      "file": "train_lighthouse_s206_d1_seg13/data.npz",
+      "trajectory_sha256": "f97bdacd68cdc7de72dc2f46bf24c6f742f0ddb2069c63e225ddcdadbc6b0cdb",
+      "transitions": 30,
+      "archive_sha256": "cb24495c86b1a437450b9c2489d24f90882052e5b32e587b29bdab70c60f5b0b"
+    },
+    {
+      "split": "train",
+      "track": "lighthouse",
+      "seed": 206,
+      "file": "train_lighthouse_s206_d1_seg14/data.npz",
+      "trajectory_sha256": "8f46c4f4c15efda71b3587160dd39377d14d807f469c2ce6de88584a2f4df3c5",
+      "transitions": 14,
+      "archive_sha256": "8073f07c95963272deb8b48c79d12021a9a946ffb4711c1b51f18288bb257377"
+    },
+    {
+      "split": "train",
+      "track": "lighthouse",
+      "seed": 2,
+      "file": "train_lighthouse_s2_d2/data.npz",
+      "trajectory_sha256": "a0f15cd009cae4c07cf88a6a196a210469fa025ffeee5ef4f18760e61cf4e887",
+      "transitions": 341,
+      "archive_sha256": "082ae775273cfd41f2502d5eaab3e3303d78ee04731be403a7a034e727aa85d1"
+    },
+    {
+      "split": "train",
+      "track": "lighthouse",
+      "seed": 3,
+      "file": "train_lighthouse_s3_d2/data.npz",
+      "trajectory_sha256": "611b52ffb26841dd66d0c8fb5ab846fa9103db8ad0d9e026a149952b3f0f213f",
+      "transitions": 350,
+      "archive_sha256": "ce81efadf0445be9d8cfc5faa0a386db18e92c465ee16c8088893661d1aaa192"
+    },
+    {
+      "split": "train",
+      "track": "lighthouse",
+      "seed": 4001,
+      "file": "train_lighthouse_s4001_d0/data.npz",
+      "trajectory_sha256": "f926883d3503b24a3c804c20a31b4eb83d6e3d06bea7c44d48abfc36e94137f7",
+      "transitions": 621,
+      "archive_sha256": "68e29d1c08cd6b117d1387195a39b6ec63063a3739b6da6dbcd4b11454bb3a10"
+    },
+    {
+      "split": "train",
+      "track": "lighthouse",
+      "seed": 4002,
+      "file": "train_lighthouse_s4002_d1_seg00/data.npz",
+      "trajectory_sha256": "5f45a47f1f869e192df7ea286e09d85db43d10584529a7f79aa324829337a1e5",
+      "transitions": 10,
+      "archive_sha256": "439e97681060435bc2f8973fb2b1d0d600b6f7464e53eb2cb0c4892c07f01b29"
+    },
+    {
+      "split": "train",
+      "track": "lighthouse",
+      "seed": 4002,
+      "file": "train_lighthouse_s4002_d1_seg01/data.npz",
+      "trajectory_sha256": "0ea2f94052f868a5959beac8e01e02e055d76b292e498e1dc2b13e077d21ba60",
+      "transitions": 32,
+      "archive_sha256": "becebef30c0adbfe168ff5f4efb6d0ab0d567f5b421c87dab0f4923db190919d"
+    },
+    {
+      "split": "train",
+      "track": "lighthouse",
+      "seed": 4002,
+      "file": "train_lighthouse_s4002_d1_seg02/data.npz",
+      "trajectory_sha256": "cd81d4b555cf44600fbe5efca6cd49b680e5b5c9cdf84c1b925a97980b244522",
+      "transitions": 32,
+      "archive_sha256": "a4e4212ea2751fb2683a191f8bc68c5c443476c93e27bc496d30c67dc4703213"
+    },
+    {
+      "split": "train",
+      "track": "lighthouse",
+      "seed": 4002,
+      "file": "train_lighthouse_s4002_d1_seg03/data.npz",
+      "trajectory_sha256": "f3742e625d4161d66a59e1fee808d82f02d1349e50daee7de325bc98d20e27cd",
+      "transitions": 32,
+      "archive_sha256": "35615e3bbece290b9289acaaebe58e84e979f64fc68f3e086d608d48d91f2381"
+    },
+    {
+      "split": "train",
+      "track": "lighthouse",
+      "seed": 4002,
+      "file": "train_lighthouse_s4002_d1_seg04/data.npz",
+      "trajectory_sha256": "7273a72b2159d0023a3e986e6a83e0f5a0d6a6ea2d68b06173c4f9a87b375fa8",
+      "transitions": 32,
+      "archive_sha256": "8c6fbdbec3ed0080f174fc2f9f0efb1d922f2f2cc598dbe624c825dc79ad488b"
+    },
+    {
+      "split": "train",
+      "track": "lighthouse",
+      "seed": 4002,
+      "file": "train_lighthouse_s4002_d1_seg05/data.npz",
+      "trajectory_sha256": "2ad5d417bf15051e7165a0f2e304938921052e968a1c55f6701464b81d596488",
+      "transitions": 32,
+      "archive_sha256": "d6a01648f1d3ea4a8eb7447b758d5f1d3a35a70b2e4d4c86e2339a43a20f340b"
+    },
+    {
+      "split": "train",
+      "track": "lighthouse",
+      "seed": 4002,
+      "file": "train_lighthouse_s4002_d1_seg06/data.npz",
+      "trajectory_sha256": "926d67511399c0cf93fddb7bc53bdc33e71ba3581e74d74fa226ed9432387f6f",
+      "transitions": 32,
+      "archive_sha256": "9aa016b6d110d97f515ee98f17887add0affec52e5ff7d8cfa9d9b859fba268d"
+    },
+    {
+      "split": "train",
+      "track": "lighthouse",
+      "seed": 4002,
+      "file": "train_lighthouse_s4002_d1_seg07/data.npz",
+      "trajectory_sha256": "65a0947fed1f3a4037b8715555748e4e6b2c85a5c2cdbc2ff3640af4f3d7beee",
+      "transitions": 32,
+      "archive_sha256": "752368dfe97144c91c4251dcce4245660a990c505d226da3358baf4503bcee3f"
+    },
+    {
+      "split": "train",
+      "track": "lighthouse",
+      "seed": 4002,
+      "file": "train_lighthouse_s4002_d1_seg08/data.npz",
+      "trajectory_sha256": "975674054d7c4606d8f37f8b7e33f025e68099d7ac9551ba62d12bded358ee77",
+      "transitions": 32,
+      "archive_sha256": "9d54fe21ea5c1f699d9c1ffc996172980d527a89454b9f7c5ffcc651a9b2ab62"
+    },
+    {
+      "split": "train",
+      "track": "lighthouse",
+      "seed": 4002,
+      "file": "train_lighthouse_s4002_d1_seg09/data.npz",
+      "trajectory_sha256": "1fce25ebb06e8024740593783082346523ded1bc95e4be07db2159b4de707c37",
+      "transitions": 32,
+      "archive_sha256": "8c23fe051c1674edd738c696eb5f32ff2f170613beb2e36884bc12baa9d41a53"
+    },
+    {
+      "split": "train",
+      "track": "lighthouse",
+      "seed": 4002,
+      "file": "train_lighthouse_s4002_d1_seg10/data.npz",
+      "trajectory_sha256": "b99b4d8b52aa89eeee29c994bf5f9b3d776847f19d5df0d88ab13392c41bedd9",
+      "transitions": 32,
+      "archive_sha256": "54f95dddf837c422b5992de5d18928b10d138845be0da2ccadf26c76821b9832"
+    },
+    {
+      "split": "train",
+      "track": "lighthouse",
+      "seed": 4002,
+      "file": "train_lighthouse_s4002_d1_seg11/data.npz",
+      "trajectory_sha256": "b9ce74ba96301a71f8da40e29fd84dccfa3a2f59bce1a5ebef04614de9c831c7",
+      "transitions": 32,
+      "archive_sha256": "4fea469be56c9d17d4e2f903217277ef72124273c7fbfef1239d823cd5755e1c"
+    },
+    {
+      "split": "train",
+      "track": "lighthouse",
+      "seed": 4002,
+      "file": "train_lighthouse_s4002_d1_seg12/data.npz",
+      "trajectory_sha256": "9636f32a68476a93e0115b1a8c8ba7be1581177fb4ec84d8ff710e51e12ee359",
+      "transitions": 32,
+      "archive_sha256": "f7275f4a3831816282f67f6f70bef95bf87b5dbbae2528d75b321cd22852e79c"
+    },
+    {
+      "split": "train",
+      "track": "lighthouse",
+      "seed": 4002,
+      "file": "train_lighthouse_s4002_d1_seg13/data.npz",
+      "trajectory_sha256": "80c6e708bc83d8812bb1938b92ed07ed7704cce2c5d2eb6eeef9281c30e48714",
+      "transitions": 24,
+      "archive_sha256": "ffc7d90bb67639931a06505e355f2ba243308eccd10e85c801dd18e0b275d515"
+    },
+    {
+      "split": "train",
+      "track": "lighthouse",
+      "seed": 4003,
+      "file": "train_lighthouse_s4003_d2/data.npz",
+      "trajectory_sha256": "b56083ab5d9ff0312200d0cda62917b2241e23613a2e8e8cddf90730bfd4b321",
+      "transitions": 327,
+      "archive_sha256": "6babd870765255219e8f59b5c71e3e6f35a6ffeb8e0dc84a6d6c13b8711f167d"
+    },
+    {
+      "split": "train",
+      "track": "lighthouse",
+      "seed": 4004,
+      "file": "train_lighthouse_s4004_d0/data.npz",
+      "trajectory_sha256": "0470fb26d6b006d5537b6284f6c1a837dc11d33d52179756282e55102ab351ba",
+      "transitions": 632,
+      "archive_sha256": "3fb5af8849f97f4ef70a0ef795090ea9adbea5400eb29f292f2d9443fba377cb"
+    },
+    {
+      "split": "train",
+      "track": "lighthouse",
+      "seed": 4005,
+      "file": "train_lighthouse_s4005_d1_seg00/data.npz",
+      "trajectory_sha256": "466f964e0c0aa68ef76b2570748027550788103cbba29a8dd8707fba4640e8e8",
+      "transitions": 34,
+      "archive_sha256": "b8b4a5d4bec46bdb2e34a15d6fa1bc2535d9ab8087750157215e2b761ce042fe"
+    },
+    {
+      "split": "train",
+      "track": "lighthouse",
+      "seed": 4005,
+      "file": "train_lighthouse_s4005_d1_seg01/data.npz",
+      "trajectory_sha256": "68d71f9b0e897ae4a8a5140ddb2a00bac6933653ad68071ed1c9fd62ee2f8e2a",
+      "transitions": 37,
+      "archive_sha256": "7bb2978e45add6d5274e8e7112ae9362d0bae97fafdb4999ebd5369137b48618"
+    },
+    {
+      "split": "train",
+      "track": "lighthouse",
+      "seed": 4005,
+      "file": "train_lighthouse_s4005_d1_seg02/data.npz",
+      "trajectory_sha256": "9df8542ed2d53edf9628c2d5be99764325e98cc6e94680c92503a83c8c1984e6",
+      "transitions": 37,
+      "archive_sha256": "95fd3866cb8521b9c4e8248b0f208939a27a1a66b356cf295648121a29582b32"
+    },
+    {
+      "split": "train",
+      "track": "lighthouse",
+      "seed": 4005,
+      "file": "train_lighthouse_s4005_d1_seg03/data.npz",
+      "trajectory_sha256": "dfc9b360c22c395aa51298a1dc761c508c5a3536f61d0da1cf9cbedf0ac694e1",
+      "transitions": 37,
+      "archive_sha256": "5e2c4cdce87a4f06184861860047efc828b56f8e35a5b46779ce073a928edf83"
+    },
+    {
+      "split": "train",
+      "track": "lighthouse",
+      "seed": 4005,
+      "file": "train_lighthouse_s4005_d1_seg04/data.npz",
+      "trajectory_sha256": "16923b6f6c07ab18102cf113f23ec81dba58df6ce4ef2147ad77726b52c07ee0",
+      "transitions": 37,
+      "archive_sha256": "bdf7757401288fed06098c969f1d0392a2c4b12691a0a96c3cd5fed207734d3a"
+    },
+    {
+      "split": "train",
+      "track": "lighthouse",
+      "seed": 4005,
+      "file": "train_lighthouse_s4005_d1_seg05/data.npz",
+      "trajectory_sha256": "c1ceabac237b0658c7a3c93eb9b15f9a6e3989912ee186d3998150a782163433",
+      "transitions": 37,
+      "archive_sha256": "0278d44aa63a627ac8bd03928d37648d937e2091f562e979cdfe654cc7853158"
+    },
+    {
+      "split": "train",
+      "track": "lighthouse",
+      "seed": 4005,
+      "file": "train_lighthouse_s4005_d1_seg06/data.npz",
+      "trajectory_sha256": "1f3959bb4b00d1e5780fca7878c8c843b3bd09aa04efa11bb211fd6ee31e0b76",
+      "transitions": 37,
+      "archive_sha256": "1eef088ef86898be14c4cef02792522c809c34b31a05362397962b1b6f241cc6"
+    },
+    {
+      "split": "train",
+      "track": "lighthouse",
+      "seed": 4005,
+      "file": "train_lighthouse_s4005_d1_seg07/data.npz",
+      "trajectory_sha256": "fea01c21e2bc994037c060b6c7a608f6ec67bca25e5a12b26ac5241c0a68c58b",
+      "transitions": 37,
+      "archive_sha256": "9e38fd5f9aa86df092cecd8ddc6d953e04af54a9ccf11bfb0d647299b7f00937"
+    },
+    {
+      "split": "train",
+      "track": "lighthouse",
+      "seed": 4005,
+      "file": "train_lighthouse_s4005_d1_seg08/data.npz",
+      "trajectory_sha256": "52b62201aa64689772403a98691689e3890b72a80f72a75bb03174fabb4b926e",
+      "transitions": 37,
+      "archive_sha256": "0a4a91f55c765ca7b3c0089bfada1046b8f6618a58061dad9a89839f95a8daac"
+    },
+    {
+      "split": "train",
+      "track": "lighthouse",
+      "seed": 4005,
+      "file": "train_lighthouse_s4005_d1_seg09/data.npz",
+      "trajectory_sha256": "c6981b83d294d4b11863101c25a3c1a2990ad7a5cff57255c907c7d778b62240",
+      "transitions": 37,
+      "archive_sha256": "ad927e43a6f55db3a28ee82b0871d0c9b3d51092c7cc3d430afaa0acb6a5d711"
+    },
+    {
+      "split": "train",
+      "track": "lighthouse",
+      "seed": 4005,
+      "file": "train_lighthouse_s4005_d1_seg10/data.npz",
+      "trajectory_sha256": "57e396152a5235a3ea92caa19fe4acc3c7bc061962c6f0df67130076c9302cad",
+      "transitions": 37,
+      "archive_sha256": "1323c233a743d91d49d27018789c9cb8538283e2fd1368dc4e39fd5c62b9d4e4"
+    },
+    {
+      "split": "train",
+      "track": "lighthouse",
+      "seed": 4005,
+      "file": "train_lighthouse_s4005_d1_seg11/data.npz",
+      "trajectory_sha256": "58be193e51a8cf3d27727b5764ee7e3ff8be45ac5d036ac19574cee62cd3c7e5",
+      "transitions": 15,
+      "archive_sha256": "6bf5da9a1780aeb7a2a251b1deba19a035aacc78e697eaaaa36264dfedafb40b"
+    },
+    {
+      "split": "train",
+      "track": "lighthouse",
+      "seed": 4006,
+      "file": "train_lighthouse_s4006_d2/data.npz",
+      "trajectory_sha256": "65f7ec8931299a8b80bfd4c4429ce6262b29c3d589c65b1a86f0c9d80eb90531",
+      "transitions": 343,
+      "archive_sha256": "63672b7a9acafe610a30393132c58478fd4cafb631a26649c25f288b4a593798"
+    },
+    {
+      "split": "train",
+      "track": "lighthouse",
+      "seed": 4007,
+      "file": "train_lighthouse_s4007_d0_seg00/data.npz",
+      "trajectory_sha256": "4b52ab8b9b397aa07890adda201d3349f416bdc4d8299a764b78ca589b5edcb8",
+      "transitions": 34,
+      "archive_sha256": "f1858b6ee0f85040318428d9d2c769e1c7c0c2a30caf91e9c6398bc39fb1f050"
+    },
+    {
+      "split": "train",
+      "track": "lighthouse",
+      "seed": 4007,
+      "file": "train_lighthouse_s4007_d0_seg01/data.npz",
+      "trajectory_sha256": "78d29a4de3696714c7b43f66274501e0d72d43b8da0ecb99a8d9bcfc63dce05a",
+      "transitions": 45,
+      "archive_sha256": "e17fffd20e79f7c6560cac6f666263750f1af04e5aceb0bb32c937f7865f91ce"
+    },
+    {
+      "split": "train",
+      "track": "lighthouse",
+      "seed": 4007,
+      "file": "train_lighthouse_s4007_d0_seg02/data.npz",
+      "trajectory_sha256": "de4fb6ce7b8a10e2377a52cf336a339f0facc167bf54ed63785b55cddbe547b6",
+      "transitions": 45,
+      "archive_sha256": "24bb2a80bab363fbd19f9fcf8790a19e700cccea962291fc329e937883be59a1"
+    },
+    {
+      "split": "train",
+      "track": "lighthouse",
+      "seed": 4007,
+      "file": "train_lighthouse_s4007_d0_seg03/data.npz",
+      "trajectory_sha256": "5fbb56dc33bc67b419eb0073ccb93eca5f3f7c47a946085a753480eac2ad07e7",
+      "transitions": 45,
+      "archive_sha256": "be83b2504db7b8445fbd13d129f78f423691cbdd3d2363422a2cb567259d8132"
+    },
+    {
+      "split": "train",
+      "track": "lighthouse",
+      "seed": 4007,
+      "file": "train_lighthouse_s4007_d0_seg04/data.npz",
+      "trajectory_sha256": "bc8f51e641c02a10645cfea8f65be9eacbeec0e6ed8460a04f859214399ec935",
+      "transitions": 45,
+      "archive_sha256": "beeb69f0ee7a70374bcd7c273f2f96752e9777cb32d088b65e618e3fc457cd63"
+    },
+    {
+      "split": "train",
+      "track": "lighthouse",
+      "seed": 4007,
+      "file": "train_lighthouse_s4007_d0_seg05/data.npz",
+      "trajectory_sha256": "d9f399f47cd112a867baadf1f26e28c78791c90f89ca164b7548f364da52b362",
+      "transitions": 45,
+      "archive_sha256": "c59d564e2bb0f3121e28a64ccc2120b39132f692224960b13abf38143c403626"
+    },
+    {
+      "split": "train",
+      "track": "lighthouse",
+      "seed": 4007,
+      "file": "train_lighthouse_s4007_d0_seg06/data.npz",
+      "trajectory_sha256": "9a057938d0653b78247ad61ea90d8ec68971a0e853637927e07d731014e4353b",
+      "transitions": 45,
+      "archive_sha256": "65eb31ead87afd912b8679ae81013ea02a9157d8330d37aa763b68ee40789aaf"
+    },
+    {
+      "split": "train",
+      "track": "lighthouse",
+      "seed": 4007,
+      "file": "train_lighthouse_s4007_d0_seg07/data.npz",
+      "trajectory_sha256": "e7d594315946f44e412892cceae1ffa90e7b448291ae4b7143af6d76b5674a3c",
+      "transitions": 45,
+      "archive_sha256": "887c29d81861696fa06ca66f78426d6871a4d026cf8b9d0f995e394f93d3985d"
+    },
+    {
+      "split": "train",
+      "track": "lighthouse",
+      "seed": 4007,
+      "file": "train_lighthouse_s4007_d0_seg08/data.npz",
+      "trajectory_sha256": "a2284d2dd5559e96c83e89724c8c5e4595a8b73636a635af8eb89281690667cc",
+      "transitions": 45,
+      "archive_sha256": "9e1520bfece5369e87f37264ecd491aba0936e0a87e74d74cb443cc9f603e61e"
+    },
+    {
+      "split": "train",
+      "track": "lighthouse",
+      "seed": 4007,
+      "file": "train_lighthouse_s4007_d0_seg09/data.npz",
+      "trajectory_sha256": "041f93e57a14269b07e6da0ce84c8699417f513fc72815e93ae4f5b62de6294b",
+      "transitions": 45,
+      "archive_sha256": "3358a470866f840b87c887e7fb0a25f4d718b92efdadbd5b7cd984c003bbc1f4"
+    },
+    {
+      "split": "train",
+      "track": "lighthouse",
+      "seed": 4007,
+      "file": "train_lighthouse_s4007_d0_seg10/data.npz",
+      "trajectory_sha256": "8270a64c48dfee93b25ea2f1cf60f35ee2d6b20081fd1c0b128e207563b309da",
+      "transitions": 45,
+      "archive_sha256": "7d6728b26708d88d6251ba9f7403a3e1a7cdf342326495f6f1b97ed2e903e187"
+    },
+    {
+      "split": "train",
+      "track": "lighthouse",
+      "seed": 4007,
+      "file": "train_lighthouse_s4007_d0_seg11/data.npz",
+      "trajectory_sha256": "7502bfb11b8f02b0480b47767bc21a109ab1ec100883fe8624037809a592110e",
+      "transitions": 45,
+      "archive_sha256": "5fb21e85552e3ef8aa281930d8506a0146865130d35638521ed157543a891995"
+    },
+    {
+      "split": "train",
+      "track": "lighthouse",
+      "seed": 4007,
+      "file": "train_lighthouse_s4007_d0_seg12/data.npz",
+      "trajectory_sha256": "065673f60909eec36c26100169d3ebf747366ca4601de4905a5e14dd967b8809",
+      "transitions": 45,
+      "archive_sha256": "5ba2f56efbbd652c2a09ece6b8989a8f755184f6cf17fc3e96829d25675888a3"
+    },
+    {
+      "split": "train",
+      "track": "lighthouse",
+      "seed": 4007,
+      "file": "train_lighthouse_s4007_d0_seg13/data.npz",
+      "trajectory_sha256": "d8b49dcd6f12b9418ae1bcfa3be4c9934f78d0a4a20c6d4adf11b2670a7148a5",
+      "transitions": 44,
+      "archive_sha256": "32b53622ef29239ca38795220f26f5f9bcb7267a993143c5f516b6e43db64ebf"
+    },
+    {
+      "split": "train",
+      "track": "lighthouse",
+      "seed": 4008,
+      "file": "train_lighthouse_s4008_d1/data.npz",
+      "trajectory_sha256": "d84152f4c3705cda2cffa782d66cf62be418190b126911cc1e2c3f154c1dc224",
+      "transitions": 396,
+      "archive_sha256": "48fe8369764aa311c4b881fe74fd84accc16b357099c9fd2dbd5541d6a3ee7d0"
+    },
+    {
+      "split": "train",
+      "track": "lighthouse",
+      "seed": 4009,
+      "file": "train_lighthouse_s4009_d2/data.npz",
+      "trajectory_sha256": "99aadd64dde5fb08a012e7790ef9cfacf501302d0258dfb8178318f5e088ce4a",
+      "transitions": 371,
+      "archive_sha256": "d9834775ea8a69988145acb91e79c5961befce7fc94e88c10e1b30f4d4ca6d92"
+    },
+    {
+      "split": "train",
+      "track": "lighthouse",
+      "seed": 4010,
+      "file": "train_lighthouse_s4010_d0/data.npz",
+      "trajectory_sha256": "d6532a4b2047007a3775710e6fe551ba8f8ed8107b75bce1a7b653d42a9af250",
+      "transitions": 603,
+      "archive_sha256": "a86088ed908a95d0401a4501d15d58e3278b62f7b8978ca4fecd2007072f59cb"
+    },
+    {
+      "split": "train",
+      "track": "lighthouse",
+      "seed": 4011,
+      "file": "train_lighthouse_s4011_d1_seg00/data.npz",
+      "trajectory_sha256": "baac4f8274994e7d7e31c41a3e399f600865a8d842730d0e42418d72db56e5f7",
+      "transitions": 19,
+      "archive_sha256": "70ff4a316db023f67fbae1bee7dbda87bc2fbe58d33c7ac8c2b93646d64e7624"
+    },
+    {
+      "split": "train",
+      "track": "lighthouse",
+      "seed": 4011,
+      "file": "train_lighthouse_s4011_d1_seg01/data.npz",
+      "trajectory_sha256": "c8047189a546ac5e52fa92c063759480fa4f8dae729660056e0dab7728252ee4",
+      "transitions": 32,
+      "archive_sha256": "00164a96eff006aec67fe2c5760d381f56a1590493dcd9b9b3fff9f61c7282af"
+    },
+    {
+      "split": "train",
+      "track": "lighthouse",
+      "seed": 4011,
+      "file": "train_lighthouse_s4011_d1_seg02/data.npz",
+      "trajectory_sha256": "0648490d18774585ab9aeea3a8519b9c162fab7aa225b7c89f77d12f7bd08675",
+      "transitions": 32,
+      "archive_sha256": "313a48ac430590389d01d78d4f407d7688ee6fb155462573f2a930808d08c3cf"
+    },
+    {
+      "split": "train",
+      "track": "lighthouse",
+      "seed": 4011,
+      "file": "train_lighthouse_s4011_d1_seg03/data.npz",
+      "trajectory_sha256": "6528b54afafa5625367c373b6ef37b54331509933b50b7ea362775c120885ff6",
+      "transitions": 32,
+      "archive_sha256": "950effb0ae96606d8723e4693c60454cd7ba3c011a772b9ceec99cd4b11edade"
+    },
+    {
+      "split": "train",
+      "track": "lighthouse",
+      "seed": 4011,
+      "file": "train_lighthouse_s4011_d1_seg04/data.npz",
+      "trajectory_sha256": "89ae3beb8f7747ce714e7e92372ce3402a283e216d1b46e8e4c798dc3a3069af",
+      "transitions": 32,
+      "archive_sha256": "782412fad90bd33128d38eac094840b6f30682356eab16a8d3847b5dc9239059"
+    },
+    {
+      "split": "train",
+      "track": "lighthouse",
+      "seed": 4011,
+      "file": "train_lighthouse_s4011_d1_seg05/data.npz",
+      "trajectory_sha256": "7e0b1bff51d5e1e18971e95ea53f403107b8bc7836cda656b0914bba2f13ff98",
+      "transitions": 32,
+      "archive_sha256": "f7c9d3c542506e64af448e1a26ea6393a36c1df92a994d18ebc68d14d6020095"
+    },
+    {
+      "split": "train",
+      "track": "lighthouse",
+      "seed": 4011,
+      "file": "train_lighthouse_s4011_d1_seg06/data.npz",
+      "trajectory_sha256": "3fdeffe2ea9d32108b2469e8445b251a298b3066e5acb20846cdde1d81975095",
+      "transitions": 32,
+      "archive_sha256": "c2961f446fea63cdb6fe16400f7288f2e6e693b5670c250f4817192aa81b2798"
+    },
+    {
+      "split": "train",
+      "track": "lighthouse",
+      "seed": 4011,
+      "file": "train_lighthouse_s4011_d1_seg07/data.npz",
+      "trajectory_sha256": "064ec1a63cdc22375aa92e087d557bf29d75df233c7e8f6c1628dfa90ca95f0c",
+      "transitions": 32,
+      "archive_sha256": "d6a66967dbc8ab3040ea6e80f2268221b3d9aa560834dfafa2bb6f9f7d3b1447"
+    },
+    {
+      "split": "train",
+      "track": "lighthouse",
+      "seed": 4011,
+      "file": "train_lighthouse_s4011_d1_seg08/data.npz",
+      "trajectory_sha256": "e4262a9b0fe1048b8e0839979968b8b13b111096b222a6338156926022920f13",
+      "transitions": 32,
+      "archive_sha256": "ef6d345eebc5a22976dc4acee5f434c0e1ee6939e586380f0138e81fe0acf5f3"
+    },
+    {
+      "split": "train",
+      "track": "lighthouse",
+      "seed": 4011,
+      "file": "train_lighthouse_s4011_d1_seg09/data.npz",
+      "trajectory_sha256": "5e5eda8d359ed1d24160ffae2f74c457d21b4cda5aaa1f0a0ca269038c29a376",
+      "transitions": 32,
+      "archive_sha256": "8beac1aa32bf55b1fe7c1eb00793563aabfd2ced7a5c13544dae4efad8ffda6f"
+    },
+    {
+      "split": "train",
+      "track": "lighthouse",
+      "seed": 4011,
+      "file": "train_lighthouse_s4011_d1_seg10/data.npz",
+      "trajectory_sha256": "9e4dc8b788597a4bc05d99a8b4915aed06e291a553603021609457d31b645923",
+      "transitions": 32,
+      "archive_sha256": "5c4291d7dd34459f2bd6e87c528172011f0fe203a101896543ded50dfa46630e"
+    },
+    {
+      "split": "train",
+      "track": "lighthouse",
+      "seed": 4011,
+      "file": "train_lighthouse_s4011_d1_seg11/data.npz",
+      "trajectory_sha256": "8771fa2a19e94ff19a215d7dd56a4a62dd1ad58f74f6b6b542de9981e870e7ae",
+      "transitions": 32,
+      "archive_sha256": "9fa07e0ab6c3b5eb3fee5bfbc8965a35fce61cd739f66e18de3b9c913f2ad005"
+    },
+    {
+      "split": "train",
+      "track": "lighthouse",
+      "seed": 4011,
+      "file": "train_lighthouse_s4011_d1_seg12/data.npz",
+      "trajectory_sha256": "e9bef54130320f9aa48b0808dccd30cbecd72d313c70d92471773d3530c0ee94",
+      "transitions": 32,
+      "archive_sha256": "6f0dcd34afdcd637887c5f3eda14009dc4852dcc565f9a9ca28952009bb58428"
+    },
+    {
+      "split": "train",
+      "track": "lighthouse",
+      "seed": 4011,
+      "file": "train_lighthouse_s4011_d1_seg13/data.npz",
+      "trajectory_sha256": "78406eb0890b3603985d3840abf1da9afad4941f36892cd2e53d5836b7b330ed",
+      "transitions": 24,
+      "archive_sha256": "367434223e011a5826c400b0befde13ba93a5d52004edc287e88a3ad16e3fdf1"
+    },
+    {
+      "split": "train",
+      "track": "lighthouse",
+      "seed": 4012,
+      "file": "train_lighthouse_s4012_d2/data.npz",
+      "trajectory_sha256": "2e7816c54edad6a29c701b4d80e2e69a11ef75f48bb9abc771e446ef0fea32d1",
+      "transitions": 326,
+      "archive_sha256": "6882cc26efd9f862bcb2dd160576f053ae5997d2c18335ef48fd63382bc55f90"
+    },
+    {
+      "split": "train",
+      "track": "lighthouse",
+      "seed": 4013,
+      "file": "train_lighthouse_s4013_d0/data.npz",
+      "trajectory_sha256": "0b6b18126142ac6b9a0010d11377aef74cacc3c721e3c93dce3076d24a0d8fcf",
+      "transitions": 601,
+      "archive_sha256": "9c66e686959c42d059d55f0678afd65a911b7a28f7da5d277804a5e7ea37a8d1"
+    },
+    {
+      "split": "train",
+      "track": "lighthouse",
+      "seed": 4014,
+      "file": "train_lighthouse_s4014_d1_seg00/data.npz",
+      "trajectory_sha256": "c0cd072872253af275c39def77bb9302624c84db1fc86cc63399cc5aca495463",
+      "transitions": 9,
+      "archive_sha256": "ad0dcba271b10c152f67e6a59f966fa35871967ea473ec0118f00db8efaa5332"
+    },
+    {
+      "split": "train",
+      "track": "lighthouse",
+      "seed": 4014,
+      "file": "train_lighthouse_s4014_d1_seg01/data.npz",
+      "trajectory_sha256": "ef78d6950b55a3859874142e22825831fea357e864b700c1dd28a6724f1b4277",
+      "transitions": 37,
+      "archive_sha256": "48341a979f9aeab13157ea7e2d60f2fc482ff1af501181d79ce81fbba817d065"
+    },
+    {
+      "split": "train",
+      "track": "lighthouse",
+      "seed": 4014,
+      "file": "train_lighthouse_s4014_d1_seg02/data.npz",
+      "trajectory_sha256": "1b35524953d5b0c19b6ca8ef23c5b47748b42b929fe5c0b9e50ee226da82fbd7",
+      "transitions": 37,
+      "archive_sha256": "1d9217e753c9546fd75a1bdb58b7470e5aad9cceaf6d884b88e130a9809ed43a"
+    },
+    {
+      "split": "train",
+      "track": "lighthouse",
+      "seed": 4014,
+      "file": "train_lighthouse_s4014_d1_seg03/data.npz",
+      "trajectory_sha256": "dda3519777e8babfa26654d3cfb67e8009bf9fde10b4b5da8f2371317ee47ec4",
+      "transitions": 37,
+      "archive_sha256": "e41c27b5d8846152b6cd4c2f6f6f23641c989148922a08e854d8c2dd31efdd5d"
+    },
+    {
+      "split": "train",
+      "track": "lighthouse",
+      "seed": 4014,
+      "file": "train_lighthouse_s4014_d1_seg04/data.npz",
+      "trajectory_sha256": "4dc169f85a45d044705a684257bc276cb508554fb467c4f48638228929a0bb89",
+      "transitions": 37,
+      "archive_sha256": "a98753e5ad47295a084fff443228a350d8d00498abf420e7ef84b4028f1faf27"
+    },
+    {
+      "split": "train",
+      "track": "lighthouse",
+      "seed": 4014,
+      "file": "train_lighthouse_s4014_d1_seg05/data.npz",
+      "trajectory_sha256": "f508f47f33bbee59434dae266374c790696d081ea1d46c2602b26d86fcfc1345",
+      "transitions": 37,
+      "archive_sha256": "b01344f197f59d79ff049e4a5bf415d048361325bffcc00c85c23f8b80ca66d1"
+    },
+    {
+      "split": "train",
+      "track": "lighthouse",
+      "seed": 4014,
+      "file": "train_lighthouse_s4014_d1_seg06/data.npz",
+      "trajectory_sha256": "c2cff7b22f11e9a075fda9516a19377c88183281f47f4f827dd5d7ae56683f0b",
+      "transitions": 37,
+      "archive_sha256": "698533f077305c0b51bf1c1e3682fa2cc3aa51bf887fad65e814eb1813f7a78f"
+    },
+    {
+      "split": "train",
+      "track": "lighthouse",
+      "seed": 4014,
+      "file": "train_lighthouse_s4014_d1_seg07/data.npz",
+      "trajectory_sha256": "3a3ecc20ee04b66a90947cf279de4fe52a0d9706d7c68c330f53c91c71a72644",
+      "transitions": 37,
+      "archive_sha256": "1a574802f2ca4b16cb2aeec1dc3cd4b1bfcde7579e21ef9fabba865d8b938f9d"
+    },
+    {
+      "split": "train",
+      "track": "lighthouse",
+      "seed": 4014,
+      "file": "train_lighthouse_s4014_d1_seg08/data.npz",
+      "trajectory_sha256": "5c2c8d95c4c5ace67e2082c1f85c5a342a1f41232a7d199d6056af1fc362efe8",
+      "transitions": 37,
+      "archive_sha256": "d400e5df3865337ea55db22535fdf660a49c2768d8c2ec5852a0a569f6a64f55"
+    },
+    {
+      "split": "train",
+      "track": "lighthouse",
+      "seed": 4014,
+      "file": "train_lighthouse_s4014_d1_seg09/data.npz",
+      "trajectory_sha256": "865071398803f81e3ae494454e6c54d52cb1738c4982efac02879f59cc910320",
+      "transitions": 37,
+      "archive_sha256": "e2ad20d7a4fbe2c3bd84eb832e3676a7728491131ab55b1a5d93509481897faf"
+    },
+    {
+      "split": "train",
+      "track": "lighthouse",
+      "seed": 4014,
+      "file": "train_lighthouse_s4014_d1_seg10/data.npz",
+      "trajectory_sha256": "04add5e940bbf830b97657c64d24f7bf3163bf49e8f0929b7b47b5483bb69328",
+      "transitions": 37,
+      "archive_sha256": "5f23522da83005d17eaa70ec1295b5ab8451aa9db1147b93c975410f806d261a"
+    },
+    {
+      "split": "train",
+      "track": "lighthouse",
+      "seed": 4014,
+      "file": "train_lighthouse_s4014_d1_seg11/data.npz",
+      "trajectory_sha256": "da241ed167da05be0cc596966ea742c24455ef86ef995b9e5cf117813b4201c4",
+      "transitions": 35,
+      "archive_sha256": "f78b23e1e541482bb3be339c4c3015d662d0a0cceb0d4afd220e207fdca0f7b5"
+    },
+    {
+      "split": "train",
+      "track": "lighthouse",
+      "seed": 4015,
+      "file": "train_lighthouse_s4015_d2/data.npz",
+      "trajectory_sha256": "2ca48989560e3fb34b8406229e62190e7ac6d59eec99b99d80c7cfffc0f78942",
+      "transitions": 334,
+      "archive_sha256": "211f5c0556987aa610f947c0817250d592f62b1328214d2289c11f68cbf567d0"
+    },
+    {
+      "split": "train",
+      "track": "lighthouse",
+      "seed": 4016,
+      "file": "train_lighthouse_s4016_d0_seg00/data.npz",
+      "trajectory_sha256": "3c1d7e0b6ab781525367caf6cd978dfc0a2abd00aa23d0558575c30c4e14af14",
+      "transitions": 30,
+      "archive_sha256": "bd77cf1a2e6bca34d7f0f869a325834b28f07693e69e3cb63588ff4ddae8b4cd"
+    },
+    {
+      "split": "train",
+      "track": "lighthouse",
+      "seed": 4016,
+      "file": "train_lighthouse_s4016_d0_seg01/data.npz",
+      "trajectory_sha256": "556f598b8f7b224c983f11cf8e0b9eb73492e620984bf054dc8dbff7b93ad4da",
+      "transitions": 45,
+      "archive_sha256": "66b31ab76743eee37c7afa81fc1a8ee331747e2496b07efebf730ef6846d9b89"
+    },
+    {
+      "split": "train",
+      "track": "lighthouse",
+      "seed": 4016,
+      "file": "train_lighthouse_s4016_d0_seg02/data.npz",
+      "trajectory_sha256": "218e6a12012245872e1a805507adab05763500a4d3f934f0a94ff7c1b6e8f036",
+      "transitions": 45,
+      "archive_sha256": "9304734e99297308b6595ef813bde45b6e93c764c184f202888e22078118ace6"
+    },
+    {
+      "split": "train",
+      "track": "lighthouse",
+      "seed": 4016,
+      "file": "train_lighthouse_s4016_d0_seg03/data.npz",
+      "trajectory_sha256": "e53414e53f8d2386215791004f3592fd10409eb4e04211c4d6c3bb8fbe9a896b",
+      "transitions": 45,
+      "archive_sha256": "b7f2ff63d7d43019148c002e5e5fe1071c7a3268d1964270e90ca329aece257c"
+    },
+    {
+      "split": "train",
+      "track": "lighthouse",
+      "seed": 4016,
+      "file": "train_lighthouse_s4016_d0_seg04/data.npz",
+      "trajectory_sha256": "a0f88a01dcc4adf0914ebd42ad186ede08aeba9d1bef5eda69d421acfda5335c",
+      "transitions": 45,
+      "archive_sha256": "1e7275f15f573cdb8e95d19adb2c940b1b45af892894e67cf2b8e4319459c12b"
+    },
+    {
+      "split": "train",
+      "track": "lighthouse",
+      "seed": 4016,
+      "file": "train_lighthouse_s4016_d0_seg05/data.npz",
+      "trajectory_sha256": "62cf0fd27aba7feea33773f0208fcb38ea432536a6965cbc4f81d89a76c2d20d",
+      "transitions": 45,
+      "archive_sha256": "594d54ec2eb69f6bfb284fd7fafb998010629b70d3ced2272463ee9d158354c7"
+    },
+    {
+      "split": "train",
+      "track": "lighthouse",
+      "seed": 4016,
+      "file": "train_lighthouse_s4016_d0_seg06/data.npz",
+      "trajectory_sha256": "3b1d4be02f658ad4b65d9277d19a515cc33bbbec9d173a56c8dd56f48bfb9437",
+      "transitions": 45,
+      "archive_sha256": "8247a6c2c6cb531283917e45b93fb2ae85a6ac54a6c13ea8a85ead4a49209f7e"
+    },
+    {
+      "split": "train",
+      "track": "lighthouse",
+      "seed": 4016,
+      "file": "train_lighthouse_s4016_d0_seg07/data.npz",
+      "trajectory_sha256": "f07f888398dd143c35552ab7c16238bf4918e80b17355df4151f76ee682f51de",
+      "transitions": 45,
+      "archive_sha256": "e70777d4795838fcf609a847f6f6f4ae1d71ae9dfba27aca68814ddbe07e5129"
+    },
+    {
+      "split": "train",
+      "track": "lighthouse",
+      "seed": 4016,
+      "file": "train_lighthouse_s4016_d0_seg08/data.npz",
+      "trajectory_sha256": "67828617a4b2d1fd0e8925968f10bbfecee0757d6c879e9ca572a284f871f812",
+      "transitions": 45,
+      "archive_sha256": "2f0ae046dddf1905b5827e65388f1d1b9421984de8eb04acc55969a5e9bc2cec"
+    },
+    {
+      "split": "train",
+      "track": "lighthouse",
+      "seed": 4016,
+      "file": "train_lighthouse_s4016_d0_seg09/data.npz",
+      "trajectory_sha256": "a8df1d5d735955175e7ee384abcd15bfe59c257cb2c0640334bdb6499bac2f97",
+      "transitions": 45,
+      "archive_sha256": "60228efec98ffc1f0e7de40b7ea760f51ceff754f7001b884015266848d23a4c"
+    },
+    {
+      "split": "train",
+      "track": "lighthouse",
+      "seed": 4016,
+      "file": "train_lighthouse_s4016_d0_seg10/data.npz",
+      "trajectory_sha256": "2a2eabca1a840063c0d9cfeb13d5329af5e35ed13b6db68a2ac0e3d5b49e0ffc",
+      "transitions": 45,
+      "archive_sha256": "30ebed4e6445ed4083e36d1c9e62b22f6864182c21f19d5617e9d258e6456486"
+    },
+    {
+      "split": "train",
+      "track": "lighthouse",
+      "seed": 4016,
+      "file": "train_lighthouse_s4016_d0_seg11/data.npz",
+      "trajectory_sha256": "069a80164d022ae3d592ba47f78c28f199efef91aab3a680dda2ed0f7e0cb61f",
+      "transitions": 45,
+      "archive_sha256": "46da455428857c033b5ff269204a4f332fe9ac8f0cdc52717c629d3a236d2dd7"
+    },
+    {
+      "split": "train",
+      "track": "lighthouse",
+      "seed": 4016,
+      "file": "train_lighthouse_s4016_d0_seg12/data.npz",
+      "trajectory_sha256": "e7186e5021c700a93cea1b41eeeaa4dd6f9eca8393f7871b84818d9a24622612",
+      "transitions": 45,
+      "archive_sha256": "0edb44570a63ac2b431643bf41ed19a7ad986e71866a347bceba6e7554e6fbf9"
+    },
+    {
+      "split": "train",
+      "track": "lighthouse",
+      "seed": 4016,
+      "file": "train_lighthouse_s4016_d0_seg13/data.npz",
+      "trajectory_sha256": "e3ab4aee1774fa57b9060d196207417b3b9ab136a1d136f21ac8f58898b93da9",
+      "transitions": 30,
+      "archive_sha256": "7441221e16922dd3fa53900dcf6201bd87a9ad5fa5f7212a7be926a8c9cc3b78"
+    },
+    {
+      "split": "train",
+      "track": "lighthouse",
+      "seed": 4017,
+      "file": "train_lighthouse_s4017_d1/data.npz",
+      "trajectory_sha256": "574ee6a297f8f862bb903ec9194a8a1004fc5eb04f9935fd9fe2986dc8ff316e",
+      "transitions": 410,
+      "archive_sha256": "26e04b98ad73de9aa9964a277602d2230be91c198135a17ef62d9f3d54845d61"
+    },
+    {
+      "split": "train",
+      "track": "lighthouse",
+      "seed": 4018,
+      "file": "train_lighthouse_s4018_d2/data.npz",
+      "trajectory_sha256": "bf4c16e9f6529307a9ae80ba030cd40c1dab169e7ad816df9c9d51ad29afb5ce",
+      "transitions": 342,
+      "archive_sha256": "dc332f0d77458b0972bb9c2e96e91dafa8aa1608637cbb883ebf14e55ccadb84"
+    },
+    {
+      "split": "train",
+      "track": "lighthouse",
+      "seed": 4019,
+      "file": "train_lighthouse_s4019_d0/data.npz",
+      "trajectory_sha256": "629a6b8cc2c44443969eaef5916d299236f629704d3850c6a2853b447f9259ef",
+      "transitions": 618,
+      "archive_sha256": "7c67d69ad1ac0a2f229a8d02b38cf0beb5a368a6a63f2cdcda2c67b052b77d61"
+    },
+    {
+      "split": "train",
+      "track": "lighthouse",
+      "seed": 4020,
+      "file": "train_lighthouse_s4020_d1_seg00/data.npz",
+      "trajectory_sha256": "6d42f84b77912d938820606913f04369cb3ef2e277d0d845ef5349f1b1647c77",
+      "transitions": 17,
+      "archive_sha256": "26fd9eeea28d7dc997bb6de9578e7e928b47f0dc4b0655fdbf691549d2196d4d"
+    },
+    {
+      "split": "train",
+      "track": "lighthouse",
+      "seed": 4020,
+      "file": "train_lighthouse_s4020_d1_seg01/data.npz",
+      "trajectory_sha256": "3f2343885b11880c489fb5ed11e6f76df2180ace9e5c4cd48e721acea1f89f50",
+      "transitions": 32,
+      "archive_sha256": "334edb8b72cd017b36b21686aa88cf3b184d5ce60bc4239374607802990e0bd9"
+    },
+    {
+      "split": "train",
+      "track": "lighthouse",
+      "seed": 4020,
+      "file": "train_lighthouse_s4020_d1_seg02/data.npz",
+      "trajectory_sha256": "73c9b70b57ddd8a9a8f4fb460dbc23fb3d3cb0c11013767b31c8e5e6e83ab6cf",
+      "transitions": 32,
+      "archive_sha256": "65e4ddbd80da8ec0f6200368f47d2dc4606351b1116a73f8da5a6a06402bb88e"
+    },
+    {
+      "split": "train",
+      "track": "lighthouse",
+      "seed": 4020,
+      "file": "train_lighthouse_s4020_d1_seg03/data.npz",
+      "trajectory_sha256": "6ee9be76b5a3c08633aded0318a1bc671cd5136e53842b824dbcd2d086cabda1",
+      "transitions": 32,
+      "archive_sha256": "f3224374ff33e0119a9797e41de1bb03eb270aa22851d4b11968dc1be3db8a95"
+    },
+    {
+      "split": "train",
+      "track": "lighthouse",
+      "seed": 4020,
+      "file": "train_lighthouse_s4020_d1_seg04/data.npz",
+      "trajectory_sha256": "501a9feabccd9f8e27b271ede0010b1f32372833766d815ba260b77c6773d777",
+      "transitions": 32,
+      "archive_sha256": "a8e139303b26d5293d400640da29af0855e8910dcc12648472272e507285b8a8"
+    },
+    {
+      "split": "train",
+      "track": "lighthouse",
+      "seed": 4020,
+      "file": "train_lighthouse_s4020_d1_seg05/data.npz",
+      "trajectory_sha256": "1270cb97df9e8b703ea10b38e274fe7681b593fa0427b906730c4a4369bec6af",
+      "transitions": 32,
+      "archive_sha256": "d626f817a39193ad98f8340519941287af5032c1421a77bb6366f5c8d3f1b8af"
+    },
+    {
+      "split": "train",
+      "track": "lighthouse",
+      "seed": 4020,
+      "file": "train_lighthouse_s4020_d1_seg06/data.npz",
+      "trajectory_sha256": "5d5692f85d09b09c3edc182d38665eda731300148b8ba13c6cdfc5d05b1fd7c1",
+      "transitions": 32,
+      "archive_sha256": "28ec70a414a71174da2e8399e65aabdfe79f69fa461ccd2161d117713d6f1d9a"
+    },
+    {
+      "split": "train",
+      "track": "lighthouse",
+      "seed": 4020,
+      "file": "train_lighthouse_s4020_d1_seg07/data.npz",
+      "trajectory_sha256": "871c55b65dab61dda7cca4fdcd2c558d29ff4bf97f243d7b644a280f8eb17001",
+      "transitions": 32,
+      "archive_sha256": "174fee90655a536ff1474e8e3ce4b001aeafcd19cbb2ba6f3988ce6f26ba107c"
+    },
+    {
+      "split": "train",
+      "track": "lighthouse",
+      "seed": 4020,
+      "file": "train_lighthouse_s4020_d1_seg08/data.npz",
+      "trajectory_sha256": "48ab4944990a516d1111d58e62a5114390e17f447cc5388e0520f3de3c83f38b",
+      "transitions": 32,
+      "archive_sha256": "eb6b2f275faf49c56e223f8f9cb2aad1bd2c311df9172dbe45f12e4d307a3e78"
+    },
+    {
+      "split": "train",
+      "track": "lighthouse",
+      "seed": 4020,
+      "file": "train_lighthouse_s4020_d1_seg09/data.npz",
+      "trajectory_sha256": "a4ea50ac65248aa0cfe21172c3f7e112a5c5d89d1f660352623f0b34f38f54ef",
+      "transitions": 32,
+      "archive_sha256": "a20a9e6900c791f68cd3f2d51a7a22d6edbbddac668af06eb13ae58c04e95073"
+    },
+    {
+      "split": "train",
+      "track": "lighthouse",
+      "seed": 4020,
+      "file": "train_lighthouse_s4020_d1_seg10/data.npz",
+      "trajectory_sha256": "62311d5aa41f4367ff8565537a1ffa8e4c6350a9d7d99c0ec7833e132655bd0b",
+      "transitions": 32,
+      "archive_sha256": "d48aba411b02b75f5ca77e266c15f3c75a535f14b93e55c02e6a05ef99e177d8"
+    },
+    {
+      "split": "train",
+      "track": "lighthouse",
+      "seed": 4020,
+      "file": "train_lighthouse_s4020_d1_seg11/data.npz",
+      "trajectory_sha256": "b0663e76a0c5a9265933b3f0a3b8c4f595601ac98c9576834874882f588833fb",
+      "transitions": 32,
+      "archive_sha256": "37b8cf310c172c84438855897d361f1bd0907410fe949946b987fa745b24e3b0"
+    },
+    {
+      "split": "train",
+      "track": "lighthouse",
+      "seed": 4020,
+      "file": "train_lighthouse_s4020_d1_seg12/data.npz",
+      "trajectory_sha256": "8164da154d9e91b4678cc36acffbe7926115d56ece23b44de4307a524e5d6939",
+      "transitions": 32,
+      "archive_sha256": "0921b8aebcbe5c701837296245a514084cf8616528bf51dea3e8b00c74dcf6b7"
+    },
+    {
+      "split": "train",
+      "track": "lighthouse",
+      "seed": 4020,
+      "file": "train_lighthouse_s4020_d1_seg13/data.npz",
+      "trajectory_sha256": "8df3a37c53136d83bf67bdd72006257f738cf0ebcd438c51b6db98eb2969940e",
+      "transitions": 26,
+      "archive_sha256": "7607fda2ebf1e8f63fbed8a2311bcf21748aa26572a45c4aff2fab58eadb2022"
+    },
+    {
+      "split": "train",
+      "track": "lighthouse",
+      "seed": 4021,
+      "file": "train_lighthouse_s4021_d2/data.npz",
+      "trajectory_sha256": "ba9a931364b2dd541452d0888f4f7767484a6782b2f3245fb63d8e714344b3aa",
+      "transitions": 335,
+      "archive_sha256": "07b6918f22a81280af814e25b2643593e573269066795d26b6b3ae98af4cc18e"
+    },
+    {
+      "split": "train",
+      "track": "lighthouse",
+      "seed": 4022,
+      "file": "train_lighthouse_s4022_d0/data.npz",
+      "trajectory_sha256": "5890ecbd664c40ddf1e9eaea705d55bbbe689dd57a40d3678082b18c9e9ef3cf",
+      "transitions": 627,
+      "archive_sha256": "22dd72eab1a03c2d62c2c76e001d4639f452c907b9014b971c9e0862989ffc0b"
+    },
+    {
+      "split": "train",
+      "track": "lighthouse",
+      "seed": 4023,
+      "file": "train_lighthouse_s4023_d1_seg00/data.npz",
+      "trajectory_sha256": "3350c698152b23b227afae0c55b1ede8d74fcb6e6850080a1f5942989719e08e",
+      "transitions": 22,
+      "archive_sha256": "1bc2c5f880a0284c4d147bf8aaa8f2dfba4f91eb783d799789e6d1a1840e1953"
+    },
+    {
+      "split": "train",
+      "track": "lighthouse",
+      "seed": 4023,
+      "file": "train_lighthouse_s4023_d1_seg01/data.npz",
+      "trajectory_sha256": "a80cb7aa5c1359fb34ee32e211083cad09f08920141218489037c9ea1da67c19",
+      "transitions": 37,
+      "archive_sha256": "a74887be1376b83b26ed8c3198be722d62aed1d6625490f215ba637a45ed2576"
+    },
+    {
+      "split": "train",
+      "track": "lighthouse",
+      "seed": 4023,
+      "file": "train_lighthouse_s4023_d1_seg02/data.npz",
+      "trajectory_sha256": "ad4f5a771e006f81d65f3c084a7970f94b23720812f8d9b6ffe18315f026e153",
+      "transitions": 37,
+      "archive_sha256": "b3737affdbba414b512bed6cca6c015325b7d4b1e9adb143dad2747bccb97a43"
+    },
+    {
+      "split": "train",
+      "track": "lighthouse",
+      "seed": 4023,
+      "file": "train_lighthouse_s4023_d1_seg03/data.npz",
+      "trajectory_sha256": "1609b2429ffd3c3e93c84c9a0fc0f0bf7b41b2ae6379ea75ffe2940bf63ef007",
+      "transitions": 37,
+      "archive_sha256": "de36b3e6dd168746c5c1c5c8a89dbe0ace75d121eb12490f4ffd4ae8b16bf22e"
+    },
+    {
+      "split": "train",
+      "track": "lighthouse",
+      "seed": 4023,
+      "file": "train_lighthouse_s4023_d1_seg04/data.npz",
+      "trajectory_sha256": "cc29904661473ae41cb5c9c949caca794e34a7e662caf91cab4265ac938f28da",
+      "transitions": 37,
+      "archive_sha256": "6a0d03a815859392353bede06a9f77f8f04ee8fa44eae75a777f9de1930c483f"
+    },
+    {
+      "split": "train",
+      "track": "lighthouse",
+      "seed": 4023,
+      "file": "train_lighthouse_s4023_d1_seg05/data.npz",
+      "trajectory_sha256": "d5def311915706efa7c8f14b6979ceb6c1246bd8d38611ed74069527dae6650b",
+      "transitions": 37,
+      "archive_sha256": "643ab4cc9f5297046a71e0495538d87be46fa446f44c17e9e03198d62e69ab8d"
+    },
+    {
+      "split": "train",
+      "track": "lighthouse",
+      "seed": 4023,
+      "file": "train_lighthouse_s4023_d1_seg06/data.npz",
+      "trajectory_sha256": "9afea707c09c11fb6e679e8f1f3f70d81ab17bfaeae20ee1ca05b3dbc8c9d5c7",
+      "transitions": 37,
+      "archive_sha256": "772d9551b2330714c94efc77aa67bd0a6f5bade25b2c54b04006bd9a33f638c5"
+    },
+    {
+      "split": "train",
+      "track": "lighthouse",
+      "seed": 4023,
+      "file": "train_lighthouse_s4023_d1_seg07/data.npz",
+      "trajectory_sha256": "a93627558583696c195c8bc009a70d42da6eff20af494aeb10c3f6665a7a98ff",
+      "transitions": 37,
+      "archive_sha256": "53dfa6d8cc81e5b6d51bff8b55be79c314360274a1dcec56dd24ac6e5c52f6fa"
+    },
+    {
+      "split": "train",
+      "track": "lighthouse",
+      "seed": 4023,
+      "file": "train_lighthouse_s4023_d1_seg08/data.npz",
+      "trajectory_sha256": "6d717684ab4b80c7234d8d46693eec583053be261b4e194a86252df7c38588e0",
+      "transitions": 37,
+      "archive_sha256": "4ef9f59b49e3295af62536fb37d5824740254f38dac69d0cd07d352ae2377bc2"
+    },
+    {
+      "split": "train",
+      "track": "lighthouse",
+      "seed": 4023,
+      "file": "train_lighthouse_s4023_d1_seg09/data.npz",
+      "trajectory_sha256": "a71c9c09de7870a1955e1884edaa9dadd86205ed648b2059e556be926c73f9ea",
+      "transitions": 37,
+      "archive_sha256": "cf72efde23cb975de8a454d6085a50854d57f6f9c6984c54fff54f1fdd820dea"
+    },
+    {
+      "split": "train",
+      "track": "lighthouse",
+      "seed": 4023,
+      "file": "train_lighthouse_s4023_d1_seg10/data.npz",
+      "trajectory_sha256": "02abd74bc12ed0522ace232ba63a73b700f986cfa1536d88b70ddae243c91272",
+      "transitions": 37,
+      "archive_sha256": "f86e6183d80a329e85fbf8c43424b5f4322d8a91e33cc038eb237e5d2a20e1cf"
+    },
+    {
+      "split": "train",
+      "track": "lighthouse",
+      "seed": 4023,
+      "file": "train_lighthouse_s4023_d1_seg11/data.npz",
+      "trajectory_sha256": "fd6e5157b8bdcd0b003d232848bbd94476c6164ed7d4471ccb733902136420b2",
+      "transitions": 11,
+      "archive_sha256": "94ec782be083a19e3245fb7ed5785d52e119e824b3c608193b4dc5147ffbb2ad"
+    },
+    {
+      "split": "train",
+      "track": "lighthouse",
+      "seed": 4024,
+      "file": "train_lighthouse_s4024_d2/data.npz",
+      "trajectory_sha256": "94592f4a8930232fe9f4f1b4a50b9ebff8726e415fef2add0c39cbb7b3f35f1e",
+      "transitions": 338,
+      "archive_sha256": "b71590466716300879441f02a642b98ce061d18ced57e2c5683d7ed209ec36dc"
+    },
+    {
+      "split": "train",
+      "track": "lighthouse",
+      "seed": 4025,
+      "file": "train_lighthouse_s4025_d0_seg00/data.npz",
+      "trajectory_sha256": "ff13f57859645cb9a20a417269f90f8460736f1d0037dfdaee46fca4f0b90125",
+      "transitions": 29,
+      "archive_sha256": "aa5e061c574858c80ccc2443e7336dc9566c76633c6883be7cd6956414647e1a"
+    },
+    {
+      "split": "train",
+      "track": "lighthouse",
+      "seed": 4025,
+      "file": "train_lighthouse_s4025_d0_seg01/data.npz",
+      "trajectory_sha256": "cd053bed56a67cb726b04d64e9c30b777154a33c2fe3a42dc69ca1d18d8ebaac",
+      "transitions": 45,
+      "archive_sha256": "2be6a65056e946202baa4185adbfedeb6130669f065c56a943e68ef81e864187"
+    },
+    {
+      "split": "train",
+      "track": "lighthouse",
+      "seed": 4025,
+      "file": "train_lighthouse_s4025_d0_seg02/data.npz",
+      "trajectory_sha256": "69bf77a0d920dd9adeaf2c480e62df89cc680030a425baaadcd0062c9215598f",
+      "transitions": 45,
+      "archive_sha256": "5183ffaba56b9d06fd5ec536e86fd54e45f741055b447e09bcc9f00d14151820"
+    },
+    {
+      "split": "train",
+      "track": "lighthouse",
+      "seed": 4025,
+      "file": "train_lighthouse_s4025_d0_seg03/data.npz",
+      "trajectory_sha256": "6c521b7890a15f03e8be65691fa2ae3d2a55d769ce89c2d5a1f0285665a4c2c1",
+      "transitions": 45,
+      "archive_sha256": "e92f3e67b3c12efbdab69e672753d300f55434bc801af197283351bb980f5091"
+    },
+    {
+      "split": "train",
+      "track": "lighthouse",
+      "seed": 4025,
+      "file": "train_lighthouse_s4025_d0_seg04/data.npz",
+      "trajectory_sha256": "33fc2f16dea8374acf2c08ce506276412c29a72461b429089df9b3fd7d054be9",
+      "transitions": 45,
+      "archive_sha256": "5a98e73b952f216c60b4a3e732bbddc25d71fc346c9d43e4d9b1d84e0ee714a1"
+    },
+    {
+      "split": "train",
+      "track": "lighthouse",
+      "seed": 4025,
+      "file": "train_lighthouse_s4025_d0_seg05/data.npz",
+      "trajectory_sha256": "aec58889f929e72b9d87b85af3ff7a183e92ed5b9791cb403285e75e6eb1a523",
+      "transitions": 45,
+      "archive_sha256": "6b54ff377f5e05629267c79bfe38d72f052c7bc32abe70dbf8aa8a75b7b338d9"
+    },
+    {
+      "split": "train",
+      "track": "lighthouse",
+      "seed": 4025,
+      "file": "train_lighthouse_s4025_d0_seg06/data.npz",
+      "trajectory_sha256": "2ff5c66cbe9ea20df3b66be04b1a37c448e284b09b0d51453f20f4525d0808f6",
+      "transitions": 45,
+      "archive_sha256": "dd816f877163f174a8265806ac3fb1eef660a97773e0a61822d91c72bc52d300"
+    },
+    {
+      "split": "train",
+      "track": "lighthouse",
+      "seed": 4025,
+      "file": "train_lighthouse_s4025_d0_seg07/data.npz",
+      "trajectory_sha256": "7280f82181ebfc206d642fc5434bbf364189cdc22b7c4f1c8291fccdf0ff00b3",
+      "transitions": 45,
+      "archive_sha256": "d1419cb9b6dbc4721ce4f06a53549005075c467aa21738d8a085180480e676ec"
+    },
+    {
+      "split": "train",
+      "track": "lighthouse",
+      "seed": 4025,
+      "file": "train_lighthouse_s4025_d0_seg08/data.npz",
+      "trajectory_sha256": "a245d3c502da907482c992a6eab424ba429e9895d65d985f25c6b34c6394bb7e",
+      "transitions": 45,
+      "archive_sha256": "4986c1e4fa1ca5531e58e8a895fa7344708d6f3c7dcb3df15bd71bd53addb617"
+    },
+    {
+      "split": "train",
+      "track": "lighthouse",
+      "seed": 4025,
+      "file": "train_lighthouse_s4025_d0_seg09/data.npz",
+      "trajectory_sha256": "cf945da9eca2c7fc6823fe39e228f6e70cd9480c8edb1ae7f6e952ada85b5b5d",
+      "transitions": 45,
+      "archive_sha256": "a266c86769f869da35e1370fd538eb116b0cb30054de3ccfb5378236cd9eacb8"
+    },
+    {
+      "split": "train",
+      "track": "lighthouse",
+      "seed": 4025,
+      "file": "train_lighthouse_s4025_d0_seg10/data.npz",
+      "trajectory_sha256": "c7f1cacfb5b10dbd16482f9a866a42110f60c4e4138c955306b404170a6bac07",
+      "transitions": 45,
+      "archive_sha256": "e4816d42974f43f738f4d54df3adb11156feaffb305a1428aa98aa815ff0863e"
+    },
+    {
+      "split": "train",
+      "track": "lighthouse",
+      "seed": 4025,
+      "file": "train_lighthouse_s4025_d0_seg11/data.npz",
+      "trajectory_sha256": "0dcb76e2775ca7f0085b69d226746c11bfcfabbe1459cdcd411dd2142eeddf72",
+      "transitions": 45,
+      "archive_sha256": "3570d2192ee5d6133230885a1569a2118668118b44ff90619a607816ce483ecd"
+    },
+    {
+      "split": "train",
+      "track": "lighthouse",
+      "seed": 4025,
+      "file": "train_lighthouse_s4025_d0_seg12/data.npz",
+      "trajectory_sha256": "c184b32d9b8412a4eb3cc3750fd8cad41bf692142834ff2d728e57043cf13877",
+      "transitions": 45,
+      "archive_sha256": "c4e9db6c9e78738b297ba7a0cf11387732e88a4d0a880d930086605031602c39"
+    },
+    {
+      "split": "train",
+      "track": "lighthouse",
+      "seed": 4025,
+      "file": "train_lighthouse_s4025_d0_seg13/data.npz",
+      "trajectory_sha256": "663efb7b056f34bf6772d00a8045e65dadfc9a0ece9bf3820f9310ccbdcef26b",
+      "transitions": 45,
+      "archive_sha256": "ece6976ad72b6dcd502b2240a2c795bd2052340613f15b7fb832f6e55dd54a76"
+    },
+    {
+      "split": "train",
+      "track": "lighthouse",
+      "seed": 4025,
+      "file": "train_lighthouse_s4025_d0_seg14/data.npz",
+      "trajectory_sha256": "9afe359da035bc3bfbbc214071506397b1b2bf32aa828e8ca8c7f34e098e9bc4",
+      "transitions": 8,
+      "archive_sha256": "d20df35e7732393876cadc219794e6d8f4bdcbda7b428244eb7c6096a9e8e258"
+    },
+    {
+      "split": "train",
+      "track": "lighthouse",
+      "seed": 4026,
+      "file": "train_lighthouse_s4026_d1/data.npz",
+      "trajectory_sha256": "44c83a8b8d8e42f75fce444c3bbc030f18c92aed252c5420ac5cac46eb44aa40",
+      "transitions": 428,
+      "archive_sha256": "bf6e4882f8ad7cfd30c1b02af80438debebfcf26c349bdbc878dc3a73c27abf1"
+    },
+    {
+      "split": "train",
+      "track": "lighthouse",
+      "seed": 4027,
+      "file": "train_lighthouse_s4027_d2/data.npz",
+      "trajectory_sha256": "80c8c92475ab52027d910b00bf4062292029c38727a055d4e43854fcbb43469c",
+      "transitions": 351,
+      "archive_sha256": "79c6ef4615a617a4fe6c65195ba8be2c261de32e07cc8dc3e2679433e06a6291"
+    },
+    {
+      "split": "train",
+      "track": "lighthouse",
+      "seed": 4028,
+      "file": "train_lighthouse_s4028_d0/data.npz",
+      "trajectory_sha256": "065faad4cf06513611f930fc541a68f893fd34025c8e1f92d67607b7fbbcf2f5",
+      "transitions": 582,
+      "archive_sha256": "52042b422064d36f8779b553fa80ac9571af7ab214d1d6263c0bd3aa0e24a0ac"
+    },
+    {
+      "split": "train",
+      "track": "lighthouse",
+      "seed": 4029,
+      "file": "train_lighthouse_s4029_d1_seg00/data.npz",
+      "trajectory_sha256": "32e477366b20fe4a56b8594129d4d933014f337e7b74d35a8a7e93a24d4ce11d",
+      "transitions": 29,
+      "archive_sha256": "f4ea0622a4388bba205576eb52d8fccb18f5fe7451bd243f87c8e68025052af7"
+    },
+    {
+      "split": "train",
+      "track": "lighthouse",
+      "seed": 4029,
+      "file": "train_lighthouse_s4029_d1_seg01/data.npz",
+      "trajectory_sha256": "ef15cd6da082a02878ea7e61d966ec777e5ecf78b66d7ca7bdb99ece4cf8722b",
+      "transitions": 32,
+      "archive_sha256": "a7474cc711795d6b57dda40a02711a20ede4ce6ea7043406bf41bf7119f6aca1"
+    },
+    {
+      "split": "train",
+      "track": "lighthouse",
+      "seed": 4029,
+      "file": "train_lighthouse_s4029_d1_seg02/data.npz",
+      "trajectory_sha256": "37c80c2628c0cf312c626432a2929b69e1747801ab2c912f0ff4cc334aaf0047",
+      "transitions": 32,
+      "archive_sha256": "31903866a1a03364c1d271dedc3ae1d90385ba07b5ca2d017e51f82daeadba3f"
+    },
+    {
+      "split": "train",
+      "track": "lighthouse",
+      "seed": 4029,
+      "file": "train_lighthouse_s4029_d1_seg03/data.npz",
+      "trajectory_sha256": "bab6a1be2e15c3cef9f516547444da4064707cb1014d76f32d6ea8e62d14ec1e",
+      "transitions": 32,
+      "archive_sha256": "49c48f8cb333d9e5f1bd31f1e3bf3982832a24a8774992e3dc843b35535eb0b1"
+    },
+    {
+      "split": "train",
+      "track": "lighthouse",
+      "seed": 4029,
+      "file": "train_lighthouse_s4029_d1_seg04/data.npz",
+      "trajectory_sha256": "db3a31cd22f36dbf58c344c8aeed2a44d02e0c1a127fb88ad4fa9e02e54b6569",
+      "transitions": 32,
+      "archive_sha256": "ad21de9b81798262abbd11bf4068b3cfd02fd84b2b7d321b94670641755fe9d2"
+    },
+    {
+      "split": "train",
+      "track": "lighthouse",
+      "seed": 4029,
+      "file": "train_lighthouse_s4029_d1_seg05/data.npz",
+      "trajectory_sha256": "ac416f9a8c5defd6a3b32011f9553968fd7dd1368b7dd1107dd22d0ed5bd423d",
+      "transitions": 32,
+      "archive_sha256": "5fe68a8e45b43e16a907e3f4826f8dee0ac87502c8d6fd71bc9bb0b42b4cef57"
+    },
+    {
+      "split": "train",
+      "track": "lighthouse",
+      "seed": 4029,
+      "file": "train_lighthouse_s4029_d1_seg06/data.npz",
+      "trajectory_sha256": "cc8394ea3b4d4b7ef492b891248a3e73612ab6bc876c5df53120b810fbf7d790",
+      "transitions": 32,
+      "archive_sha256": "e2ad75e717505a00fdaf449de0f5947e227530da5231e0727f74a8a410224cf4"
+    },
+    {
+      "split": "train",
+      "track": "lighthouse",
+      "seed": 4029,
+      "file": "train_lighthouse_s4029_d1_seg07/data.npz",
+      "trajectory_sha256": "783c27377a3460e70c2fc8de0eef2604058b7bc2344a8d024fe836b789f81daf",
+      "transitions": 32,
+      "archive_sha256": "c8678a28da4914efd2cf699a10579f1f4ba932a7ed4e9fa7fcddcf363f1d26a5"
+    },
+    {
+      "split": "train",
+      "track": "lighthouse",
+      "seed": 4029,
+      "file": "train_lighthouse_s4029_d1_seg08/data.npz",
+      "trajectory_sha256": "5952ed934265101b1e7272a2a338a00f0bf2554edc64a1bd8bcdaad3b4f1f3c1",
+      "transitions": 32,
+      "archive_sha256": "9e04420733ded3bf0c35771ac1862ab67c8d9b0e19c4d87e9088cf7b9b01b556"
+    },
+    {
+      "split": "train",
+      "track": "lighthouse",
+      "seed": 4029,
+      "file": "train_lighthouse_s4029_d1_seg09/data.npz",
+      "trajectory_sha256": "222408bcc3ed90e63fa309e6fdf12cac2bd9bbe31e7bbb97fbf8490fdf0e696e",
+      "transitions": 32,
+      "archive_sha256": "e0ee420c45b4ba42c70888ae3a566cbebe03b4d69c777964b3b0fc2b820c813d"
+    },
+    {
+      "split": "train",
+      "track": "lighthouse",
+      "seed": 4029,
+      "file": "train_lighthouse_s4029_d1_seg10/data.npz",
+      "trajectory_sha256": "d91cb06e6576d7b363adfdeab7bb8e4bac6d0b417daf0e1d19cc11feb644b260",
+      "transitions": 32,
+      "archive_sha256": "9ecdae034a166bc4170d6d6c5905c68fd26d358f67edb35e71c672b21ba40e92"
+    },
+    {
+      "split": "train",
+      "track": "lighthouse",
+      "seed": 4029,
+      "file": "train_lighthouse_s4029_d1_seg11/data.npz",
+      "trajectory_sha256": "907113284e34ce86e63941863aa6dc5a21a0960157d2e40b40ada288b967c683",
+      "transitions": 32,
+      "archive_sha256": "722a042cbac2c4f01fadc2b5eed6c9e2e9664e31fe48b85a00dffe4c47e344d9"
+    },
+    {
+      "split": "train",
+      "track": "lighthouse",
+      "seed": 4029,
+      "file": "train_lighthouse_s4029_d1_seg12/data.npz",
+      "trajectory_sha256": "6ccc7518d0073dbe9398491b95ed77a9b6d50377e8876831d12dd15f0c9e066a",
+      "transitions": 31,
+      "archive_sha256": "fffb9d06d416286b615a0255ad8ff0a5d4b387af5eea3a065aca39f874df4b9c"
+    },
+    {
+      "split": "train",
+      "track": "lighthouse",
+      "seed": 4030,
+      "file": "train_lighthouse_s4030_d2/data.npz",
+      "trajectory_sha256": "70c23cdb074e911bcdc7fdd2ace54265e1c55cf86cbe1005c668fddbd6c7faff",
+      "transitions": 334,
+      "archive_sha256": "12a63cdf2e9d31bde640123eff5aa68db51861d8dac58721879086f20c1cf0e7"
+    },
+    {
+      "split": "train",
+      "track": "lighthouse",
+      "seed": 4031,
+      "file": "train_lighthouse_s4031_d0/data.npz",
+      "trajectory_sha256": "339bbc423ebc5e662d229e7357e684af1330c311a170628a6cc9041f38280a5b",
+      "transitions": 621,
+      "archive_sha256": "799746de3263ec491df0e3c6eb4c3230686171f432f091f1d1c588260194710a"
+    },
+    {
+      "split": "train",
+      "track": "lighthouse",
+      "seed": 4032,
+      "file": "train_lighthouse_s4032_d1_seg00/data.npz",
+      "trajectory_sha256": "e8943aba03215eaa0125bd3c0f5c4ac737a5e657235a8ebecfa6fefd3d37bf7c",
+      "transitions": 17,
+      "archive_sha256": "7e6e6d5180bea4a6ed581acb7290d0d3070a78ef942862fc43a92285a7267a00"
+    },
+    {
+      "split": "train",
+      "track": "lighthouse",
+      "seed": 4032,
+      "file": "train_lighthouse_s4032_d1_seg01/data.npz",
+      "trajectory_sha256": "ffc9498ab077da44e84e4bd3270ca5e8bebad9b5e95fc2e1864edbc129799e48",
+      "transitions": 37,
+      "archive_sha256": "92c69970beb4182a0d994707edbc4dbe249235edb31545717f308b001c1fbaa9"
+    },
+    {
+      "split": "train",
+      "track": "lighthouse",
+      "seed": 4032,
+      "file": "train_lighthouse_s4032_d1_seg02/data.npz",
+      "trajectory_sha256": "08ee9301a24587a8f449f640d64cbf13fdb48d3780fadeee8bc0c35056adc693",
+      "transitions": 37,
+      "archive_sha256": "789ae82217ddb1a3c9fa6ccafe59e26e70147d8aedd9e0e966e1a21f546d683c"
+    },
+    {
+      "split": "train",
+      "track": "lighthouse",
+      "seed": 4032,
+      "file": "train_lighthouse_s4032_d1_seg03/data.npz",
+      "trajectory_sha256": "5d525ed788fcb1d51ca1006ab29e93d563b1a577886d1cd8a27d2317e4101a9b",
+      "transitions": 37,
+      "archive_sha256": "0ff46149d181445f6f476f61b4b1b181dffe552759844b854d2487c21deb5eff"
+    },
+    {
+      "split": "train",
+      "track": "lighthouse",
+      "seed": 4032,
+      "file": "train_lighthouse_s4032_d1_seg04/data.npz",
+      "trajectory_sha256": "b1fcbe0801ffc153e8bc76307f6ed0e8bab1543f291d8d4b3ee61507036d33d0",
+      "transitions": 37,
+      "archive_sha256": "1275786fa9eccfc6ab849644619dbdd0b0920ef4059189f799231255d5bad0b4"
+    },
+    {
+      "split": "train",
+      "track": "lighthouse",
+      "seed": 4032,
+      "file": "train_lighthouse_s4032_d1_seg05/data.npz",
+      "trajectory_sha256": "2d0e1cecc4784bfbc4f6c18f4f9dcf2fd0e441f67237016a8f33477eacc72969",
+      "transitions": 37,
+      "archive_sha256": "13dea4f5973920b89133704e37c10d81f29d28701e77f7080c6e622b8d9c3bc3"
+    },
+    {
+      "split": "train",
+      "track": "lighthouse",
+      "seed": 4032,
+      "file": "train_lighthouse_s4032_d1_seg06/data.npz",
+      "trajectory_sha256": "2691034806bb8331aabe7a583bd401d9beac945159aca4e17bdbe14bb93ea896",
+      "transitions": 37,
+      "archive_sha256": "e86e205f9121fb6aa608be6681c13e6e5a39b0975755f6523d3aac8610d8ca76"
+    },
+    {
+      "split": "train",
+      "track": "lighthouse",
+      "seed": 4032,
+      "file": "train_lighthouse_s4032_d1_seg07/data.npz",
+      "trajectory_sha256": "b748bf8b08de27fda8452763f96b6152a52235fef92c547e9f3544e0e28ba094",
+      "transitions": 37,
+      "archive_sha256": "1a4d91335757657ca9d5770e51235727f334b2d37bddc20a00f773fc275b6bf6"
+    },
+    {
+      "split": "train",
+      "track": "lighthouse",
+      "seed": 4032,
+      "file": "train_lighthouse_s4032_d1_seg08/data.npz",
+      "trajectory_sha256": "5a0656119a747ee73bcee057c481e138b9422601137e68ec141ca9e70d5e8330",
+      "transitions": 37,
+      "archive_sha256": "732f6d412bc2254f27c74b2531e2cf7373fe1c47f1bd289017d938c2c9188a3e"
+    },
+    {
+      "split": "train",
+      "track": "lighthouse",
+      "seed": 4032,
+      "file": "train_lighthouse_s4032_d1_seg09/data.npz",
+      "trajectory_sha256": "fbf8607d7246017b9575c35de0dea26d5693f41729bf420b55c6859f21163c30",
+      "transitions": 37,
+      "archive_sha256": "97a75e083fe524d9a9b399b5806b8e0d113359ce1b43aa4ec15c405504f83b72"
+    },
+    {
+      "split": "train",
+      "track": "lighthouse",
+      "seed": 4032,
+      "file": "train_lighthouse_s4032_d1_seg10/data.npz",
+      "trajectory_sha256": "2b056e495d47dc3b0b9b65305b993cded598c290891b0dce422fc04d4eb42960",
+      "transitions": 37,
+      "archive_sha256": "dd09b6f09c7136c03b395a632664fadc4a6d63e4e05dc1509ea288983a8261cb"
+    },
+    {
+      "split": "train",
+      "track": "lighthouse",
+      "seed": 4032,
+      "file": "train_lighthouse_s4032_d1_seg11/data.npz",
+      "trajectory_sha256": "6cbc62d2f3151a6ad7fe19c3715636a34f54eb1914496d1ee29bc881dc0835c2",
+      "transitions": 37,
+      "archive_sha256": "b5dee3af5d2523dba4bb4d9361d3fb7d555e29060e5466c936d165302d5a2de9"
+    },
+    {
+      "split": "train",
+      "track": "lighthouse",
+      "seed": 4032,
+      "file": "train_lighthouse_s4032_d1_seg12/data.npz",
+      "trajectory_sha256": "2633fda3fafba24e5e5b546780173b42a06ca6107caac51b3496c62c26201feb",
+      "transitions": 14,
+      "archive_sha256": "a4c98adddfc274228d844431e253a726151d0065db01e81df4689d7aa0afb285"
+    },
+    {
+      "split": "train",
+      "track": "lighthouse",
+      "seed": 4033,
+      "file": "train_lighthouse_s4033_d2/data.npz",
+      "trajectory_sha256": "7735a13493f47a8bca672d65eb67f5d50e5a3f9db77acb25d628359b098ef8bd",
+      "transitions": 352,
+      "archive_sha256": "e73f3f1edf44b15f2f0e9910e37b919501efe5a53227a888af1f3d67a31147d8"
+    },
+    {
+      "split": "train",
+      "track": "lighthouse",
+      "seed": 4,
+      "file": "train_lighthouse_s4_d0/data.npz",
+      "trajectory_sha256": "86bdbd18d0035d888b0802b3f0b552737f95cdadd02ccbd333be9b704780531b",
+      "transitions": 627,
+      "archive_sha256": "f9b49acec60f183511e907587d2f3d71cafbd3f38f46ecc52c40e50a499aff8b"
+    },
+    {
+      "split": "train",
+      "track": "lighthouse",
+      "seed": 5,
+      "file": "train_lighthouse_s5_d0/data.npz",
+      "trajectory_sha256": "b8521281894dbb3c368f1933d18fd81f1af406fa70a91e1b08a32574dff5457b",
+      "transitions": 660,
+      "archive_sha256": "d2874de12d077f0971bd5580939e7b09b74450e04134fdb02371d14db40744ef"
+    }
+  ],
+  "dev": [
+    {
+      "split": "dev",
+      "track": "lighthouse",
+      "seed": 20,
+      "file": "dev_lighthouse_s20_d1/data.npz",
+      "trajectory_sha256": "20dd83e02816ffd5aad5870f9c33f2868a4ccdc8733055a7da7965947bb77378",
+      "transitions": 403,
+      "archive_sha256": "a746ac408d4cb1ba0bb15167413f9df4f765fe50b33d8a0bee2dfa4fd8e94f55"
+    },
+    {
+      "split": "dev",
+      "track": "lighthouse",
+      "seed": 9713,
+      "file": "dev_lighthouse_s9713_d1/data.npz",
+      "trajectory_sha256": "d6ea6112c7b858c76729bac33899d020cba173955802bf786261f82d1c3b186d",
+      "transitions": 404,
+      "archive_sha256": "bfeed58cfd28be15d1366b077b95183fc2967b949e9d246711468b4d9477e925"
+    }
+  ]
+}
