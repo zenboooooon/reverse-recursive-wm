@@ -1,0 +1,72 @@
+--- a/run_196x512.py
++++ b/run_196x512.py
+@@ -238,0 +239,54 @@
++def claim_seed(seed, owner):
++    """A new remote claim wins only once. Source may continue its own previous claim."""
++    import tempfile
++    directory = ROOT / "dispatch"
++    directory.mkdir(parents=True, exist_ok=True)
++    path = directory / f"seed_{seed}.json"
++    if owner != "source" and ((ROOT / f"train_{seed}.log").exists() or
++                              (ROOT / f"labels_10/seed_{seed}").exists()):
++        print(f"Seed {seed} already has source training output", flush=True)
++        return False
++    record = dict(seed=seed, owner=owner)
++    with tempfile.NamedTemporaryFile(mode="w", dir=directory) as tmp:
++        json.dump(record, tmp)
++        tmp.write("\n")
++        tmp.flush()
++        os.fsync(tmp.fileno())
++        try:
++            os.link(tmp.name, path)
++        except FileExistsError:
++            winner = read(path)
++            if winner.get("seed") != seed or not isinstance(winner.get("owner"), str) or not winner["owner"]:
++                raise ValueError(f"Invalid claim in {path}")
++            print(f"Seed {seed} already assigned to {winner['owner']}", flush=True)
++            return owner == "source" and winner == record
++        dir_fd = os.open(directory, os.O_DIRECTORY)
++        try:
++            os.fsync(dir_fd)
++        finally:
++            os.close(dir_fd)
++    print(f"Seed {seed} assigned to {owner}", flush=True)
++    return True
++
++
++def delegated_phase(mode, seed):
++    """The existing launcher starts a fresh child for each phase."""
++    if mode == "train":
++        return not claim_seed(seed, "source")
++    path = ROOT / "dispatch" / f"seed_{seed}.json"
++    if not path.exists():
++        return False
++    record = read(path)
++    if record["seed"] != seed or not record["owner"]:
++        raise ValueError(f"Invalid seed reservation: {path}")
++    if record["owner"] == "source":
++        return False
++    if mode == "evaluate":
++        import time
++        result = ROOT / f"labels_10/seed_{seed}/comparison.json"
++        print(f"Waiting for evaluation by {record['owner']}: {result}", flush=True)
++        while not result.is_file():
++            time.sleep(30)
++    return True
++
++
+@@ -241,2 +295,3 @@
+-    parser.add_argument("mode", choices=("collect","prepare","train","validate","evaluate","all"))
+-    parser.add_argument("--seed", type=int, choices=SEEDS, default=17)
++    parser.add_argument("mode", choices=("collect","prepare","train","validate","evaluate","all","claim-remote"))
++    parser.add_argument("--seed", type=int, choices=SEEDS)
++    parser.add_argument("--owner", help="Unique remote server/job identifier for claim-remote")
+@@ -243,0 +299,8 @@
++    if a.mode == "claim-remote":
++        if a.seed is None or not a.owner or a.owner == "source":
++            parser.error("claim-remote requires --seed and a remote --owner ID")
++        sys.exit(0 if claim_seed(a.seed, a.owner) else 3)
++    if a.seed is None:
++        a.seed = 17
++    if a.mode in ("train", "validate", "evaluate") and delegated_phase(a.mode, a.seed):
++        sys.exit(0)

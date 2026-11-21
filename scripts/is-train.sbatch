@@ -1,6 +1,7 @@
 #!/bin/bash
 #SBATCH --output=runs/solo196_width512/slurm-%x-%j.log
 #SBATCH --open-mode=append
+#SBATCH --time=1-00:00:00
 
 set -euo pipefail
 seed=${1:?Pass one of the six training seeds}

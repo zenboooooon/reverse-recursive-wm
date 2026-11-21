@@ -57,6 +57,23 @@ clone したディレクトリを Codex で開き、「今の192×192の学習�
 python3 merge_seed_results.py server-a/summary.json server-b/summary.json --out comparison.json
 ```
 
+### IS計算サーバーをGPUワーカーにする
+
+元のサーバーで従来の `run_196x512.py all` が動いている場合は、`scripts/dispatch_is.py` を同じサーバーで実行できます。元のランナーは6個の先頭から、IS側は末尾から未着手のseedを1件ずつ確保します。割当先は元の実験の `runs/solo196_width512/dispatch/seed_N.json` に記録され、再起動後も引き継がれます。従来のランナー用の対応差分が `scripts/legacy-runner-dispatch.patch` です。
+
+IS側はログインノード上で固定依存の学習用 `.venv` とGitの作業ディレクトリを準備し、元と同じ `data/` と相対パス形式の `source.json` を配置します。ジョブは `scripts/is-train.sbatch` を使い、A100 MIG 40GBを1基、low QoSで要求します。環境構築はログインノード、GPU学習と検証は割り当てられた計算ノードで行います。学習が中断・再キューされた場合は保存済みチェックポイントから再開します。
+
+元サーバーでの起動例です。パスは各環境の実際の場所に置き換えます。既に動作中のコントローラは `dispatch/is-slurm/controller.lock` で多重起動を防ぎます。
+
+```bash
+python3 -u scripts/dispatch_is.py --host stk-worker \
+  --legacy-dir /path/to/experiments/supertuxkart_reverse_wm \
+  --train-python /path/to/source-training-venv/bin/python \
+  --remote-dir /home/USER/reverse-recursive-wm
+```
+
+コントローラは投入済みのジョブIDを保持し、GPU検証が完了した方策とそのハッシュを照合して元サーバーに取り込みます。元サーバーが58条件のCPU実走を担当し、全6個の評価がそろうと集計します。Slurmの状態は `ssh stk-worker 'squeue --me'`、ジョブの出力はIS側の `runs/solo196_width512/slurm-*-JOBID.log` で確認できます。
+
 ## 実装の照合
 
 `UPSTREAM.sha256` は元プロジェクトの `experiments/` を起点にした、取り込み元の主要ファイルのハッシュです。セットアップ後、次のテストで、短いCPU学習と保存・再開後の結果の一致を確認できます。
