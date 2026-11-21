@@ -199,6 +199,32 @@ def evaluate_seed(work, data, seed, device, workers):
         return result
 
 
+def comparison_totals(comparisons):
+    totals = {}
+    for key in ("standard", "high_resolution"):
+        rows = [entry[key] for entry in comparisons.values()]
+        totals[key] = dict(finishes=sum(row["finishes"] for row in rows), starts=sum(row["starts"] for row in rows),
+                           mean_peak_fraction=mean(row["mean_peak_fraction"] for row in rows))
+    return totals
+
+
+def write_group_summary(work, reference_seeds, seeds, comparisons):
+    totals = comparison_totals(comparisons)
+    report = dict(per_seed=comparisons, totals=totals)
+    ordered = sorted(seeds)
+    if ordered == sorted(reference_seeds):
+        path = work / "comparison.json"
+    else:
+        report["training_seeds"] = ordered
+        group = "_".join(map(str, ordered))
+        path = work / "groups" / f"seeds_{group}" / "summary.json"
+        path.parent.mkdir(parents=True, exist_ok=True)
+    write(path, report)
+    print(f"Group summary: {path}", flush=True)
+    print(json.dumps(totals, indent=2), flush=True)
+    return path
+
+
 def run_all(work, data, recipe, seeds, device, workers):
     # Spawn fresh processes so native game, Torch and thread settings stay local to each job.
     # Only validation uses the training device. The following evaluation reuses its cached loss.
@@ -225,32 +251,43 @@ def run_all(work, data, recipe, seeds, device, workers):
         for future, seed in pending.items():
             comparisons[seed] = future.result()
             print(f"Completed 58 evaluation starts for seed {seed}", flush=True)
-    if seeds == recipe["training_seeds"]:
-        totals = {}
-        for key in ("standard", "high_resolution"):
-            rows = [entry[key] for entry in comparisons.values()]
-            totals[key] = dict(finishes=sum(row["finishes"] for row in rows), starts=sum(row["starts"] for row in rows),
-                               mean_peak_fraction=mean(row["mean_peak_fraction"] for row in rows))
-        write(work / "comparison.json", dict(per_seed=comparisons, totals=totals))
-        print(json.dumps(totals, indent=2), flush=True)
+    write_group_summary(work, recipe["training_seeds"], seeds, comparisons)
 
 
-def main():
-    recipe = read(CONFIGS / "experiment.json")
+def parse_args(recipe, argv=None):
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("mode", choices=["collect", "prepare", "train", "validate", "evaluate", "all"])
     parser.add_argument("--work-dir", type=Path, default=HERE / "runs/solo196_width512")
     parser.add_argument("--data-dir", type=Path, help="Default: WORK_DIR/data")
-    parser.add_argument("--seed", type=int, choices=recipe["training_seeds"],
-                        help="Defaults to all six seeds in all mode and seed 17 otherwise")
+    selection = parser.add_mutually_exclusive_group()
+    selection.add_argument("--seed", type=int, choices=recipe["training_seeds"],
+                           help="Defaults to all six seeds in all mode and seed 17 otherwise")
+    selection.add_argument("--seeds", nargs="+", type=int, choices=recipe["training_seeds"],
+                           help="Run a subset of the six original training seeds in all mode, in the supplied order")
     parser.add_argument("--device", choices=["cuda", "cpu"], help="Training/validation device; default comes from the recipe")
     bundled_game = HERE / ".game-env/bin/python"
     parser.add_argument("--game-python", default=os.environ.get("STK_GAME_PYTHON", str(bundled_game) if bundled_game.is_file() else sys.executable))
     parser.add_argument("--collect-workers", type=int, default=6)
     parser.add_argument("--eval-workers", type=int, default=8)
-    args = parser.parse_args()
+    args = parser.parse_args(argv)
+    if args.seeds is not None:
+        if args.mode != "all":
+            parser.error("--seeds is supported in all mode; use --seed for a single stage")
+        if len(set(args.seeds)) != len(args.seeds):
+            parser.error("--seeds requires distinct training seeds")
+        args.training_seeds = args.seeds
+    elif args.seed is not None:
+        args.training_seeds = [args.seed]
+    else:
+        args.training_seeds = recipe["training_seeds"] if args.mode == "all" else [17]
     if min(args.collect_workers, args.eval_workers) < 1:
         parser.error("Worker counts must be positive")
+    return args
+
+
+def main():
+    recipe = read(CONFIGS / "experiment.json")
+    args = parse_args(recipe)
     work = args.work_dir.resolve()
     source = work / "source.json"
     if args.data_dir:
@@ -266,7 +303,7 @@ def main():
         try:
             fcntl.flock(lock, fcntl.LOCK_EX | fcntl.LOCK_NB)
         except BlockingIOError:
-            parser.exit(1, f"Another runner is using {work}\n")
+            raise SystemExit(f"Another runner is using {work}")
         if args.mode in ("train", "all"):
             require_training_device(args.device or recipe["source"]["arguments"]["device"])
         if args.mode in ("collect", "evaluate", "all"):
@@ -278,8 +315,8 @@ def main():
         if args.mode in ("collect", "prepare"):
             return
         if not source.is_file():
-            parser.exit(1, f"Missing {source}. Run collect and prepare first.\n")
-        seed = args.seed or 17
+            raise SystemExit(f"Missing {source}. Run collect and prepare first.")
+        seed = args.training_seeds[0]
         if args.mode == "train":
             train(work, data, recipe, seed, args.device)
         elif args.mode == "validate":
@@ -288,8 +325,7 @@ def main():
         elif args.mode == "evaluate":
             print(evaluate_seed(work, data, seed, args.device, args.eval_workers), flush=True)
         else:
-            seeds = recipe["training_seeds"] if args.seed is None else [seed]
-            run_all(work, data, recipe, seeds, args.device, args.eval_workers)
+            run_all(work, data, recipe, args.training_seeds, args.device, args.eval_workers)
 
 
 if __name__ == "__main__":
