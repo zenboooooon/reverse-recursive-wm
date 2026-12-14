@@ -1,0 +1,8 @@
+__pycache__/
+.venv/
+.game-env/
+/data
+runs/
+tools/
+mlruns/
+mlflow.db

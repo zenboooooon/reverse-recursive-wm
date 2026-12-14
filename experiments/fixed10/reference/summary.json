@@ -1,0 +1,30 @@
+{
+  "checkpoint_step": 19250,
+  "cases": 54,
+  "summary": {
+    "T1_K8": {
+      "any_reached": 7,
+      "selected_reached": 2,
+      "hits": 20,
+      "candidates": 432
+    },
+    "T1_K32": {
+      "any_reached": 11,
+      "selected_reached": 1,
+      "hits": 40,
+      "candidates": 1728
+    },
+    "T2_K8": {
+      "any_reached": 6,
+      "selected_reached": 1,
+      "hits": 7,
+      "candidates": 432
+    },
+    "T2_K32": {
+      "any_reached": 9,
+      "selected_reached": 0,
+      "hits": 14,
+      "candidates": 1728
+    }
+  }
+}
