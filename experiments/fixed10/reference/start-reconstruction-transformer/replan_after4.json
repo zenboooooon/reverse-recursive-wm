@@ -1,0 +1,47 @@
+{
+  "identity": {
+    "reference": {
+      "protocol": "masked-32-plus-7x32-sha256seeds-v2-action-repulsion-v1",
+      "run_id": "f2d1b14e98ac4620ad9ef0416c18f113",
+      "checkpoint_sha256": "3095df5a49aa35b87a48c813fc1ff39ec3a9a19eea8a0f2d8466bbaf00d6af24",
+      "checkpoint_step": 19000,
+      "goal_actions": false,
+      "temperature": 1.0,
+      "seed": 718,
+      "repulsion_strength": 0.05
+    },
+    "protocol": "one-replan-fixed10-v1",
+    "execute_decisions": [
+      4,
+      6
+    ],
+    "model_horizons": [
+      10,
+      10
+    ],
+    "candidates_per_plan": 256,
+    "selection": "minimum_start_reconstruction_mse",
+    "second_seed_tick_offset": 16,
+    "goal": "reuse_original_masked_latent",
+    "split": "heldout"
+  },
+  "cases": 54,
+  "totals": {
+    "open": {
+      "selected": 6,
+      "median_distance": 107.92117090418117,
+      "median_heading": 27.421875,
+      "any": 34,
+      "hits": 245
+    },
+    "replanned": {
+      "selected": 3,
+      "median_distance": 103.78295424944483,
+      "median_heading": 30.9375,
+      "any": 26,
+      "hits": 285
+    },
+    "gained": 0,
+    "lost": 3
+  }
+}

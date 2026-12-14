@@ -2,7 +2,11 @@
 
 E1M1〜E1M9のhuman-playでエンコーダーから共同学習したモデル。画面4枚と直前の操作を512次元に符号化し、10判断先の目標から9中間潜在を逆再帰で生成する。各候補の40 ticcmdを順方向に展開し、目標に最も近いと予測した列を選ぶ。構造・訓練損失・MAP01との差分は [仕様書](SPEC.md)、保留54地点の記録は [evaluation.json](reference/evaluation.json)、温度と候補数の比較は [summary.json](reference/summary.json) にある。
 
-## 保存重みでの推論
+## RGBDM版の逆方向Transformer
+
+履歴の重なりを学習するモデルと、予測した9状態から開始潜在を復元するモデルを収録した。3モデルの層構成、損失の重み、保存重みの使い方、同一54地点での候補生成・選択の比較は [移植用仕様と評価](TRANSFER.md) にまとめた。
+
+## RGB版の保存重みでの推論
 
 以下はLinux、Python 3.12でリポジトリをcloneした後のコマンド。GPU学習にはCUDA対応のPyTorchを使う。視覚エンコーダーは同じリポジトリの `model/encoder.py` を使用する。
 

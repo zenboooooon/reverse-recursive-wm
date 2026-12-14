@@ -34,14 +34,16 @@ class ReverseTransformerWM(nn.Module):
         else:
             tokens = torch.stack((current + position[0], history[-1] + position[stage + 1]), dim=1)
 
+        if fraction is None:
+            fraction = self.fractions[stage]
+        return torch.lerp(current, history[-1], fraction) + self.correction_from_tokens(tokens)
+
+    def correction_from_tokens(self, tokens):
         # Only the last token needs an output. Its entire key/value prefix is causal.
         normalized = self.attention_norm(tokens)
         attended, _ = self.attention(normalized[:, -1:], normalized, normalized, need_weights=False)
         attended = attended[:, 0]
-        correction = attended + self.ff(self.ff_norm(tokens[:, -1] + attended))
-        if fraction is None:
-            fraction = self.fractions[stage]
-        return torch.lerp(current, history[-1], fraction) + correction
+        return attended + self.ff(self.ff_norm(tokens[:, -1] + attended))
 
     def unroll(self, current, goal, fractions=None):
         history = [goal]

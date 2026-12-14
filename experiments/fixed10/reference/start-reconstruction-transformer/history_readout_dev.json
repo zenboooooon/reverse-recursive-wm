@@ -1,0 +1,27 @@
+{
+  "checkpoint_step": 19000,
+  "windows": 256,
+  "seed": 617,
+  "unit": "4 tics x 4 fields exact match",
+  "metrics": {
+    "teacher_history": 0.1486328119353857,
+    "teacher_latest": 0.15625000119325705,
+    "teacher_terminal": 0.1484375,
+    "repeat_start": 0.03867187554715201,
+    "center_start_mse": 0.005137044878210872,
+    "center_repeat_z1_mse": 0.013648401254613418,
+    "center_overlap": 0.8029513917863369,
+    "center_latest": 0.07248264079680666,
+    "center_generated_pair_overlap": 0.8147786445915699,
+    "center_all_three_shared": 0.61328125,
+    "center_generated_shared_correct": 0.08968098962213844,
+    "sample_start_mse": 0.007225639776152093,
+    "sample_repeat_z1_mse": 0.022362111893016845,
+    "sample_overlap": 0.6866319412365556,
+    "sample_latest": 0.0451388897781726,
+    "sample_generated_pair_overlap": 0.6879882803186774,
+    "sample_all_three_shared": 0.3857421875,
+    "sample_generated_shared_correct": 0.05957031274738256
+  },
+  "mse_unit": "mean squared difference per latent dimension"
+}

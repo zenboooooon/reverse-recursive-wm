@@ -163,3 +163,37 @@ class ReplayFork:
         trace = np.frombuffer(raw[8:], dtype="<i4").reshape(-1, 9)
         video = np.fromfile(self.folder/"frames.rgb", dtype=np.uint8).reshape(-1, 72, 96, 3)
         return trace, video
+
+
+def executed(block):
+    controls = np.frombuffer(block, dtype=np.uint8).reshape(4, 4).astype(np.int32)
+    controls[:, :3] = np.frombuffer(block, dtype=np.int8).reshape(4, 4)[:, :3]
+    controls[:, 2] *= 256
+    return controls
+
+
+def replay(fork, commands, args, env):
+    (fork.folder / "fork.lmp").write_bytes(fork.header + commands + b"\x80")
+    proc = subprocess.run(args, env=env, cwd=fork.folder, stdout=subprocess.PIPE,
+                          stderr=subprocess.STDOUT, timeout=120)
+    if proc.returncode or f"Timed {len(commands)//4} gametics".encode() not in proc.stdout:
+        raise RuntimeError(proc.stdout[-1000:])
+
+
+def recent(fork,wire,n_frames):
+    import torch
+    from uvmax_lower_data import preprocess_bgr
+
+    # Skip the distant prefix's video output. Game simulation still starts from tic zero.
+    # ReplayFork appends 2 no-ops. Current movie index is n_commands-2 (third frame from end).
+    n=len(wire)//4
+    skip=max(0,n-n_frames-48)
+    original=fork.args
+    if skip:fork.args=original+["-skiptic",str(skip)]
+    try:
+        _,vid=fork.simulate(wire)
+    finally:
+        fork.args=original
+    raw=vid[-2-n_frames:-2]
+    assert len(raw)==n_frames
+    return [torch.from_numpy(preprocess_bgr(im[:,:,::-1])) for im in raw]

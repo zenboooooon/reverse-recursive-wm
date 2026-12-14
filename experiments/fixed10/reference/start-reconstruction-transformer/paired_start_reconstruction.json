@@ -1,0 +1,2061 @@
+{
+  "identity": {
+    "baseline": {
+      "protocol": "masked-32-plus-7x32-sha256seeds-v2-action-repulsion-v1",
+      "run_id": "5f9c896f97c542a1824f19a86370c83f",
+      "checkpoint_sha256": "2ba5db732d10fe4e1c186c9c250391adee9bd3264b96c78abe7a131c9446a943",
+      "checkpoint_step": 18250,
+      "goal_actions": false,
+      "temperature": 1.0,
+      "seed": 718,
+      "repulsion_strength": 0.05
+    },
+    "reconstruction": {
+      "protocol": "masked-32-plus-7x32-sha256seeds-v2-action-repulsion-v1",
+      "run_id": "f2d1b14e98ac4620ad9ef0416c18f113",
+      "checkpoint_sha256": "3095df5a49aa35b87a48c813fc1ff39ec3a9a19eea8a0f2d8466bbaf00d6af24",
+      "checkpoint_step": 19000,
+      "goal_actions": false,
+      "temperature": 1.0,
+      "seed": 718,
+      "repulsion_strength": 0.05
+    }
+  },
+  "cases": 54,
+  "candidates": 256,
+  "totals": {
+    "baseline": {
+      "any": 35,
+      "hits": 197,
+      "trajectory_selected": 2,
+      "endpoint_selected": 1,
+      "position_only": 47,
+      "center_reached": 4
+    },
+    "reconstruction": {
+      "any": 34,
+      "hits": 245,
+      "trajectory_selected": 2,
+      "endpoint_selected": 2,
+      "position_only": 47,
+      "center_reached": 5,
+      "start_selected": 6,
+      "start_picked_center": 29,
+      "start_picked_center_reached": 4
+    }
+  },
+  "gained": [
+    [
+      "E1M2",
+      "dfb87db72ad0550fdcc153ec04761a072aef0878b03f49d1a56a576d306248b4",
+      1775
+    ],
+    [
+      "E1M4",
+      "d1b12b09fa799064620d258715826d7eb0f1dbbb5547dfc90862f944f5c49958",
+      1725
+    ],
+    [
+      "E1M5",
+      "f23cd0d7e42352498eb7c371562cf11f10da6638aed05f31827f5678c504ad62",
+      5027
+    ],
+    [
+      "E1M6",
+      "99912fbaca25c8b2980cf33f33c2892ce2a4fefe0733fee5a30f4cc51ede42e8",
+      1683
+    ],
+    [
+      "E1M9",
+      "95ee274824bc20a2a66c81ebc7d02c0b0f8d72b026b7a0901aed9ad0bcb3a5b9",
+      7789
+    ]
+  ],
+  "lost": [
+    [
+      "E1M1",
+      "00a9774a6b9a9b2c55633aac4da64cad575f45fc64eabe641aff86349da92aea",
+      634
+    ],
+    [
+      "E1M2",
+      "156d3e42fe3ad5fdca60bf38e866203700bd21b3175d406fd8a0397e46e53f8d",
+      2341
+    ],
+    [
+      "E1M2",
+      "156d3e42fe3ad5fdca60bf38e866203700bd21b3175d406fd8a0397e46e53f8d",
+      3502
+    ],
+    [
+      "E1M2",
+      "dfb87db72ad0550fdcc153ec04761a072aef0878b03f49d1a56a576d306248b4",
+      3531
+    ],
+    [
+      "E1M7",
+      "c9c11f9850a59df2a33662fe9a79a14d5a9fdf1c2eab9d4351bd2d06cb2e9187",
+      5081
+    ],
+    [
+      "E1M8",
+      "c7e50082152b14bf1584392db293a361986e23027ef5977618daddaaebf61c95",
+      1223
+    ]
+  ],
+  "mixed_outcome_cases": 34,
+  "macro_start_auc": 0.4700052108330852,
+  "quartile_hits": [
+    67,
+    59,
+    57,
+    62
+  ],
+  "candidates_per_quartile": 3456,
+  "trials": [
+    {
+      "case": [
+        "E1M1",
+        "00a9774a6b9a9b2c55633aac4da64cad575f45fc64eabe641aff86349da92aea",
+        634
+      ],
+      "baseline": {
+        "any": true,
+        "position_only": true,
+        "trajectory_selected": false,
+        "endpoint_selected": false,
+        "trajectory_selected_index": 0,
+        "hits": 1,
+        "min_distance": 11.742747090385782,
+        "center_reached": false
+      },
+      "reconstruction": {
+        "any": false,
+        "position_only": true,
+        "trajectory_selected": false,
+        "endpoint_selected": false,
+        "trajectory_selected_index": 141,
+        "hits": 0,
+        "min_distance": 5.923644108473635,
+        "center_reached": false
+      },
+      "start_selected": false,
+      "start_selected_index": 248,
+      "start_auc": null,
+      "quartile_hits": [
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "case": [
+        "E1M1",
+        "00a9774a6b9a9b2c55633aac4da64cad575f45fc64eabe641aff86349da92aea",
+        1248
+      ],
+      "baseline": {
+        "any": false,
+        "position_only": true,
+        "trajectory_selected": false,
+        "endpoint_selected": false,
+        "trajectory_selected_index": 189,
+        "hits": 0,
+        "min_distance": 13.818012998573387,
+        "center_reached": false
+      },
+      "reconstruction": {
+        "any": false,
+        "position_only": false,
+        "trajectory_selected": false,
+        "endpoint_selected": false,
+        "trajectory_selected_index": 41,
+        "hits": 0,
+        "min_distance": 37.03229276820451,
+        "center_reached": false
+      },
+      "start_selected": false,
+      "start_selected_index": 0,
+      "start_auc": null,
+      "quartile_hits": [
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "case": [
+        "E1M1",
+        "00a9774a6b9a9b2c55633aac4da64cad575f45fc64eabe641aff86349da92aea",
+        1862
+      ],
+      "baseline": {
+        "any": true,
+        "position_only": true,
+        "trajectory_selected": false,
+        "endpoint_selected": false,
+        "trajectory_selected_index": 194,
+        "hits": 4,
+        "min_distance": 0.08460778249860429,
+        "center_reached": false
+      },
+      "reconstruction": {
+        "any": true,
+        "position_only": true,
+        "trajectory_selected": false,
+        "endpoint_selected": false,
+        "trajectory_selected_index": 132,
+        "hits": 8,
+        "min_distance": 1.7781235852114374,
+        "center_reached": true
+      },
+      "start_selected": true,
+      "start_selected_index": 0,
+      "start_auc": 0.735383064516129,
+      "quartile_hits": [
+        6,
+        0,
+        0,
+        2
+      ]
+    },
+    {
+      "case": [
+        "E1M1",
+        "c9c93712e0dc1f1f9bb93bda14a848387c6e99dc9243961d4aa4b3aa14dc9966",
+        291
+      ],
+      "baseline": {
+        "any": false,
+        "position_only": true,
+        "trajectory_selected": false,
+        "endpoint_selected": false,
+        "trajectory_selected_index": 185,
+        "hits": 0,
+        "min_distance": 32.291815570301644,
+        "center_reached": false
+      },
+      "reconstruction": {
+        "any": false,
+        "position_only": false,
+        "trajectory_selected": false,
+        "endpoint_selected": false,
+        "trajectory_selected_index": 138,
+        "hits": 0,
+        "min_distance": 39.133851941617834,
+        "center_reached": false
+      },
+      "start_selected": false,
+      "start_selected_index": 0,
+      "start_auc": null,
+      "quartile_hits": [
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "case": [
+        "E1M1",
+        "c9c93712e0dc1f1f9bb93bda14a848387c6e99dc9243961d4aa4b3aa14dc9966",
+        562
+      ],
+      "baseline": {
+        "any": false,
+        "position_only": false,
+        "trajectory_selected": false,
+        "endpoint_selected": false,
+        "trajectory_selected_index": 37,
+        "hits": 0,
+        "min_distance": 127.90303082868269,
+        "center_reached": false
+      },
+      "reconstruction": {
+        "any": false,
+        "position_only": true,
+        "trajectory_selected": false,
+        "endpoint_selected": false,
+        "trajectory_selected_index": 0,
+        "hits": 0,
+        "min_distance": 35.08074299243017,
+        "center_reached": false
+      },
+      "start_selected": false,
+      "start_selected_index": 0,
+      "start_auc": null,
+      "quartile_hits": [
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "case": [
+        "E1M1",
+        "c9c93712e0dc1f1f9bb93bda14a848387c6e99dc9243961d4aa4b3aa14dc9966",
+        833
+      ],
+      "baseline": {
+        "any": true,
+        "position_only": true,
+        "trajectory_selected": false,
+        "endpoint_selected": false,
+        "trajectory_selected_index": 152,
+        "hits": 3,
+        "min_distance": 0.0836245708377942,
+        "center_reached": false
+      },
+      "reconstruction": {
+        "any": true,
+        "position_only": true,
+        "trajectory_selected": false,
+        "endpoint_selected": false,
+        "trajectory_selected_index": 3,
+        "hits": 1,
+        "min_distance": 1.829462207094153,
+        "center_reached": false
+      },
+      "start_selected": false,
+      "start_selected_index": 0,
+      "start_auc": 0.47058823529411764,
+      "quartile_hits": [
+        0,
+        0,
+        1,
+        0
+      ]
+    },
+    {
+      "case": [
+        "E1M2",
+        "156d3e42fe3ad5fdca60bf38e866203700bd21b3175d406fd8a0397e46e53f8d",
+        1180
+      ],
+      "baseline": {
+        "any": false,
+        "position_only": false,
+        "trajectory_selected": false,
+        "endpoint_selected": false,
+        "trajectory_selected_index": 147,
+        "hits": 0,
+        "min_distance": 51.65528449248085,
+        "center_reached": false
+      },
+      "reconstruction": {
+        "any": false,
+        "position_only": true,
+        "trajectory_selected": false,
+        "endpoint_selected": false,
+        "trajectory_selected_index": 50,
+        "hits": 0,
+        "min_distance": 3.8691446782641625,
+        "center_reached": false
+      },
+      "start_selected": false,
+      "start_selected_index": 0,
+      "start_auc": null,
+      "quartile_hits": [
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "case": [
+        "E1M2",
+        "156d3e42fe3ad5fdca60bf38e866203700bd21b3175d406fd8a0397e46e53f8d",
+        2341
+      ],
+      "baseline": {
+        "any": true,
+        "position_only": true,
+        "trajectory_selected": false,
+        "endpoint_selected": false,
+        "trajectory_selected_index": 0,
+        "hits": 1,
+        "min_distance": 6.689981449401467,
+        "center_reached": false
+      },
+      "reconstruction": {
+        "any": false,
+        "position_only": true,
+        "trajectory_selected": false,
+        "endpoint_selected": false,
+        "trajectory_selected_index": 109,
+        "hits": 0,
+        "min_distance": 10.853163982940597,
+        "center_reached": false
+      },
+      "start_selected": false,
+      "start_selected_index": 221,
+      "start_auc": null,
+      "quartile_hits": [
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "case": [
+        "E1M2",
+        "156d3e42fe3ad5fdca60bf38e866203700bd21b3175d406fd8a0397e46e53f8d",
+        3502
+      ],
+      "baseline": {
+        "any": true,
+        "position_only": true,
+        "trajectory_selected": false,
+        "endpoint_selected": false,
+        "trajectory_selected_index": 221,
+        "hits": 1,
+        "min_distance": 26.82011502439705,
+        "center_reached": false
+      },
+      "reconstruction": {
+        "any": false,
+        "position_only": false,
+        "trajectory_selected": false,
+        "endpoint_selected": false,
+        "trajectory_selected_index": 181,
+        "hits": 0,
+        "min_distance": 61.16457586101794,
+        "center_reached": false
+      },
+      "start_selected": false,
+      "start_selected_index": 0,
+      "start_auc": null,
+      "quartile_hits": [
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "case": [
+        "E1M2",
+        "dfb87db72ad0550fdcc153ec04761a072aef0878b03f49d1a56a576d306248b4",
+        1775
+      ],
+      "baseline": {
+        "any": false,
+        "position_only": true,
+        "trajectory_selected": false,
+        "endpoint_selected": false,
+        "trajectory_selected_index": 222,
+        "hits": 0,
+        "min_distance": 12.370282340934867,
+        "center_reached": false
+      },
+      "reconstruction": {
+        "any": true,
+        "position_only": true,
+        "trajectory_selected": false,
+        "endpoint_selected": false,
+        "trajectory_selected_index": 0,
+        "hits": 1,
+        "min_distance": 27.97826602309336,
+        "center_reached": false
+      },
+      "start_selected": false,
+      "start_selected_index": 0,
+      "start_auc": 0.00784313725490196,
+      "quartile_hits": [
+        0,
+        0,
+        0,
+        1
+      ]
+    },
+    {
+      "case": [
+        "E1M2",
+        "dfb87db72ad0550fdcc153ec04761a072aef0878b03f49d1a56a576d306248b4",
+        3531
+      ],
+      "baseline": {
+        "any": true,
+        "position_only": true,
+        "trajectory_selected": false,
+        "endpoint_selected": false,
+        "trajectory_selected_index": 0,
+        "hits": 1,
+        "min_distance": 5.702704167067183,
+        "center_reached": false
+      },
+      "reconstruction": {
+        "any": false,
+        "position_only": true,
+        "trajectory_selected": false,
+        "endpoint_selected": false,
+        "trajectory_selected_index": 253,
+        "hits": 0,
+        "min_distance": 1.7517414779839349,
+        "center_reached": false
+      },
+      "start_selected": false,
+      "start_selected_index": 0,
+      "start_auc": null,
+      "quartile_hits": [
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "case": [
+        "E1M2",
+        "dfb87db72ad0550fdcc153ec04761a072aef0878b03f49d1a56a576d306248b4",
+        5287
+      ],
+      "baseline": {
+        "any": false,
+        "position_only": true,
+        "trajectory_selected": false,
+        "endpoint_selected": false,
+        "trajectory_selected_index": 198,
+        "hits": 0,
+        "min_distance": 4.191765902244787,
+        "center_reached": false
+      },
+      "reconstruction": {
+        "any": false,
+        "position_only": true,
+        "trajectory_selected": false,
+        "endpoint_selected": false,
+        "trajectory_selected_index": 243,
+        "hits": 0,
+        "min_distance": 2.986732185891958,
+        "center_reached": false
+      },
+      "start_selected": false,
+      "start_selected_index": 212,
+      "start_auc": null,
+      "quartile_hits": [
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "case": [
+        "E1M3",
+        "3c233a01ca64287ffc6f19b75dbc22e6119a04bfdc1292300aa03d8b07f30bb7",
+        1215
+      ],
+      "baseline": {
+        "any": true,
+        "position_only": true,
+        "trajectory_selected": false,
+        "endpoint_selected": false,
+        "trajectory_selected_index": 0,
+        "hits": 1,
+        "min_distance": 7.159852534269453,
+        "center_reached": false
+      },
+      "reconstruction": {
+        "any": true,
+        "position_only": true,
+        "trajectory_selected": false,
+        "endpoint_selected": false,
+        "trajectory_selected_index": 148,
+        "hits": 2,
+        "min_distance": 9.258813682184337,
+        "center_reached": false
+      },
+      "start_selected": false,
+      "start_selected_index": 0,
+      "start_auc": 0.2992125984251969,
+      "quartile_hits": [
+        0,
+        0,
+        1,
+        1
+      ]
+    },
+    {
+      "case": [
+        "E1M3",
+        "3c233a01ca64287ffc6f19b75dbc22e6119a04bfdc1292300aa03d8b07f30bb7",
+        2410
+      ],
+      "baseline": {
+        "any": true,
+        "position_only": true,
+        "trajectory_selected": false,
+        "endpoint_selected": false,
+        "trajectory_selected_index": 27,
+        "hits": 11,
+        "min_distance": 0.8331361500710428,
+        "center_reached": false
+      },
+      "reconstruction": {
+        "any": true,
+        "position_only": true,
+        "trajectory_selected": false,
+        "endpoint_selected": false,
+        "trajectory_selected_index": 215,
+        "hits": 7,
+        "min_distance": 2.2070459543641348,
+        "center_reached": false
+      },
+      "start_selected": true,
+      "start_selected_index": 91,
+      "start_auc": 0.6293746414228342,
+      "quartile_hits": [
+        3,
+        2,
+        0,
+        2
+      ]
+    },
+    {
+      "case": [
+        "E1M3",
+        "3c233a01ca64287ffc6f19b75dbc22e6119a04bfdc1292300aa03d8b07f30bb7",
+        3605
+      ],
+      "baseline": {
+        "any": true,
+        "position_only": true,
+        "trajectory_selected": false,
+        "endpoint_selected": false,
+        "trajectory_selected_index": 0,
+        "hits": 1,
+        "min_distance": 22.569693516133555,
+        "center_reached": false
+      },
+      "reconstruction": {
+        "any": true,
+        "position_only": true,
+        "trajectory_selected": false,
+        "endpoint_selected": false,
+        "trajectory_selected_index": 0,
+        "hits": 1,
+        "min_distance": 33.4152825301376,
+        "center_reached": false
+      },
+      "start_selected": false,
+      "start_selected_index": 60,
+      "start_auc": 0.5411764705882353,
+      "quartile_hits": [
+        0,
+        1,
+        0,
+        0
+      ]
+    },
+    {
+      "case": [
+        "E1M3",
+        "f8db44bd51549bcead13acb8ed027c3c03e15ee81acf99886718edee8aa3e370",
+        1298
+      ],
+      "baseline": {
+        "any": true,
+        "position_only": true,
+        "trajectory_selected": false,
+        "endpoint_selected": false,
+        "trajectory_selected_index": 66,
+        "hits": 8,
+        "min_distance": 0.1451053574131084,
+        "center_reached": false
+      },
+      "reconstruction": {
+        "any": true,
+        "position_only": true,
+        "trajectory_selected": false,
+        "endpoint_selected": false,
+        "trajectory_selected_index": 0,
+        "hits": 10,
+        "min_distance": 0.6844462980974487,
+        "center_reached": false
+      },
+      "start_selected": false,
+      "start_selected_index": 0,
+      "start_auc": 0.42520325203252035,
+      "quartile_hits": [
+        0,
+        5,
+        2,
+        3
+      ]
+    },
+    {
+      "case": [
+        "E1M3",
+        "f8db44bd51549bcead13acb8ed027c3c03e15ee81acf99886718edee8aa3e370",
+        2576
+      ],
+      "baseline": {
+        "any": false,
+        "position_only": false,
+        "trajectory_selected": false,
+        "endpoint_selected": false,
+        "trajectory_selected_index": 200,
+        "hits": 0,
+        "min_distance": 38.837500782195974,
+        "center_reached": false
+      },
+      "reconstruction": {
+        "any": false,
+        "position_only": true,
+        "trajectory_selected": false,
+        "endpoint_selected": false,
+        "trajectory_selected_index": 87,
+        "hits": 0,
+        "min_distance": 13.853699038000448,
+        "center_reached": false
+      },
+      "start_selected": false,
+      "start_selected_index": 189,
+      "start_auc": null,
+      "quartile_hits": [
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "case": [
+        "E1M3",
+        "f8db44bd51549bcead13acb8ed027c3c03e15ee81acf99886718edee8aa3e370",
+        3854
+      ],
+      "baseline": {
+        "any": true,
+        "position_only": true,
+        "trajectory_selected": false,
+        "endpoint_selected": false,
+        "trajectory_selected_index": 180,
+        "hits": 5,
+        "min_distance": 4.95400968474804,
+        "center_reached": false
+      },
+      "reconstruction": {
+        "any": true,
+        "position_only": true,
+        "trajectory_selected": true,
+        "endpoint_selected": true,
+        "trajectory_selected_index": 165,
+        "hits": 25,
+        "min_distance": 3.27316353491899,
+        "center_reached": false
+      },
+      "start_selected": false,
+      "start_selected_index": 127,
+      "start_auc": 0.5021645021645021,
+      "quartile_hits": [
+        6,
+        6,
+        9,
+        4
+      ]
+    },
+    {
+      "case": [
+        "E1M4",
+        "86ef31e3887f965a061dbb420f4859e5ccb25695ecc756e0a4af8b974dd73b33",
+        790
+      ],
+      "baseline": {
+        "any": false,
+        "position_only": false,
+        "trajectory_selected": false,
+        "endpoint_selected": false,
+        "trajectory_selected_index": 124,
+        "hits": 0,
+        "min_distance": 92.83737580108385,
+        "center_reached": false
+      },
+      "reconstruction": {
+        "any": false,
+        "position_only": false,
+        "trajectory_selected": false,
+        "endpoint_selected": false,
+        "trajectory_selected_index": 103,
+        "hits": 0,
+        "min_distance": 145.81052232126072,
+        "center_reached": false
+      },
+      "start_selected": false,
+      "start_selected_index": 132,
+      "start_auc": null,
+      "quartile_hits": [
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "case": [
+        "E1M4",
+        "86ef31e3887f965a061dbb420f4859e5ccb25695ecc756e0a4af8b974dd73b33",
+        1561
+      ],
+      "baseline": {
+        "any": true,
+        "position_only": true,
+        "trajectory_selected": false,
+        "endpoint_selected": false,
+        "trajectory_selected_index": 140,
+        "hits": 2,
+        "min_distance": 14.460709839120565,
+        "center_reached": false
+      },
+      "reconstruction": {
+        "any": true,
+        "position_only": true,
+        "trajectory_selected": false,
+        "endpoint_selected": false,
+        "trajectory_selected_index": 251,
+        "hits": 1,
+        "min_distance": 10.826217515577133,
+        "center_reached": false
+      },
+      "start_selected": false,
+      "start_selected_index": 79,
+      "start_auc": 0.10196078431372549,
+      "quartile_hits": [
+        0,
+        0,
+        0,
+        1
+      ]
+    },
+    {
+      "case": [
+        "E1M4",
+        "86ef31e3887f965a061dbb420f4859e5ccb25695ecc756e0a4af8b974dd73b33",
+        2332
+      ],
+      "baseline": {
+        "any": true,
+        "position_only": true,
+        "trajectory_selected": false,
+        "endpoint_selected": false,
+        "trajectory_selected_index": 39,
+        "hits": 2,
+        "min_distance": 22.125108162013536,
+        "center_reached": false
+      },
+      "reconstruction": {
+        "any": true,
+        "position_only": true,
+        "trajectory_selected": false,
+        "endpoint_selected": false,
+        "trajectory_selected_index": 0,
+        "hits": 3,
+        "min_distance": 7.360432890101333,
+        "center_reached": false
+      },
+      "start_selected": false,
+      "start_selected_index": 183,
+      "start_auc": 0.5586297760210803,
+      "quartile_hits": [
+        2,
+        0,
+        0,
+        1
+      ]
+    },
+    {
+      "case": [
+        "E1M4",
+        "d1b12b09fa799064620d258715826d7eb0f1dbbb5547dfc90862f944f5c49958",
+        872
+      ],
+      "baseline": {
+        "any": true,
+        "position_only": true,
+        "trajectory_selected": false,
+        "endpoint_selected": false,
+        "trajectory_selected_index": 112,
+        "hits": 2,
+        "min_distance": 22.190913626055384,
+        "center_reached": false
+      },
+      "reconstruction": {
+        "any": true,
+        "position_only": true,
+        "trajectory_selected": false,
+        "endpoint_selected": false,
+        "trajectory_selected_index": 117,
+        "hits": 3,
+        "min_distance": 9.167325661453138,
+        "center_reached": false
+      },
+      "start_selected": false,
+      "start_selected_index": 142,
+      "start_auc": 0.28194993412384717,
+      "quartile_hits": [
+        0,
+        1,
+        0,
+        2
+      ]
+    },
+    {
+      "case": [
+        "E1M4",
+        "d1b12b09fa799064620d258715826d7eb0f1dbbb5547dfc90862f944f5c49958",
+        1725
+      ],
+      "baseline": {
+        "any": false,
+        "position_only": true,
+        "trajectory_selected": false,
+        "endpoint_selected": false,
+        "trajectory_selected_index": 217,
+        "hits": 0,
+        "min_distance": 14.579638261621065,
+        "center_reached": false
+      },
+      "reconstruction": {
+        "any": true,
+        "position_only": true,
+        "trajectory_selected": false,
+        "endpoint_selected": false,
+        "trajectory_selected_index": 193,
+        "hits": 1,
+        "min_distance": 18.394567384486137,
+        "center_reached": false
+      },
+      "start_selected": false,
+      "start_selected_index": 0,
+      "start_auc": 0.3607843137254902,
+      "quartile_hits": [
+        0,
+        0,
+        1,
+        0
+      ]
+    },
+    {
+      "case": [
+        "E1M4",
+        "d1b12b09fa799064620d258715826d7eb0f1dbbb5547dfc90862f944f5c49958",
+        2577
+      ],
+      "baseline": {
+        "any": true,
+        "position_only": true,
+        "trajectory_selected": true,
+        "endpoint_selected": false,
+        "trajectory_selected_index": 0,
+        "hits": 27,
+        "min_distance": 4.974151513592787,
+        "center_reached": true
+      },
+      "reconstruction": {
+        "any": true,
+        "position_only": true,
+        "trajectory_selected": false,
+        "endpoint_selected": false,
+        "trajectory_selected_index": 80,
+        "hits": 29,
+        "min_distance": 2.6350233939960113,
+        "center_reached": true
+      },
+      "start_selected": true,
+      "start_selected_index": 0,
+      "start_auc": 0.5175451921616284,
+      "quartile_hits": [
+        9,
+        5,
+        9,
+        6
+      ]
+    },
+    {
+      "case": [
+        "E1M5",
+        "114b9b4c11387a9618a933f1e95353ad5602f3a17ecc59b0d5283ce71e5d6679",
+        1574
+      ],
+      "baseline": {
+        "any": false,
+        "position_only": true,
+        "trajectory_selected": false,
+        "endpoint_selected": false,
+        "trajectory_selected_index": 135,
+        "hits": 0,
+        "min_distance": 25.291796541634692,
+        "center_reached": false
+      },
+      "reconstruction": {
+        "any": false,
+        "position_only": false,
+        "trajectory_selected": false,
+        "endpoint_selected": false,
+        "trajectory_selected_index": 178,
+        "hits": 0,
+        "min_distance": 103.80266922730132,
+        "center_reached": false
+      },
+      "start_selected": false,
+      "start_selected_index": 139,
+      "start_auc": null,
+      "quartile_hits": [
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "case": [
+        "E1M5",
+        "114b9b4c11387a9618a933f1e95353ad5602f3a17ecc59b0d5283ce71e5d6679",
+        3129
+      ],
+      "baseline": {
+        "any": true,
+        "position_only": true,
+        "trajectory_selected": false,
+        "endpoint_selected": false,
+        "trajectory_selected_index": 85,
+        "hits": 1,
+        "min_distance": 12.268260033374762,
+        "center_reached": false
+      },
+      "reconstruction": {
+        "any": true,
+        "position_only": true,
+        "trajectory_selected": false,
+        "endpoint_selected": false,
+        "trajectory_selected_index": 0,
+        "hits": 2,
+        "min_distance": 10.195577497459368,
+        "center_reached": false
+      },
+      "start_selected": false,
+      "start_selected_index": 0,
+      "start_auc": 0.34448818897637795,
+      "quartile_hits": [
+        0,
+        1,
+        0,
+        1
+      ]
+    },
+    {
+      "case": [
+        "E1M5",
+        "114b9b4c11387a9618a933f1e95353ad5602f3a17ecc59b0d5283ce71e5d6679",
+        4683
+      ],
+      "baseline": {
+        "any": true,
+        "position_only": true,
+        "trajectory_selected": false,
+        "endpoint_selected": false,
+        "trajectory_selected_index": 0,
+        "hits": 13,
+        "min_distance": 4.168055371016292,
+        "center_reached": false
+      },
+      "reconstruction": {
+        "any": true,
+        "position_only": true,
+        "trajectory_selected": false,
+        "endpoint_selected": false,
+        "trajectory_selected_index": 96,
+        "hits": 9,
+        "min_distance": 7.9584517907182075,
+        "center_reached": false
+      },
+      "start_selected": false,
+      "start_selected_index": 251,
+      "start_auc": 0.26045883940620784,
+      "quartile_hits": [
+        0,
+        1,
+        3,
+        5
+      ]
+    },
+    {
+      "case": [
+        "E1M5",
+        "f23cd0d7e42352498eb7c371562cf11f10da6638aed05f31827f5678c504ad62",
+        1689
+      ],
+      "baseline": {
+        "any": true,
+        "position_only": true,
+        "trajectory_selected": false,
+        "endpoint_selected": false,
+        "trajectory_selected_index": 127,
+        "hits": 6,
+        "min_distance": 2.8941331738402325,
+        "center_reached": true
+      },
+      "reconstruction": {
+        "any": true,
+        "position_only": true,
+        "trajectory_selected": false,
+        "endpoint_selected": false,
+        "trajectory_selected_index": 138,
+        "hits": 13,
+        "min_distance": 0.5174474533240886,
+        "center_reached": true
+      },
+      "start_selected": true,
+      "start_selected_index": 0,
+      "start_auc": 0.5197847420069642,
+      "quartile_hits": [
+        6,
+        1,
+        1,
+        5
+      ]
+    },
+    {
+      "case": [
+        "E1M5",
+        "f23cd0d7e42352498eb7c371562cf11f10da6638aed05f31827f5678c504ad62",
+        3358
+      ],
+      "baseline": {
+        "any": true,
+        "position_only": true,
+        "trajectory_selected": false,
+        "endpoint_selected": false,
+        "trajectory_selected_index": 0,
+        "hits": 14,
+        "min_distance": 0.29332145004176347,
+        "center_reached": false
+      },
+      "reconstruction": {
+        "any": true,
+        "position_only": true,
+        "trajectory_selected": false,
+        "endpoint_selected": false,
+        "trajectory_selected_index": 187,
+        "hits": 11,
+        "min_distance": 0.07245143155828991,
+        "center_reached": false
+      },
+      "start_selected": false,
+      "start_selected_index": 188,
+      "start_auc": 0.4790352504638219,
+      "quartile_hits": [
+        2,
+        5,
+        1,
+        3
+      ]
+    },
+    {
+      "case": [
+        "E1M5",
+        "f23cd0d7e42352498eb7c371562cf11f10da6638aed05f31827f5678c504ad62",
+        5027
+      ],
+      "baseline": {
+        "any": false,
+        "position_only": true,
+        "trajectory_selected": false,
+        "endpoint_selected": false,
+        "trajectory_selected_index": 228,
+        "hits": 0,
+        "min_distance": 16.46752538686074,
+        "center_reached": false
+      },
+      "reconstruction": {
+        "any": true,
+        "position_only": true,
+        "trajectory_selected": false,
+        "endpoint_selected": false,
+        "trajectory_selected_index": 150,
+        "hits": 1,
+        "min_distance": 8.270525317145964,
+        "center_reached": false
+      },
+      "start_selected": false,
+      "start_selected_index": 0,
+      "start_auc": 0.30980392156862746,
+      "quartile_hits": [
+        0,
+        0,
+        1,
+        0
+      ]
+    },
+    {
+      "case": [
+        "E1M6",
+        "5415fc3f76da64defffb792f977f8d713e0719424dee31f197b37d53e40cbe30",
+        1832
+      ],
+      "baseline": {
+        "any": false,
+        "position_only": false,
+        "trajectory_selected": false,
+        "endpoint_selected": false,
+        "trajectory_selected_index": 213,
+        "hits": 0,
+        "min_distance": 169.1289263769126,
+        "center_reached": false
+      },
+      "reconstruction": {
+        "any": false,
+        "position_only": false,
+        "trajectory_selected": false,
+        "endpoint_selected": false,
+        "trajectory_selected_index": 0,
+        "hits": 0,
+        "min_distance": 144.1321892317029,
+        "center_reached": false
+      },
+      "start_selected": false,
+      "start_selected_index": 247,
+      "start_auc": null,
+      "quartile_hits": [
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "case": [
+        "E1M6",
+        "5415fc3f76da64defffb792f977f8d713e0719424dee31f197b37d53e40cbe30",
+        3644
+      ],
+      "baseline": {
+        "any": false,
+        "position_only": true,
+        "trajectory_selected": false,
+        "endpoint_selected": false,
+        "trajectory_selected_index": 0,
+        "hits": 0,
+        "min_distance": 16.61418311077285,
+        "center_reached": false
+      },
+      "reconstruction": {
+        "any": false,
+        "position_only": true,
+        "trajectory_selected": false,
+        "endpoint_selected": false,
+        "trajectory_selected_index": 29,
+        "hits": 0,
+        "min_distance": 10.0233743091794,
+        "center_reached": false
+      },
+      "start_selected": false,
+      "start_selected_index": 24,
+      "start_auc": null,
+      "quartile_hits": [
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "case": [
+        "E1M6",
+        "5415fc3f76da64defffb792f977f8d713e0719424dee31f197b37d53e40cbe30",
+        5456
+      ],
+      "baseline": {
+        "any": true,
+        "position_only": true,
+        "trajectory_selected": false,
+        "endpoint_selected": false,
+        "trajectory_selected_index": 38,
+        "hits": 8,
+        "min_distance": 4.04991654485805,
+        "center_reached": false
+      },
+      "reconstruction": {
+        "any": true,
+        "position_only": true,
+        "trajectory_selected": false,
+        "endpoint_selected": false,
+        "trajectory_selected_index": 24,
+        "hits": 15,
+        "min_distance": 6.224399767576197,
+        "center_reached": false
+      },
+      "start_selected": false,
+      "start_selected_index": 0,
+      "start_auc": 0.4376210235131397,
+      "quartile_hits": [
+        4,
+        2,
+        3,
+        6
+      ]
+    },
+    {
+      "case": [
+        "E1M6",
+        "99912fbaca25c8b2980cf33f33c2892ce2a4fefe0733fee5a30f4cc51ede42e8",
+        1683
+      ],
+      "baseline": {
+        "any": false,
+        "position_only": true,
+        "trajectory_selected": false,
+        "endpoint_selected": false,
+        "trajectory_selected_index": 139,
+        "hits": 0,
+        "min_distance": 23.44859388057587,
+        "center_reached": false
+      },
+      "reconstruction": {
+        "any": true,
+        "position_only": true,
+        "trajectory_selected": false,
+        "endpoint_selected": false,
+        "trajectory_selected_index": 0,
+        "hits": 2,
+        "min_distance": 7.063973298219044,
+        "center_reached": false
+      },
+      "start_selected": false,
+      "start_selected_index": 0,
+      "start_auc": 0.4625984251968504,
+      "quartile_hits": [
+        1,
+        0,
+        0,
+        1
+      ]
+    },
+    {
+      "case": [
+        "E1M6",
+        "99912fbaca25c8b2980cf33f33c2892ce2a4fefe0733fee5a30f4cc51ede42e8",
+        3346
+      ],
+      "baseline": {
+        "any": true,
+        "position_only": true,
+        "trajectory_selected": false,
+        "endpoint_selected": false,
+        "trajectory_selected_index": 124,
+        "hits": 4,
+        "min_distance": 1.551467427360644,
+        "center_reached": false
+      },
+      "reconstruction": {
+        "any": true,
+        "position_only": true,
+        "trajectory_selected": false,
+        "endpoint_selected": false,
+        "trajectory_selected_index": 130,
+        "hits": 3,
+        "min_distance": 12.56099277123102,
+        "center_reached": false
+      },
+      "start_selected": false,
+      "start_selected_index": 122,
+      "start_auc": 0.5480895915678524,
+      "quartile_hits": [
+        1,
+        1,
+        0,
+        1
+      ]
+    },
+    {
+      "case": [
+        "E1M6",
+        "99912fbaca25c8b2980cf33f33c2892ce2a4fefe0733fee5a30f4cc51ede42e8",
+        5009
+      ],
+      "baseline": {
+        "any": true,
+        "position_only": true,
+        "trajectory_selected": false,
+        "endpoint_selected": false,
+        "trajectory_selected_index": 44,
+        "hits": 1,
+        "min_distance": 11.916441202428572,
+        "center_reached": false
+      },
+      "reconstruction": {
+        "any": true,
+        "position_only": true,
+        "trajectory_selected": false,
+        "endpoint_selected": false,
+        "trajectory_selected_index": 254,
+        "hits": 1,
+        "min_distance": 6.941638669104805,
+        "center_reached": false
+      },
+      "start_selected": false,
+      "start_selected_index": 38,
+      "start_auc": 0.9607843137254902,
+      "quartile_hits": [
+        1,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "case": [
+        "E1M7",
+        "98deb1792b5485e2c92bb4013e142119fd91d5d7e088acaca1a5e58b1f67df6f",
+        1260
+      ],
+      "baseline": {
+        "any": false,
+        "position_only": false,
+        "trajectory_selected": false,
+        "endpoint_selected": false,
+        "trajectory_selected_index": 130,
+        "hits": 0,
+        "min_distance": 45.77977816914605,
+        "center_reached": false
+      },
+      "reconstruction": {
+        "any": false,
+        "position_only": true,
+        "trajectory_selected": false,
+        "endpoint_selected": false,
+        "trajectory_selected_index": 234,
+        "hits": 0,
+        "min_distance": 29.86964789586111,
+        "center_reached": false
+      },
+      "start_selected": false,
+      "start_selected_index": 230,
+      "start_auc": null,
+      "quartile_hits": [
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "case": [
+        "E1M7",
+        "98deb1792b5485e2c92bb4013e142119fd91d5d7e088acaca1a5e58b1f67df6f",
+        2501
+      ],
+      "baseline": {
+        "any": false,
+        "position_only": false,
+        "trajectory_selected": false,
+        "endpoint_selected": false,
+        "trajectory_selected_index": 0,
+        "hits": 0,
+        "min_distance": 96.01248912050994,
+        "center_reached": false
+      },
+      "reconstruction": {
+        "any": false,
+        "position_only": false,
+        "trajectory_selected": false,
+        "endpoint_selected": false,
+        "trajectory_selected_index": 0,
+        "hits": 0,
+        "min_distance": 73.95217195037985,
+        "center_reached": false
+      },
+      "start_selected": false,
+      "start_selected_index": 0,
+      "start_auc": null,
+      "quartile_hits": [
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "case": [
+        "E1M7",
+        "98deb1792b5485e2c92bb4013e142119fd91d5d7e088acaca1a5e58b1f67df6f",
+        3741
+      ],
+      "baseline": {
+        "any": true,
+        "position_only": true,
+        "trajectory_selected": false,
+        "endpoint_selected": false,
+        "trajectory_selected_index": 0,
+        "hits": 2,
+        "min_distance": 11.810983250107812,
+        "center_reached": false
+      },
+      "reconstruction": {
+        "any": true,
+        "position_only": true,
+        "trajectory_selected": false,
+        "endpoint_selected": false,
+        "trajectory_selected_index": 0,
+        "hits": 2,
+        "min_distance": 25.87606766622495,
+        "center_reached": false
+      },
+      "start_selected": false,
+      "start_selected_index": 0,
+      "start_auc": 0.5413385826771654,
+      "quartile_hits": [
+        0,
+        1,
+        1,
+        0
+      ]
+    },
+    {
+      "case": [
+        "E1M7",
+        "c9c11f9850a59df2a33662fe9a79a14d5a9fdf1c2eab9d4351bd2d06cb2e9187",
+        1707
+      ],
+      "baseline": {
+        "any": true,
+        "position_only": true,
+        "trajectory_selected": false,
+        "endpoint_selected": false,
+        "trajectory_selected_index": 0,
+        "hits": 1,
+        "min_distance": 0.00812714963224795,
+        "center_reached": false
+      },
+      "reconstruction": {
+        "any": true,
+        "position_only": true,
+        "trajectory_selected": false,
+        "endpoint_selected": false,
+        "trajectory_selected_index": 121,
+        "hits": 1,
+        "min_distance": 0.0038460019229493814,
+        "center_reached": false
+      },
+      "start_selected": false,
+      "start_selected_index": 0,
+      "start_auc": 0.41568627450980394,
+      "quartile_hits": [
+        0,
+        0,
+        1,
+        0
+      ]
+    },
+    {
+      "case": [
+        "E1M7",
+        "c9c11f9850a59df2a33662fe9a79a14d5a9fdf1c2eab9d4351bd2d06cb2e9187",
+        3394
+      ],
+      "baseline": {
+        "any": true,
+        "position_only": true,
+        "trajectory_selected": true,
+        "endpoint_selected": false,
+        "trajectory_selected_index": 0,
+        "hits": 12,
+        "min_distance": 5.541584970789021,
+        "center_reached": true
+      },
+      "reconstruction": {
+        "any": true,
+        "position_only": true,
+        "trajectory_selected": false,
+        "endpoint_selected": true,
+        "trajectory_selected_index": 159,
+        "hits": 23,
+        "min_distance": 4.525347172773823,
+        "center_reached": true
+      },
+      "start_selected": false,
+      "start_selected_index": 39,
+      "start_auc": 0.5336816570255645,
+      "quartile_hits": [
+        6,
+        8,
+        4,
+        5
+      ]
+    },
+    {
+      "case": [
+        "E1M7",
+        "c9c11f9850a59df2a33662fe9a79a14d5a9fdf1c2eab9d4351bd2d06cb2e9187",
+        5081
+      ],
+      "baseline": {
+        "any": true,
+        "position_only": true,
+        "trajectory_selected": false,
+        "endpoint_selected": true,
+        "trajectory_selected_index": 83,
+        "hits": 2,
+        "min_distance": 5.989751513256265,
+        "center_reached": false
+      },
+      "reconstruction": {
+        "any": false,
+        "position_only": true,
+        "trajectory_selected": false,
+        "endpoint_selected": false,
+        "trajectory_selected_index": 181,
+        "hits": 0,
+        "min_distance": 20.608211773740717,
+        "center_reached": false
+      },
+      "start_selected": false,
+      "start_selected_index": 206,
+      "start_auc": null,
+      "quartile_hits": [
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "case": [
+        "E1M8",
+        "259104ae3ea9f5fd665a369f67d41c6112cd65be63752cd96f9dd8a6bd54c245",
+        4890
+      ],
+      "baseline": {
+        "any": true,
+        "position_only": true,
+        "trajectory_selected": false,
+        "endpoint_selected": false,
+        "trajectory_selected_index": 0,
+        "hits": 3,
+        "min_distance": 3.349743113093082,
+        "center_reached": false
+      },
+      "reconstruction": {
+        "any": true,
+        "position_only": true,
+        "trajectory_selected": false,
+        "endpoint_selected": false,
+        "trajectory_selected_index": 217,
+        "hits": 5,
+        "min_distance": 13.37422060039489,
+        "center_reached": false
+      },
+      "start_selected": false,
+      "start_selected_index": 160,
+      "start_auc": 0.6884462151394423,
+      "quartile_hits": [
+        3,
+        1,
+        0,
+        1
+      ]
+    },
+    {
+      "case": [
+        "E1M8",
+        "259104ae3ea9f5fd665a369f67d41c6112cd65be63752cd96f9dd8a6bd54c245",
+        9761
+      ],
+      "baseline": {
+        "any": true,
+        "position_only": true,
+        "trajectory_selected": false,
+        "endpoint_selected": false,
+        "trajectory_selected_index": 137,
+        "hits": 8,
+        "min_distance": 10.474792195798472,
+        "center_reached": false
+      },
+      "reconstruction": {
+        "any": true,
+        "position_only": true,
+        "trajectory_selected": false,
+        "endpoint_selected": false,
+        "trajectory_selected_index": 230,
+        "hits": 2,
+        "min_distance": 2.4698707423278483,
+        "center_reached": false
+      },
+      "start_selected": false,
+      "start_selected_index": 0,
+      "start_auc": 0.38976377952755903,
+      "quartile_hits": [
+        0,
+        0,
+        2,
+        0
+      ]
+    },
+    {
+      "case": [
+        "E1M8",
+        "259104ae3ea9f5fd665a369f67d41c6112cd65be63752cd96f9dd8a6bd54c245",
+        14632
+      ],
+      "baseline": {
+        "any": true,
+        "position_only": true,
+        "trajectory_selected": false,
+        "endpoint_selected": false,
+        "trajectory_selected_index": 79,
+        "hits": 7,
+        "min_distance": 0.008682304610101808,
+        "center_reached": false
+      },
+      "reconstruction": {
+        "any": true,
+        "position_only": true,
+        "trajectory_selected": false,
+        "endpoint_selected": false,
+        "trajectory_selected_index": 143,
+        "hits": 6,
+        "min_distance": 0.08251996153092923,
+        "center_reached": false
+      },
+      "start_selected": false,
+      "start_selected_index": 0,
+      "start_auc": 0.5846666666666667,
+      "quartile_hits": [
+        0,
+        4,
+        2,
+        0
+      ]
+    },
+    {
+      "case": [
+        "E1M8",
+        "c7e50082152b14bf1584392db293a361986e23027ef5977618daddaaebf61c95",
+        1223
+      ],
+      "baseline": {
+        "any": true,
+        "position_only": true,
+        "trajectory_selected": false,
+        "endpoint_selected": false,
+        "trajectory_selected_index": 187,
+        "hits": 1,
+        "min_distance": 6.631439103671561,
+        "center_reached": false
+      },
+      "reconstruction": {
+        "any": false,
+        "position_only": true,
+        "trajectory_selected": false,
+        "endpoint_selected": false,
+        "trajectory_selected_index": 201,
+        "hits": 0,
+        "min_distance": 9.17502398393776,
+        "center_reached": false
+      },
+      "start_selected": false,
+      "start_selected_index": 0,
+      "start_auc": null,
+      "quartile_hits": [
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "case": [
+        "E1M8",
+        "c7e50082152b14bf1584392db293a361986e23027ef5977618daddaaebf61c95",
+        2426
+      ],
+      "baseline": {
+        "any": false,
+        "position_only": true,
+        "trajectory_selected": false,
+        "endpoint_selected": false,
+        "trajectory_selected_index": 150,
+        "hits": 0,
+        "min_distance": 4.633666435670177,
+        "center_reached": false
+      },
+      "reconstruction": {
+        "any": false,
+        "position_only": true,
+        "trajectory_selected": false,
+        "endpoint_selected": false,
+        "trajectory_selected_index": 15,
+        "hits": 0,
+        "min_distance": 2.117491785193898,
+        "center_reached": false
+      },
+      "start_selected": false,
+      "start_selected_index": 17,
+      "start_auc": null,
+      "quartile_hits": [
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "case": [
+        "E1M8",
+        "c7e50082152b14bf1584392db293a361986e23027ef5977618daddaaebf61c95",
+        3629
+      ],
+      "baseline": {
+        "any": true,
+        "position_only": true,
+        "trajectory_selected": false,
+        "endpoint_selected": false,
+        "trajectory_selected_index": 98,
+        "hits": 2,
+        "min_distance": 1.3752873179624305,
+        "center_reached": false
+      },
+      "reconstruction": {
+        "any": true,
+        "position_only": true,
+        "trajectory_selected": false,
+        "endpoint_selected": false,
+        "trajectory_selected_index": 206,
+        "hits": 4,
+        "min_distance": 2.3343217259774307,
+        "center_reached": false
+      },
+      "start_selected": false,
+      "start_selected_index": 0,
+      "start_auc": 0.3968253968253968,
+      "quartile_hits": [
+        0,
+        1,
+        2,
+        1
+      ]
+    },
+    {
+      "case": [
+        "E1M9",
+        "3df3af1138bf581f158e5a9493f5dc5bdb929889966c4abe781e17dcd323aa82",
+        1192
+      ],
+      "baseline": {
+        "any": true,
+        "position_only": true,
+        "trajectory_selected": false,
+        "endpoint_selected": false,
+        "trajectory_selected_index": 171,
+        "hits": 14,
+        "min_distance": 0.003463778726691978,
+        "center_reached": false
+      },
+      "reconstruction": {
+        "any": true,
+        "position_only": true,
+        "trajectory_selected": false,
+        "endpoint_selected": false,
+        "trajectory_selected_index": 0,
+        "hits": 13,
+        "min_distance": 0.007808043281613357,
+        "center_reached": false
+      },
+      "start_selected": true,
+      "start_selected_index": 149,
+      "start_auc": 0.6157011712567269,
+      "quartile_hits": [
+        5,
+        3,
+        3,
+        2
+      ]
+    },
+    {
+      "case": [
+        "E1M9",
+        "3df3af1138bf581f158e5a9493f5dc5bdb929889966c4abe781e17dcd323aa82",
+        2364
+      ],
+      "baseline": {
+        "any": false,
+        "position_only": true,
+        "trajectory_selected": false,
+        "endpoint_selected": false,
+        "trajectory_selected_index": 66,
+        "hits": 0,
+        "min_distance": 30.915484441088637,
+        "center_reached": false
+      },
+      "reconstruction": {
+        "any": false,
+        "position_only": true,
+        "trajectory_selected": false,
+        "endpoint_selected": false,
+        "trajectory_selected_index": 170,
+        "hits": 0,
+        "min_distance": 28.189977121853342,
+        "center_reached": false
+      },
+      "start_selected": false,
+      "start_selected_index": 0,
+      "start_auc": null,
+      "quartile_hits": [
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "case": [
+        "E1M9",
+        "3df3af1138bf581f158e5a9493f5dc5bdb929889966c4abe781e17dcd323aa82",
+        3536
+      ],
+      "baseline": {
+        "any": true,
+        "position_only": true,
+        "trajectory_selected": false,
+        "endpoint_selected": false,
+        "trajectory_selected_index": 94,
+        "hits": 2,
+        "min_distance": 12.801844248982562,
+        "center_reached": false
+      },
+      "reconstruction": {
+        "any": true,
+        "position_only": true,
+        "trajectory_selected": false,
+        "endpoint_selected": false,
+        "trajectory_selected_index": 134,
+        "hits": 1,
+        "min_distance": 11.217311324913197,
+        "center_reached": false
+      },
+      "start_selected": false,
+      "start_selected_index": 27,
+      "start_auc": 0.09411764705882353,
+      "quartile_hits": [
+        0,
+        0,
+        0,
+        1
+      ]
+    },
+    {
+      "case": [
+        "E1M9",
+        "95ee274824bc20a2a66c81ebc7d02c0b0f8d72b026b7a0901aed9ad0bcb3a5b9",
+        2609
+      ],
+      "baseline": {
+        "any": true,
+        "position_only": true,
+        "trajectory_selected": false,
+        "endpoint_selected": false,
+        "trajectory_selected_index": 236,
+        "hits": 6,
+        "min_distance": 5.939781172947348,
+        "center_reached": false
+      },
+      "reconstruction": {
+        "any": true,
+        "position_only": true,
+        "trajectory_selected": false,
+        "endpoint_selected": false,
+        "trajectory_selected_index": 0,
+        "hits": 1,
+        "min_distance": 4.129659532623419,
+        "center_reached": false
+      },
+      "start_selected": false,
+      "start_selected_index": 0,
+      "start_auc": 0.7019607843137254,
+      "quartile_hits": [
+        0,
+        1,
+        0,
+        0
+      ]
+    },
+    {
+      "case": [
+        "E1M9",
+        "95ee274824bc20a2a66c81ebc7d02c0b0f8d72b026b7a0901aed9ad0bcb3a5b9",
+        5199
+      ],
+      "baseline": {
+        "any": true,
+        "position_only": true,
+        "trajectory_selected": false,
+        "endpoint_selected": false,
+        "trajectory_selected_index": 197,
+        "hits": 20,
+        "min_distance": 5.140178763797516,
+        "center_reached": true
+      },
+      "reconstruction": {
+        "any": true,
+        "position_only": true,
+        "trajectory_selected": true,
+        "endpoint_selected": false,
+        "trajectory_selected_index": 0,
+        "hits": 37,
+        "min_distance": 1.1834605744201356,
+        "center_reached": true
+      },
+      "start_selected": true,
+      "start_selected_index": 0,
+      "start_auc": 0.5654695791682093,
+      "quartile_hits": [
+        12,
+        8,
+        10,
+        7
+      ]
+    },
+    {
+      "case": [
+        "E1M9",
+        "95ee274824bc20a2a66c81ebc7d02c0b0f8d72b026b7a0901aed9ad0bcb3a5b9",
+        7789
+      ],
+      "baseline": {
+        "any": false,
+        "position_only": true,
+        "trajectory_selected": false,
+        "endpoint_selected": false,
+        "trajectory_selected_index": 0,
+        "hits": 0,
+        "min_distance": 1.1158681365644458,
+        "center_reached": false
+      },
+      "reconstruction": {
+        "any": true,
+        "position_only": true,
+        "trajectory_selected": false,
+        "endpoint_selected": false,
+        "trajectory_selected_index": 224,
+        "hits": 1,
+        "min_distance": 6.853781139762509,
+        "center_reached": false
+      },
+      "start_selected": false,
+      "start_selected_index": 0,
+      "start_auc": 0.6980392156862745,
+      "quartile_hits": [
+        0,
+        1,
+        0,
+        0
+      ]
+    }
+  ]
+}

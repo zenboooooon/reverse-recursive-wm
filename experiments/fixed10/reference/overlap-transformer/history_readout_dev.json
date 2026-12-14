@@ -1,0 +1,22 @@
+{
+  "checkpoint_step": 18250,
+  "windows": 256,
+  "seed": 617,
+  "unit": "4 tics x 4 fields exact match",
+  "metrics": {
+    "teacher_history": 0.1619140610418981,
+    "teacher_latest": 0.17460937605937943,
+    "teacher_terminal": 0.18359375,
+    "repeat_start": 0.03867187554715201,
+    "center_overlap": 0.7842881958931684,
+    "center_latest": 0.06770833468181081,
+    "center_generated_pair_overlap": 0.8007812481373549,
+    "center_all_three_shared": 0.6083984375,
+    "center_generated_shared_correct": 0.08056640646827873,
+    "sample_overlap": 0.6163194444961846,
+    "sample_latest": 0.03689236179343425,
+    "sample_generated_pair_overlap": 0.6184895834885538,
+    "sample_all_three_shared": 0.306640625,
+    "sample_generated_shared_correct": 0.055989583299378864
+  }
+}

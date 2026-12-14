@@ -8,9 +8,9 @@ from model import encoder as ENC
 BUTTONS = 8
 
 class VisualActionEncoder(nn.Module):
-    def __init__(self, size, width, patch):
+    def __init__(self, size, width, patch, *, channels=3):
         super().__init__()
-        config = ENC.ModelConfig(image_size=size, channels=3, patch_size=patch, width=width,
+        config = ENC.ModelConfig(image_size=size, channels=channels, patch_size=patch, width=width,
                                  spatial_layers=2, temporal_layers=2, history_actions=0)
         self.core = ENC.ContextEncoder(config, ENC.SpatialViT)
         self.action_embedding = nn.Linear(BUTTONS, 16)

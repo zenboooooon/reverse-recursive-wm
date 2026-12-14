@@ -1,0 +1,81 @@
+{
+  "identity": {
+    "protocol": "masked-32-plus-7x32-sha256seeds-v2",
+    "run_id": "437f5958fea346dbb97bc2187b1ad730",
+    "checkpoint_sha256": "329ac925a7e54a6bc5bb77616b6f1c4dc4bd8094dc8493a5f7a595720ecf37fc",
+    "checkpoint_step": 16500,
+    "goal_actions": false,
+    "temperature": 1.0,
+    "seed": 718
+  },
+  "split": "heldout",
+  "cases": 54,
+  "counts": {
+    "32": {
+      "any": 11,
+      "hits": 50,
+      "endpoint": 1,
+      "trajectory": 3
+    },
+    "64": {
+      "any": 18,
+      "hits": 116,
+      "endpoint": 0,
+      "trajectory": 0,
+      "vs32": {
+        "any": {
+          "gained": 7,
+          "lost": 0
+        },
+        "endpoint": {
+          "gained": 0,
+          "lost": 1
+        },
+        "trajectory": {
+          "gained": 0,
+          "lost": 3
+        }
+      }
+    },
+    "128": {
+      "any": 24,
+      "hits": 219,
+      "endpoint": 0,
+      "trajectory": 0,
+      "vs32": {
+        "any": {
+          "gained": 13,
+          "lost": 0
+        },
+        "endpoint": {
+          "gained": 0,
+          "lost": 1
+        },
+        "trajectory": {
+          "gained": 0,
+          "lost": 3
+        }
+      }
+    },
+    "256": {
+      "any": 27,
+      "hits": 409,
+      "endpoint": 1,
+      "trajectory": 1,
+      "vs32": {
+        "any": {
+          "gained": 16,
+          "lost": 0
+        },
+        "endpoint": {
+          "gained": 1,
+          "lost": 1
+        },
+        "trajectory": {
+          "gained": 0,
+          "lost": 2
+        }
+      }
+    }
+  }
+}
