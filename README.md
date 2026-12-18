@@ -1,3 +1,5 @@
+> **Visual AntMaze Medium** のブランチです。[階層型逆方向WMの手順](experiments/antmaze/README.md) と [採用した下位WM](experiments/antmaze/LOWER.md) を参照してください。以下のSuperTuxKart用スクリプトは別実験です。
+
 # SuperTuxKart 逆方向再帰ワールドモデル
 
 Lighthouse の教師走行を収録し、196×196 の RGB・深度画像から幅512の7段逆方向再帰WMと操作ヘッドを同時学習する実験です。現行の実験を会話で「192×192」と呼ぶ場合も、この196×196の設定を使います。
