@@ -1,0 +1,52 @@
+{
+  "A": {
+    "table": "A/aggregate20k/selected90.csv",
+    "original_sha256": "16e4fd8b9695a15ff914a03b89d50af6bc1906d279c821ed0aa603a690a809ca",
+    "step": 20000
+  },
+  "branch": {
+    "table": "branch/aggregate20k/selected90.csv",
+    "original_sha256": "589353842f684775128434df60d6b4d5346fa33ebbe63fdbc3421c7cc1883309",
+    "step": 20000
+  },
+  "forward": {
+    "table": "forward/aggregate/selected90.csv",
+    "original_sha256": "df0207f0b918a380b8be5ce8309bfe7c79e91841682757294686980d10773367",
+    "step": 20000
+  },
+  "no_goal": {
+    "table": "no_goal/aggregate/selected90.csv",
+    "original_sha256": "7202efbfa23d3ac20ee1a02de0224ccd551e9084b14f3b30cb46c08557600e58",
+    "step": 20000
+  },
+  "A5": {
+    "table": "A/aggregate/selected90.csv",
+    "original_sha256": "ae88419663c17ca2eb8025477105b29a60b1f3b760ce5da7a4f868a077d82aab",
+    "step": 50000
+  },
+  "branch5": {
+    "table": "branch/aggregate/selected90.csv",
+    "original_sha256": "51066a3ac22ab92a4cb2d8df95f94bbae9af04eda0454e54327ad230346a2da2",
+    "step": 50000
+  },
+  "lewm": {
+    "table": "paper/lewm/replay/selected90.csv",
+    "original_sha256": "a731d3ccd328422dbc81979fd02ea446f84610487c1f4dd60df8b648959183d8",
+    "step": 20000
+  },
+  "actswm": {
+    "table": "paper/actswm/replay/selected90.csv",
+    "original_sha256": "3fdb4043efc66b9004fb9d9a35014f21198f27b355bcf383ca74cf9b9b32dbd8",
+    "step": 20000
+  },
+  "lewam": {
+    "table": "paper/lewam/replay/selected90.csv",
+    "original_sha256": "df649629232f15de8c9c5042d74abd4580d838e4745be4cde4019ea9867d4c9b",
+    "step": 20000
+  },
+  "injepa": {
+    "table": "paper/injepa/replay/selected90.csv",
+    "original_sha256": "e26b8f268ba6be572dac2fe6af890e085fd0baae352095ed908581a2f8913519",
+    "step": 1000
+  }
+}

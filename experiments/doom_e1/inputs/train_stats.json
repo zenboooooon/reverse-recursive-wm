@@ -1,0 +1,30 @@
+{
+  "segments": 2911,
+  "sessions": 1801,
+  "windows": 12615751,
+  "categories": {
+    "UV Max": 658,
+    "UV Speed": 1043,
+    "UV Fast": 251,
+    "UV Respawn": 168,
+    "Tyson": 177,
+    "NoMo 100S": 20,
+    "Pacifist": 277,
+    "Stroller": 35,
+    "Other": 63,
+    "NoMo": 206,
+    "Collector": 13
+  },
+  "old": [
+    101,
+    60,
+    842,
+    17
+  ],
+  "new": [
+    109,
+    101,
+    1918,
+    24
+  ]
+}
