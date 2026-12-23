@@ -1,3 +1,20 @@
+# Doom E1　先行研究4手法と逆方向WMの比較
+
+[再現手順と全10条件](experiments/doom_e1/README.md) · [最終結果](experiments/doom_e1/reference/RESULTS.md) · [詳細分析](experiments/doom_e1/comparison_analysis/REPORT.md)
+
+固定90地点、各4,096候補。推論用重み、選択スコア、候補操作列、実ゲームの成否、データ再生成と学習のコードを収録。clone後、Python 3.12とvenvがあれば次のコマンドで全成績を再集計できます。
+
+```bash
+cd experiments/doom_e1
+./setup.sh offline
+```
+
+![Doom E1の候補生成・選択の比較](experiments/doom_e1/comparison_analysis/comparison.png)
+
+目標入力と更新数は条件により異なります。図は主な20,000更新の条件を示します。InJEPAの1,000更新と継続学習の50,000更新は最終結果に収録しています。
+
+---
+
 > Doom E1 最新の学習済みモデル2種は [C4ベースライン](experiments/doom_c4/README.md) を参照してください。
 
 # SuperTuxKart 逆方向再帰ワールドモデル
