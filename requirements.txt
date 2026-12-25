@@ -1,0 +1,4 @@
+numpy==2.5.5
+opencv-python-headless==5.1.0.95
+mlflow==3.14.0
+imageio-ffmpeg==0.8.1

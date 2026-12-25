@@ -1,0 +1,1 @@
+このブランチは Doom E1 の TPS A256 用です。データ準備は ./run.sh prepare、学習と再開は ./run.sh train、停止は ./run.sh stop、進捗は ./run.sh status を使います。GPU割り当て内では ./run.sh foreground を使用します。IS の Slurm 学習では QoS normal を指定します。すべての学習の開始・再開・監視には training-watch スキルを適用し、15分間隔の永続監視を維持します。元の人間プレイは human-play、操作を組み合わせた分岐は random-branch と区別します。動画・デモ・ゲーム資産・重み・MLflowの記録はGitに追加しません。

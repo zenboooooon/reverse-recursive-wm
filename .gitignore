@@ -1,0 +1,16 @@
+/data/
+/runs/
+/.build/
+/.venv/
+/mlruns/
+*.db*
+*.log
+*.pt
+*.pth
+*.wad
+*.lmp
+*.npz
+*.npy
+*.mp4
+__pycache__/
+.ruff_cache/

@@ -1,0 +1,168 @@
+diff -urN pristine/dsda-doom-0.27.5/prboom2/src/e1_sensor.h dsda-doom-0.27.5/prboom2/src/e1_sensor.h
+--- pristine/dsda-doom-0.27.5/prboom2/src/e1_sensor.h	1970-01-01 09:00:00.000000000 +0900
++++ dsda-doom-0.27.5/prboom2/src/e1_sensor.h	2026-12-14 08:35:05.916721701 +0900
+@@ -0,0 +1,6 @@
++#include <stdint.h>
++void sensor_begin(int w,int h);
++void sensor_column(int x,int low,int high,double depth,int enemy);
++void sensor_span(int y,int left,int right,double depth);
++void sensor_capture(void);
++extern int sensor_sprite;
+diff -urN pristine/dsda-doom-0.27.5/prboom2/src/i_capture.c dsda-doom-0.27.5/prboom2/src/i_capture.c
+--- pristine/dsda-doom-0.27.5/prboom2/src/i_capture.c	2023-12-04 00:07:04.000000000 +0900
++++ dsda-doom-0.27.5/prboom2/src/i_capture.c	2026-12-14 08:35:05.918543567 +0900
+@@ -1,3 +1,4 @@
++#include "e1_sensor.h"
+ /* Emacs style mode select   -*- C -*-
+  *-----------------------------------------------------------------------------
+  *
+@@ -588,6 +589,7 @@
+   vid = I_GrabScreen ();
+   if (vid)
+   {
++    sensor_capture();
+     if (fwrite (vid, renderW * renderH * 3, 1, videopipe.f_stdin) != 1)
+       lprintf(LO_WARN, "I_CaptureFrame: error writing videopipe.\n");
+     //Z_Free (vid); // static buffer
+@@ -651,3 +653,38 @@
+     M_remove (cap_tempfile2);
+   }
+ }
++
++/* Interleaved depth in map units and visible enemy flag, both uint16 LE.
++   Zero depth denotes pixels without measured world geometry. */
++static uint16_t *sensor_pixels;
++static int sensor_w,sensor_h;
++static FILE *sensor_stream;
++int sensor_sprite;
++void sensor_begin(int w,int h) {
++  const char *path=getenv("DSDA_SENSOR_FILE");
++  if (!path) return;
++  if (!sensor_stream) {
++    sensor_stream=fopen(path,"wb"); if (!sensor_stream) abort();
++    sensor_w=w;sensor_h=h;sensor_pixels=calloc((size_t)w*h*2,sizeof(uint16_t));
++    if(!sensor_pixels) abort();
++    uint32_t dims[2]={w,h};fwrite(dims,sizeof(dims),1,sensor_stream);
++  }
++  if(w!=sensor_w||h!=sensor_h) abort();
++  memset(sensor_pixels,0,(size_t)w*h*4);
++}
++static void sensor_pixel(int x,int y,double d,int enemy) {
++  size_t i=2*((size_t)y*sensor_w+x);
++  sensor_pixels[i]=d<=0?0:d>=65535?65535:(uint16_t)(d+0.5);
++  sensor_pixels[i+1]=enemy>0;
++}
++void sensor_column(int x,int lo,int hi,double d,int e) {
++  if(!sensor_pixels || x<0 || x>=sensor_w)return;
++  for(int y=lo<0?0:lo;y<=hi && y<sensor_h;y++)sensor_pixel(x,y,d,e);
++}
++void sensor_span(int y,int l,int r,double d) {
++  if(!sensor_pixels || y<0 || y>=sensor_h)return;
++  for(int x=l<0?0:l;x<=r && x<sensor_w;x++)sensor_pixel(x,y,d,0);
++}
++void sensor_capture(void) {
++  if(sensor_pixels && fwrite(sensor_pixels,4,(size_t)sensor_w*sensor_h,sensor_stream)!=(size_t)sensor_w*sensor_h)abort();
++}
+diff -urN pristine/dsda-doom-0.27.5/prboom2/src/r_main.c dsda-doom-0.27.5/prboom2/src/r_main.c
+--- pristine/dsda-doom-0.27.5/prboom2/src/r_main.c	2023-12-04 00:07:04.000000000 +0900
++++ dsda-doom-0.27.5/prboom2/src/r_main.c	2026-12-14 08:35:05.918609918 +0900
+@@ -1,3 +1,4 @@
++#include "e1_sensor.h"
+ /* Emacs style mode select   -*- C -*-
+  *-----------------------------------------------------------------------------
+  *
+@@ -1002,6 +1003,7 @@
+ 
+   DSDA_ADD_CONTEXT(sf_setup_frame);
+   R_SetupFrame (player);
++  sensor_begin(SCREENWIDTH,SCREENHEIGHT);
+   DSDA_REMOVE_CONTEXT(sf_setup_frame);
+ 
+   DSDA_ADD_CONTEXT(sf_clear);
+diff -urN pristine/dsda-doom-0.27.5/prboom2/src/r_plane.c dsda-doom-0.27.5/prboom2/src/r_plane.c
+--- pristine/dsda-doom-0.27.5/prboom2/src/r_plane.c	2023-12-04 00:07:04.000000000 +0900
++++ dsda-doom-0.27.5/prboom2/src/r_plane.c	2026-12-14 08:35:05.918654768 +0900
+@@ -1,3 +1,4 @@
++#include "e1_sensor.h"
+ /* Emacs style mode select   -*- C -*-
+  *-----------------------------------------------------------------------------
+  *
+@@ -213,8 +214,10 @@
+   dsvars->x1 = x1;
+   dsvars->x2 = x2;
+ 
+-  if (V_IsSoftwareMode())
++  if (V_IsSoftwareMode()) {
++    sensor_span(y,x1,x2,(double)distance/FRACUNIT);
+     R_DrawSpan(dsvars);
++  }
+ }
+ 
+ //
+diff -urN pristine/dsda-doom-0.27.5/prboom2/src/r_segs.c dsda-doom-0.27.5/prboom2/src/r_segs.c
+--- pristine/dsda-doom-0.27.5/prboom2/src/r_segs.c	2023-12-04 00:07:04.000000000 +0900
++++ dsda-doom-0.27.5/prboom2/src/r_segs.c	2026-12-14 08:35:05.918705109 +0900
+@@ -1,3 +1,4 @@
++#include "e1_sensor.h"
+ /* Emacs style mode select   -*- C -*-
+  *-----------------------------------------------------------------------------
+  *
+@@ -575,7 +576,8 @@
+       if (!fixedcolormap)
+         R_ApplyMidLight(curline->sidedef);
+       R_ApplyLightColormap(&dcvars, rw_scale);
+-      colfunc(&dcvars);
++      sensor_column(dcvars.x,dcvars.yl,dcvars.yh,(double)projectiony/rw_scale,0);
++          colfunc(&dcvars);
+       tex_patch = NULL;
+       ceilingclip[rw_x] = viewheight;
+       floorclip[rw_x] = -1;
+@@ -608,6 +610,7 @@
+           if (!fixedcolormap)
+             R_ApplyTopLight(curline->sidedef);
+           R_ApplyLightColormap(&dcvars, rw_scale);
++          sensor_column(dcvars.x,dcvars.yl,dcvars.yh,(double)projectiony/rw_scale,0);
+           colfunc(&dcvars);
+           tex_patch = NULL;
+           ceilingclip[rw_x] = mid;
+@@ -646,6 +649,7 @@
+           if (!fixedcolormap)
+             R_ApplyBottomLight(curline->sidedef);
+           R_ApplyLightColormap(&dcvars, rw_scale);
++          sensor_column(dcvars.x,dcvars.yl,dcvars.yh,(double)projectiony/rw_scale,0);
+           colfunc(&dcvars);
+           tex_patch = NULL;
+           floorclip[rw_x] = mid;
+diff -urN pristine/dsda-doom-0.27.5/prboom2/src/r_things.c dsda-doom-0.27.5/prboom2/src/r_things.c
+--- pristine/dsda-doom-0.27.5/prboom2/src/r_things.c	2023-12-04 00:07:04.000000000 +0900
++++ dsda-doom-0.27.5/prboom2/src/r_things.c	2026-12-14 08:35:05.918887940 +0900
+@@ -1,3 +1,4 @@
++#include "e1_sensor.h"
+ /* Emacs style mode select   -*- C -*-
+  *-----------------------------------------------------------------------------
+  *
+@@ -496,6 +497,7 @@
+           // Drawn by either R_DrawColumn
+           //  or (SHADOW) R_DrawFuzzColumn.
+           dcvars->drawingmasked = 1; // POPE
++          sensor_column(dcvars->x,dcvars->yl,dcvars->yh,sensor_sprite<0?0:(double)projectiony/spryscale,sensor_sprite);
+           colfunc (dcvars);
+           dcvars->drawingmasked = 0; // POPE
+         }
+@@ -525,6 +527,8 @@
+ 
+   R_SetDefaultDrawColumnVars(&dcvars);
+ 
++  sensor_sprite = (vis->mobjflags & MF_PLAYERSPRITE) ? -1 :
++    ((vis->mobjflags & MF_COUNTKILL) && (vis->mobjflags & MF_SHOOTABLE) && !(vis->mobjflags & (MF_FRIEND|MF_CORPSE)));
+   dcvars.colormap = vis->colormap;
+ 
+   // hexen_note: colfunc: No idea how to merge this right now...
+@@ -618,6 +622,7 @@
+         R_GetPatchColumnClamped(patch, texturecolumn+1)
+       );
+     }
++  sensor_sprite=0;
+ }
+ 
+ int r_near_clip_plane = MINZ;
